@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physik-Skriptum</title>
+<style>
+  body { font: 17px/1.6 system-ui, "Segoe UI", sans-serif; max-width: 54rem; margin: 2rem auto; padding: 0 1.2rem; color: #1c1c1c; background: #fff; }
+  h1, h2, h3 { line-height: 1.25; }
+  h1 { margin-top: 3.5rem; padding-bottom: .3rem; border-bottom: 3px solid #1f5fbf; }
+  body > h1:first-child { margin-top: 0; border: 0; }
+  h2 { margin-top: 2.4rem; }
+  img { max-width: 100%; height: auto; display: block; margin: 1rem auto .3rem; border: 1px solid #ddd; border-radius: 4px; }
+  table { border-collapse: collapse; margin: 1rem 0; display: block; overflow-x: auto; }
+  th, td { border: 1px solid #c8c8c8; padding: .35rem .7rem; text-align: left; }
+  th { background: #f1f1f1; }
+  blockquote { margin: .6rem 0 1rem; padding: .4rem 1rem; border-left: 4px solid #d9a400; background: #fdf7e3; }
+  blockquote p { margin: .4rem 0; }
+  sub a { font-size: .8rem; color: #777; text-decoration: none; }
+  sub a::before { content: "\1F4F7\00A0"; }
+  mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+  @media print {
+    body { font-size: 11pt; max-width: none; margin: 0; }
+    h1 { break-before: page; } body > h1:first-child { break-before: auto; }
+    h2, h3 { break-after: avoid; } blockquote, table, img { break-inside: avoid; }
+  }
+</style>
+<script>
+  MathJax = { tex: { inlineMath: [["\\(", "\\)"]], displayMath: [["\\[", "\\]"]] } };
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+<h1>Physik-Skriptum</h1>
+<p><a id="inhalt"></a></p>
+<ul>
+<li><a href="#01-groessen-und-messen">1 Physikalische Größen und Messen</a></li>
+<li><a href="#02-bezugssysteme-und-schwerpunkt">2 Kinematik: Bezugssysteme und Schwerpunkt</a></li>
+<li><a href="#03-gleichfoermige-bewegung">3 Kinematik der Translation: gleichförmige Bewegung</a></li>
+<li><a href="#04-beschleunigte-bewegung">4 Gleichmäßig beschleunigte Bewegung</a></li>
+<li><a href="#05-fall-wurf-ueberlagerung">5 Freier Fall, Würfe und Überlagerung</a></li>
+<li><a href="#06-rotation">6 Kinematik der Rotation</a></li>
+<li><a href="#formelsammlung">Formelsammlung</a></li>
+<li><a href="#anmerkungen">Anmerkungen zur Abschrift</a></li>
+</ul>
+<p><a id="01-groessen-und-messen"></a></p>
+<h1>1 Physikalische Größen und Messen</h1>
+<p><sub>Heft Seite 1</sub></p>
+<p>Jede Messung ist ein <strong>Vergleich</strong> mit einer <strong>Maßeinheit</strong>. Die Maßzahl bei einer physikalisch gemessenen Größe gibt
+an, wie <strong>oft</strong> die Maßeinheit in ihr enthalten ist.</p>
+<p>\[G = \{G\} \cdot [G]\]</p>
+<ul>
+<li>\(G\) … physikalische Größe</li>
+<li>\(\{G\}\) … Maßzahl</li>
+<li>\([G]\) … Maßeinheit</li>
+</ul>
+<h2>1.1 SI-System und Basisgrößen</h2>
+<p>Um weltweit vergleichbare Messungen durchführen zu können, hat man sich auf das internationale Einheitensystem
+(<strong>SI-System</strong>) geeinigt. Es zeigte sich, dass alle messbaren Größen durch nur <strong>7 Grund-</strong> bzw. <strong>Basisgrößen</strong>
+ausgedrückt werden können.</p>
+<table>
+<thead>
+<tr>
+<th>Größe</th>
+<th>Größensymbol</th>
+<th>Einheit</th>
+<th>Einheitensymbol</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Länge</td>
+<td>\(l\)</td>
+<td>Meter</td>
+<td>m</td>
+</tr>
+<tr>
+<td>Zeit</td>
+<td>\(t\)</td>
+<td>Sekunde</td>
+<td>s</td>
+</tr>
+<tr>
+<td>Masse</td>
+<td>\(m\)</td>
+<td>Kilogramm</td>
+<td>kg</td>
+</tr>
+<tr>
+<td>Temperatur</td>
+<td>\(T\)</td>
+<td>Kelvin</td>
+<td>K</td>
+</tr>
+<tr>
+<td>Stromstärke</td>
+<td>\(I\)</td>
+<td>Ampere</td>
+<td>A</td>
+</tr>
+<tr>
+<td>Lichtstärke</td>
+<td>\(I_v\)</td>
+<td>Candela</td>
+<td>cd</td>
+</tr>
+<tr>
+<td>Stoffmenge</td>
+<td>\(n\)</td>
+<td>Mol</td>
+<td>mol</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Bemerkung:</strong> Eine <strong>Basisgröße</strong> benötigt eine genaue <strong>Realisierungsvorschrift</strong>, um festgelegt werden zu können.</p>
+</blockquote>
+<p><sub>Heft Seite 2</sub></p>
+<p>Realisierungsvorschrift, z. B.: 1 Meter ist die Strecke, die Licht in einer Zeit von (gerundet)
+\(\approx 3{,}3 \cdot 10^{-9}\ \text{s}\) zurücklegt. (Alte Definition: Urmeter.)</p>
+<p>\[1\ \text{s} = \frac{1\ \text{d}}{24 \cdot 60 \cdot 60} = \frac{1\ \text{d}}{86\,400}\]</p>
+<h2>1.2 Abgeleitete Größen</h2>
+<p>Die aus den Basiseinheiten abgeleiteten Größen (<strong>abgeleitete Größen</strong>) werden mit Hilfe ihrer <strong>Definitionsgleichung</strong>
+aus den Basisgrößen erhalten.</p>
+<p>Beispiel: \(v = \dfrac{s}{t}\), \(\quad [v] = \dfrac{\text{m}}{\text{s}}\)</p>
+<h2>1.3 Skalare und vektorielle Größen</h2>
+<p>Eine <strong>skalare Größe</strong> (Skalar) ist durch Angabe einer Einheit und einer Maßzahl vollständig bestimmt. Sie ist eine
+nicht gerichtete Größe.</p>
+<p>Eine <strong>vektorielle Größe</strong> (gerichtete Größe) wird durch die Angabe ihres Betrags, ihrer Richtung und Einheit
+vollständig beschrieben, z. B. \(\vec v\), \(\vec p\) (Impuls). Vektorielle Größen werden mit einem Pfeil markiert.</p>
+<h2>1.4 Messfehler</h2>
+<p>Bei jeder Messung sind Messfehler unvermeidbar; auch digitale Messgeräte verhindern keine Fehler.</p>
+<p><sub>Heft Seite 3</sub></p>
+<p><strong>Statistischer Fehler / zufälliger Fehler</strong></p>
+<ul>
+<li>Ungenauigkeiten beim Ablesen</li>
+<li>Schwankung einer physikalischen Größe bei der Messung, die Einfluss auf das Messergebnis nehmen</li>
+<li>Abweichungen in beide Richtungen</li>
+<li>Solche durch Zufälligkeiten hervorgerufene Fehler heißen statistische Fehler und sind mathematisch erfassbar.</li>
+</ul>
+<p><strong>Systematische Fehler</strong></p>
+<ul>
+<li>Systematische Fehler sind schwer erkennbar, und ihre Auswirkungen sind daher oft nicht bekannt.</li>
+<li>Sie sind mathematisch schwer bzw. nicht erfassbar.</li>
+<li>Beispiel: falsch geeichte Messgeräte</li>
+</ul>
+<p><strong>Absoluter bzw. relativer Fehler</strong></p>
+<p>\[\Delta x = x - x_0\]</p>
+<ul>
+<li>\(x_0\) … Sollwert</li>
+<li>\(x\) … Messwert</li>
+</ul>
+<p>Der absolute Fehler ist die Differenz zwischen Ist- und Sollwert einer Messung. Sehr oft ist nur der Betrag von
+Interesse:</p>
+<p>\[\boxed{\Delta x = |x - x_0|} \qquad \Delta x\ \text{… absoluter Fehler}\]</p>
+<ul>
+<li>relativer Fehler: \(\dfrac{\Delta x}{x_0}\)</li>
+<li>prozentueller Fehler: \(\dfrac{\Delta x}{x_0} \cdot 100\)</li>
+</ul>
+<p><strong>Beispiel 1.1:</strong> \(x_0 = 5\ \text{m}^2\), \(x = 4\ \text{m}^2\)</p>
+<p>\[\Delta x = |x - x_0| = |4 - 5| = |-1| = 1\ \text{m}^2\]</p>
+<p>\[\frac{\Delta x}{x_0} = \frac{1\ \text{m}^2}{5\ \text{m}^2} = \frac{1}{5} = \frac{2}{10} = 0{,}2\]</p>
+<p><sub>Heft Seite 4</sub></p>
+<p>\[\frac{\Delta x}{x_0} \cdot 100 = 20\ \%\]</p>
+<h2>1.5 Messen großer und kleiner Größen</h2>
+<p>\[3\,000\,000\,000\ \text{m} = 3 \cdot 10^{9}\ \text{m} = 3\ \text{Gm}\]</p>
+<p>\[0{,}000\,003\ \text{m} = 3 \cdot 10^{-6}\ \text{m} = 3\ \text{µm}\]</p>
+<p>Beim Messen treten oft sehr <strong>kleine</strong> (Nanotechnologie) oder auch sehr <strong>große</strong> (Informationstechnologie)
+<strong>Maßzahlen</strong> auf. Es hat sich bewährt, in diesem Fall auf Grund der Übersichtlichkeit Bruchteile oder <strong>Vielfache</strong>
+einer Maßeinheit zu verwenden. Man benützt dazu im Allgemeinen <strong>Zehnerpotenzen</strong> (normierte Gleitkommadarstellung) mit
+positiven bzw. negativen Vorzeichen und setzt vor die Einheit Vorsätze (Abkürzungen der Zehnerpotenzen).</p>
+<p>Beispiele:</p>
+<p>\[30\,000\ \text{N} = 3 \cdot 10^{4}\ \text{N} = 30 \cdot 10^{3}\ \text{N} = 30\ \text{kN}\]</p>
+<p>\[0{,}000\,04\ \text{A} = 4 \cdot 10^{-5}\ \text{A} = 4 \cdot 10^{1} \cdot 10^{-1} \cdot 10^{-5}\ \text{A} = 40 \cdot 10^{-6}\ \text{A} = 40\ \text{µA}\]</p>
+<p><strong>Umrechnung km/h ↔ m/s</strong></p>
+<p>\[1\ \frac{\text{km}}{\text{h}} = \frac{10^{3}\ \text{m}}{3600\ \text{s}} = \frac{10^{3}\ \text{m}}{3{,}6 \cdot 10^{3}\ \text{s}} = \frac{1}{3{,}6}\ \frac{\text{m}}{\text{s}}\]</p>
+<p>\[x\ \frac{\text{km}}{\text{h}} = \frac{x}{3{,}6}\ \frac{\text{m}}{\text{s}} \qquad\qquad x\ \frac{\text{m}}{\text{s}} = x \cdot 3{,}6\ \frac{\text{km}}{\text{h}}\]</p>
+<blockquote>
+<p><strong>Merkregel:</strong> \(v\,[\text{km/h}] \xrightarrow{\ :3{,}6\ } v\,[\text{m/s}]\) und \(v\,[\text{m/s}] \xrightarrow{\ \cdot 3{,}6\ } v\,[\text{km/h}]\)</p>
+</blockquote>
+<p><sub>Heft Seite 5</sub></p>
+<p>\[36\ \text{km/h} \xrightarrow{\ :3{,}6\ } 10\ \text{m/s} \qquad\qquad 15\ \text{m/s} \xrightarrow{\ \cdot 3{,}6\ } 54\ \text{km/h}\]</p>
+<h2>1.6 Abgeleitete Größen – Beispiele</h2>
+<p><strong>Definition der mittleren Geschwindigkeit</strong></p>
+<p>\[\text{mittlere Geschwindigkeit} = \frac{\text{zurückgelegter Weg}}{\text{benötigte Zeit}}\]</p>
+<p>\[\bar v = \frac{\Delta s}{\Delta t} = \frac{s_2 - s_1}{t_2 - t_1}\]</p>
+<ul>
+<li>\(\Delta s\) … Wegstrecke</li>
+<li>\(\Delta t\) … Zeitdauer</li>
+<li>\(\Delta\) (Delta) steht mathematisch für eine Differenz</li>
+</ul>
+<p>Kommentar: Mit \(s_1 = 0\) und \(t_1 = 0\) (also \(t_2 = t\), \(s_2 = s\)):</p>
+<p>\[\bar v = \frac{s_2 - 0}{t_2 - 0} = \frac{s_2}{t_2} = \frac{s}{t} \qquad\Rightarrow\qquad \bar v \mathrel{\widehat{=}} \frac{s}{t}\]</p>
+<p>\[[\bar v] = \frac{[\Delta s]}{[\Delta t]} = \frac{\text{m}}{\text{s}}\]</p>
+<p><strong>Definition der mittleren Beschleunigung</strong></p>
+<p>\[\text{mittlere Beschleunigung} = \frac{\text{Geschwindigkeitsveränderung}}{\text{benötigte Zeit}}\]</p>
+<p>\[\bar a = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1} \qquad\qquad \bar a \mathrel{\widehat{=}} \frac{\Delta v}{t}\]</p>
+<ul>
+<li>\(\Delta v\) … Geschwindigkeitsänderung</li>
+<li>\(\Delta t\) … Zeitdauer</li>
+</ul>
+<p>\[[\bar a] = \frac{[\Delta v]}{[\Delta t]} = \frac{\text{m/s}}{\text{s}} = \frac{\text{m}}{\text{s}^2}\]</p>
+<p>Nebenrechnung: \(\dfrac{\;\frac{\text{m}}{\text{s}}\;}{\frac{\text{s}}{1}} = \dfrac{\text{m}}{\text{s}} \cdot \dfrac{1}{\text{s}} = \dfrac{\text{m}}{\text{s}^2}\)</p>
+<blockquote>
+<p><strong>Kommentar:</strong> Die momentane Geschwindigkeit / Beschleunigung kann nach obigen Formeln nicht bestimmt werden.</p>
+</blockquote>
+<p><sub>Heft Seite 6</sub></p>
+<h2>1.7 Beispiele für weitere abgeleitete Größen</h2>
+<p><strong>Kraft \(F\)</strong></p>
+<p>\[F = m \cdot a \qquad [F] = [m \cdot a] = [m] \cdot [a] = \text{kg} \cdot \frac{\text{m}}{\text{s}^2} = \text{Newton (N)}\]</p>
+<p>Für Größen, die häufig verwendet werden, hat man eigene Einheitennamen festgelegt.</p>
+<p><strong>Impuls \(p\)</strong></p>
+<p>\[p = m \cdot v \qquad [p] = [m \cdot v] = [m] \cdot [v] = \text{kg} \cdot \frac{\text{m}}{\text{s}} = \text{kg} \cdot \frac{\text{m}}{\text{s}^2} \cdot \text{s} = \text{N}\,\text{s}\]</p>
+<p><strong>Arbeit \(W\)</strong></p>
+<p>\[W = F \cdot s \qquad [W] = [F] \cdot [s] = \text{N}\,\text{m} = \text{Joule (J)}\]</p>
+<p><strong>Kinetische Energie \(E_{kin}\)</strong></p>
+<p>\[E_{kin} = \frac{m \cdot v^2}{2} \qquad [E_{kin}] = \frac{[m] \cdot [v^2]}{[2]} = \frac{\text{kg} \cdot (\text{m/s})^2}{1} = \frac{\text{kg} \cdot \text{m}}{\text{s}^2} \cdot \text{m} = \text{N}\,\text{m} = \text{Joule (J)}\]</p>
+<blockquote>
+<p><strong>Bemerkung:</strong> Energie und Arbeit besitzen dieselbe Einheit.</p>
+</blockquote>
+<p><strong>Druck \(p\)</strong></p>
+<p>\[p = \frac{F}{A} \qquad [p] = \frac{[F]}{[A]} = \frac{\text{N}}{\text{m}^2} = \text{Pascal (Pa)} \qquad\qquad 10^{5}\ \text{Pa} = 1\ \text{bar}\]</p>
+<p><strong>Beispiel 1.2:</strong> Ein Elefant wiegt 2000 kg, ein Fuß hat ca. eine Standfläche von 20 × 20 Zentimeter. Eine Frau wiegt 50 kg.
+Ein Stöckelschuh hat eine Standfläche von (vorne 4 × 4 Zentimeter, hinten 1 cm²)</p>
+<p><sub>Heft Seite 7</sub></p>
+<p>\(= 17\ \text{cm}^2\).</p>
+<p>\[p = \frac{F}{A} \mathrel{\widehat{=}} \frac{F_g}{A} \qquad F_g = m \cdot g \qquad g \approx 10\ \text{m/s}^2\]</p>
+<p>\(F_g\) … Gewichtskraft</p>
+<p>① Elefant (\(20 \cdot 20 = 400\ \text{cm}^2 = 400 \cdot 10^{-4}\ \text{m}^2\) je Fuß, 4 Füße):</p>
+<p>\[p = \frac{m \cdot g}{A} = \frac{2000 \cdot 10}{400 \cdot 10^{-4} \cdot 4} = 125\,000\ \text{Pa} = 1{,}25\ \text{bar}\]</p>
+<p>② Frau:</p>
+<p>\[p = \frac{m \cdot g}{A} = \frac{50 \cdot 10}{17 \cdot 10^{-4} \cdot 2} = 147\,058{,}8235\ \text{Pa} \approx 1{,}47\ \text{bar}\]</p>
+<p><strong>Dichte \(\rho\)</strong></p>
+<p>\[\rho = \frac{m}{V} \qquad [\rho] = \frac{[m]}{[V]} = \frac{\text{kg}}{\text{m}^3}\]</p>
+<p>Um den Zusammenhang zwischen der Masse und dem Raum, den ein Körper einnimmt, zu erhalten, wird die Größe der Dichte
+definiert.</p>
+<p><strong>Beispiel 1.3 (Schnee auf einem Dach):</strong></p>
+<p><img alt="Dachfläche 12,8 m mal 7,2 m" src="diagramme/dach.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Dachfläche mit den Maßen 12,8 m × 7,2 m.</p>
+</blockquote>
+<ul>
+<li>\(h_s\) … Schneehöhe, \(h_s = 25\ \text{cm} = 0{,}25\ \text{m}\)</li>
+<li>\(\rho = 0{,}2\ \dfrac{\text{kg}}{\text{dm}^3} = 200\ \dfrac{\text{kg}}{\text{m}^3}\)</li>
+<li>\(m_s\) … Schneemasse, \(m_s = ?\)</li>
+</ul>
+<p>\[\rho = \frac{m}{V} \qquad V = \frac{m}{\rho} \qquad m = \rho \cdot V \quad \text{mit } V = l \cdot b \cdot h \cdot 2\]</p>
+<p>\[m = \rho \cdot l \cdot b \cdot h \cdot 2 = 200 \cdot 12{,}8 \cdot 7{,}2 \cdot 0{,}25 \cdot 2 \;\nearrow\]</p>
+<blockquote>
+<p><strong>Lücke:</strong> Die Rechnung wird im Heft auf einer Seite fortgesetzt, die nicht fotografiert ist (siehe
+<a href="#anmerkungen">Anmerkungen</a>).</p>
+</blockquote>
+<p><sub>Heft Seite 8</sub></p>
+<p><strong>Beispiel 1.4 (Pyknometer):</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(m_{leer}\)</td>
+<td>17,3 g</td>
+</tr>
+<tr>
+<td>\(m_{Wasser}\) (gefüllt)</td>
+<td>42,6 g</td>
+</tr>
+<tr>
+<td>\(m_{pet}\) (gefüllt)</td>
+<td>37,8 g</td>
+</tr>
+<tr>
+<td>\(\rho_{pet}\)</td>
+<td>?</td>
+</tr>
+</tbody>
+</table>
+<p>\[m_{Wasser\ alleine} = 42{,}6\ \text{g} - 17{,}3\ \text{g} = 25{,}3\ \text{g}\]</p>
+<p>\[m_{pet\ alleine} = 37{,}8\ \text{g} - 17{,}3\ \text{g} = 20{,}5\ \text{g}\]</p>
+<p>\[\rho_{Wasser} = \frac{1\ \text{kg}}{\text{dm}^3} = \frac{1000\ \text{kg}}{\text{m}^3}\]</p>
+<p>① Berechnung von \(V\):</p>
+<p>\[\rho_w = \frac{m_w}{V} \;\Rightarrow\; V = \frac{m_w}{\rho_w} = \frac{25{,}3 \cdot 10^{-3}\ \text{kg}}{1000\ \frac{\text{kg}}{\text{m}^3}} = 2{,}53 \cdot 10^{-5}\ \text{m}^3 = 0{,}000\,025\,3\ \text{m}^3 \mathrel{\widehat{=}} 25{,}3\ \text{cm}^3\]</p>
+<p>② Dichte:</p>
+<p>\[\rho = \frac{m}{V} = \frac{20{,}5 \cdot 10^{-3}\ \text{kg}}{2{,}53 \cdot 10^{-5}\ \text{m}^3} = 810{,}28\ \frac{\text{kg}}{\text{m}^3}\]</p>
+<p><a id="02-bezugssysteme-und-schwerpunkt"></a></p>
+<h1>2 Kinematik: Bezugssysteme und Schwerpunkt</h1>
+<p>In der Kinematik werden Bewegungen, d. h. Ort, Geschwindigkeit und Beschleunigung eines Körpers als Funktion der Zeit
+untersucht, wobei nicht nach den Ursachen dafür gefragt wird.</p>
+<h2>2.1 Bezugssysteme</h2>
+<p>Ein Sachverhalt kann je nach Wahl des Bezugssystems (Bs) unterschiedlich aussehen. Es gibt keine absolute Bewegung (da
+beide aus ihrer Perspektive Recht haben), sondern immer nur eine Bewegung relativ zu einem Bezugssystem.</p>
+<p><sub>Heft Seite 9</sub></p>
+<h2>2.2 Inertialsysteme</h2>
+<p>Inertialsysteme (Is) sind Bezugssysteme, in denen das Trägheitsgesetz gilt. Diese bewegen sich gleichförmig zueinander,
+und es treten keine resultierenden äußeren Kräfte auf. In einem Is nehmen physikalische Gesetze ihre einfachste Form an.</p>
+<p><strong>Beispiel 2.1:</strong> Ein LKW fährt mit 70 km/h und wird von einem PKW, welcher mit 100 km/h fährt, überholt. Auf der
+gegenüberliegenden Fahrbahn kommt diesen ein Motorrad mit einer Geschwindigkeit von 50 km/h entgegen.</p>
+<p><img alt="Geschwindigkeitspfeile von LKW, PKW und Motorrad" src="diagramme/relativgeschwindigkeit.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Geschwindigkeitspfeile – LKW +70, PKW +100 nach rechts, Motorrad \(v_{MR} = -50\) km/h nach links.</p>
+</blockquote>
+<p>a) Bestimme die Beträge der relativen Geschwindigkeiten des LKWs und des Motorrads aus der Sicht des PKWs.</p>
+<p>\[v_{LKW,PKW} = v_{LKW} - v_{PKW} = 70\ \text{km/h} - 100\ \text{km/h} = -30\ \text{km/h}\]</p>
+<p>\[v_{MR,PKW} = v_{MR} - v_{PKW} = -50\ \text{km/h} - 100\ \text{km/h} = -150\ \text{km/h}\]</p>
+<p>\[v_{PKW,PKW} = v_{PKW} - v_{PKW} = 100\ \text{km/h} - 100\ \text{km/h} = 0\ \text{km/h}\]</p>
+<p>b) System LKW</p>
+<p>\[v_{LKW} = 70\ \text{km/h} - 70\ \text{km/h} = 0\ \text{km/h}\]</p>
+<p>\[v_{MR,LKW} = -50 - 70 = -120\ \text{km/h}\]</p>
+<p>\[v_{PKW,LKW} = 100 - 70 = 30\ \text{km/h}\]</p>
+<p><sub>Heft Seite 10</sub></p>
+<p>c) System Motorrad (MR)</p>
+<p>\[v_{MR} = (-50) - (-50) = 0\ \text{km/h}\]</p>
+<p>\[v_{LKW} = 70 - (-50) = 120\ \text{km/h}\]</p>
+<p>\[v_{PKW} = 100 - (-50) = 150\ \text{km/h}\]</p>
+<h2>2.3 Massenmittelpunkt</h2>
+<p>Im Rahmen der Kinematik wird meist die Bewegung eines Körpers oder eines Systems von Körpern durch die Bewegung ihres
+Massenmittelpunktes beschrieben. Die Position des Massenmittelpunkts (Mm) zweier Massen \(m_1\) und \(m_2\) berechnet sich
+als gewichteter Mittelwert zu:</p>
+<p>\[x_{Mm} = \frac{m_1 \cdot x_1 + m_2 \cdot x_2}{m_1 + m_2}\]</p>
+<p>\[y_{Mm} = \frac{m_1 \cdot y_1 + m_2 \cdot y_2}{m_1 + m_2}\]</p>
+<p>\[z_{Mm} = \frac{m_1 \cdot z_1 + m_2 \cdot z_2 + m_3 \cdot z_3 + \dots}{m_1 + m_2 + m_3 + \dots}\]</p>
+<p><strong>Beispiel 2.2:</strong> \(m_1\,(5\,|\,6)\), \(m_2\,(-2\,|\,-3)\), \(m_1 = m_2 = 5\ \text{kg}\)</p>
+<p><img alt="Massenmittelpunkt zweier Massen" src="diagramme/massenmittelpunkt-1.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Koordinatensystem mit den beiden Massenpunkten und ihrer Verbindungsgeraden.</p>
+</blockquote>
+<p>\[x_{Mm} = \frac{5 \cdot 5 + 5 \cdot (-2)}{5 + 5} = 1{,}5\ \text{dm}\]</p>
+<p>\[y_{Mm} = \frac{5 \cdot 6 + 5 \cdot (-3)}{5 + 5} = 1{,}5\ \text{dm}\]</p>
+<p><sub>Heft Seite 11</sub></p>
+<p><strong>Beispiel 2.3:</strong> \(m_1\,(6\,|\,4)\), \(m_2\,(3\,|\,-4)\), \(m_3\,(-4\,|\,3)\), \(m_1 = m_2 = m_3 = 10\ \text{kg}\)</p>
+<p><img alt="Massenmittelpunkt dreier Massen" src="diagramme/massenmittelpunkt-2.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Dreieck aus den drei Massenpunkten im Koordinatensystem, mit den Schwerlinien.</p>
+</blockquote>
+<p>\[x_{Mm} = \frac{10 \cdot 6 + 10 \cdot 3 + 10 \cdot (-4)}{30} = \frac{50}{30} = 1{,}\dot{6}\ \text{m}\]</p>
+<p>\[y_{Mm} = \frac{10 \cdot 4 + 10 \cdot (-4) + 10 \cdot 3}{30} = 1\ \text{m}\]</p>
+<h2>2.4 Flächenschwerpunkte</h2>
+<p>Herleitung aus dem Massenmittelpunkt mit \(m = \rho \cdot V\) und \(V = A \cdot d\) (\(A\) … Fläche, \(d\) … Dicke); \(\rho\) und
+\(d\) kürzen sich:</p>
+<p>\[x_{Mm} = \frac{m_1 \cdot x_1 + m_2 \cdot x_2}{m_1 + m_2} = \frac{\rho \cdot V_1 \cdot x_1 + \rho \cdot V_2 \cdot x_2}{\rho \cdot V_1 + \rho \cdot V_2} = \frac{\rho \cdot A_1 \cdot d \cdot x_1 + \rho \cdot A_2 \cdot d \cdot x_2}{\rho \cdot A_1 \cdot d + \rho \cdot A_2 \cdot d}\]</p>
+<p>\[x_{Mm} = \frac{A_1 \cdot x_1 + A_2 \cdot x_2}{A_1 + A_2} \qquad y_{Mm} = \frac{A_1 \cdot y_{1s} + A_2 \cdot y_{2s}}{A_1 + A_2} \qquad z_{Mm} = \frac{d}{2}\]</p>
+<p><sub>Heft Seite 12</sub></p>
+<p><strong>Beispiel 2.4:</strong> Zusammengesetzte Fläche aus drei Rechtecken (Maße in mm)</p>
+<p><img alt="Zusammengesetzte Fläche mit Schwerpunkt" src="diagramme/flaechenschwerpunkt-1.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> \(A_1\) von (10 | 10) bis (50 | 30), \(A_2\) von (50 | 10) bis (70 | 90), \(A_3\) von (70 | 50) bis (110 | 90).</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>\(\Delta x\)</th>
+<th>\(\Delta y\)</th>
+<th>Fläche</th>
+<th>\(S_x\)</th>
+<th>\(S_y\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(A_1\)</td>
+<td>\(50 - 10 = 40\) mm</td>
+<td>\(30 - 10 = 20\) mm</td>
+<td>\(20 \cdot 40 = 800\ \text{mm}^2\)</td>
+<td>\(\frac{50 + 10}{2} = 30\) mm</td>
+<td>\(\frac{30 + 10}{2} = 20\) mm</td>
+</tr>
+<tr>
+<td>\(A_2\)</td>
+<td>\(70 - 50 = 20\) mm</td>
+<td>\(90 - 10 = 80\) mm</td>
+<td>\(80 \cdot 20 = 1600\ \text{mm}^2\)</td>
+<td>\(\frac{70 + 50}{2} = 60\) mm</td>
+<td>\(\frac{90 + 10}{2} = 50\) mm</td>
+</tr>
+<tr>
+<td>\(A_3\)</td>
+<td>\(110 - 70 = 40\) mm</td>
+<td>\(90 - 50 = 40\) mm</td>
+<td>\(40 \cdot 40 = 1600\ \text{mm}^2\)</td>
+<td>\(\frac{110 + 70}{2} = 90\) mm</td>
+<td>\(\frac{90 + 50}{2} = 70\) mm</td>
+</tr>
+</tbody>
+</table>
+<p>\[x_{Mm} = \frac{A_1 \cdot x_{1s} + A_2 \cdot x_{2s} + A_3 \cdot x_{3s}}{A_1 + A_2 + A_3} = \frac{800 \cdot 30 + 1600 \cdot 60 + 1600 \cdot 90}{800 + 1600 + 1600} = 66\ \text{mm}\]</p>
+<p><sub>Heft Seite 13</sub></p>
+<p>\[y_{Mm} = \frac{A_1 \cdot y_{1s} + A_2 \cdot y_{2s} + A_3 \cdot y_{3s}}{A_1 + A_2 + A_3} = \frac{800 \cdot 20 + 1600 \cdot 50 + 1600 \cdot 70}{800 + 1600 + 1600} = 52\ \text{mm}\]</p>
+<p><strong>Beispiel 2.5:</strong> Rechteck mit herausgeschnittenem Quadrat (Maße in mm)</p>
+<p><img alt="Rechteck mit Ausschnitt und Schwerpunkt" src="diagramme/flaechenschwerpunkt-2.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Rechteck \(A_1\) von (0 | 0) bis (100 | 20); daraus ist ein Quadrat \(A_2\) mit 15 mm Seitenlänge von
+(12,5 | 2,5) bis (27,5 | 17,5) herausgeschnitten (in der Skizze mit „A3“ beschriftet).</p>
+</blockquote>
+<p>\[x_{Mm} = \frac{A_1 \cdot x_{1s} - A_2 \cdot x_{2s}}{A_1 - A_2} \qquad y_{Mm} = \frac{A_1 \cdot y_{1s} - A_2 \cdot y_{2s}}{A_1 - A_2}\]</p>
+<blockquote>
+<p><strong>Merke:</strong> Werden Flächen / Teile aus einem Objekt herausgeschnitten, so wird dies in der Schwerpunktformel
+entsprechend berücksichtigt!</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>\(\Delta x\)</th>
+<th>\(\Delta y\)</th>
+<th>Fläche</th>
+<th>\(x_s\)</th>
+<th>\(y_s\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(A_1\)</td>
+<td>\(100 - 0 = 100\) mm</td>
+<td>\(20 - 0 = 20\) mm</td>
+<td>\(100 \cdot 20 = 2000\ \text{mm}^2\)</td>
+<td>\(\frac{100 + 0}{2} = 50\) mm</td>
+<td>\(\frac{20 + 0}{2} = 10\) mm</td>
+</tr>
+<tr>
+<td>\(A_2\)</td>
+<td>\(27{,}5 - 12{,}5 = 15\) mm</td>
+<td>\(17{,}5 - 2{,}5 = 15\) mm</td>
+<td>\(15 \cdot 15 = 225\ \text{mm}^2\)</td>
+<td>\(\frac{27{,}5 + 12{,}5}{2} = 20\) mm</td>
+<td>\(\frac{17{,}5 + 2{,}5}{2} = 10\) mm</td>
+</tr>
+</tbody>
+</table>
+<p><sub>Heft Seite 14</sub></p>
+<p>\[x_{Mm} = \frac{A_1 \cdot x_{s1} - A_2 \cdot x_{s2}}{A_1 - A_2} = \frac{2000 \cdot 50 - 225 \cdot 20}{2000 - 225} \approx 53{,}8\ \text{mm}\]</p>
+<p>\[y_{Mm} = \frac{A_1 \cdot y_{s1} - A_2 \cdot y_{s2}}{A_1 - A_2} = \frac{2000 \cdot 10 - 225 \cdot 10}{2000 - 225} = 10\ \text{mm}\]</p>
+<p><em>(Die beiden Ergebnisse sind im Heft nicht ausgerechnet; hier ergänzt.)</em></p>
+<p><a id="03-gleichfoermige-bewegung"></a></p>
+<h1>3 Kinematik der Translation: gleichförmige Bewegung</h1>
+<p><img alt="Translation und Rotation im Vergleich" src="diagramme/translation-rotation.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Gegenüberstellung von <strong>Translation</strong> (alle Punkte eines Körpers bewegen sich parallel, gleiche
+Geschwindigkeitspfeile) und <strong>Rotation</strong> (Scheibe dreht sich um eine Achse, Pfeile \(v_1\), \(v_2\) in verschiedenem
+Abstand); darunter eine schiefe Ebene mit rollendem Körper.</p>
+</blockquote>
+<p>Auf der Nachbarseite ist ein Arbeitsblatt eingeklebt, das auf den Fotos nur teilweise sichtbar ist. Erkennbar ist die
+Zuordnung:</p>
+<table>
+<thead>
+<tr>
+<th>Bewegung</th>
+<th>Art</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ball, der eine schiefe Ebene hinab rollt</td>
+<td>Translation + Rotation</td>
+</tr>
+<tr>
+<td>Frisbee</td>
+<td>Translation + Rotation</td>
+</tr>
+<tr>
+<td>Kabinen eines Riesenrades</td>
+<td>Translation</td>
+</tr>
+<tr>
+<td>Seilbahngondel</td>
+<td>Translation</td>
+</tr>
+<tr>
+<td>Zeiger einer Uhr</td>
+<td>Rotation</td>
+</tr>
+<tr>
+<td>Räder</td>
+<td>Rotation</td>
+</tr>
+</tbody>
+</table>
+<h2>3.1 Geradlinige gleichförmige Bewegung</h2>
+<p><sub>Heft Seite 15</sub></p>
+<p><strong>Beispiel 3.1:</strong> Ein Radfahrer bewegt sich mit einer konstanten Geschwindigkeit von 5 m/s. Zeichne das a-t-, v-t- und
+s-t-Diagramm im Intervall [0 s; 3 s].</p>
+<p>\[v = \frac{\Delta s}{\Delta t} \mathrel{\widehat{=}} \frac{s}{t} = 5\ \text{m/s} = \text{konstant}\]</p>
+<p>\[a = \frac{v_2 - v_1}{t} = \frac{5\ \text{m/s} - 5\ \text{m/s}}{t} = 0\ \text{m/s}^2\]</p>
+<p><img alt="a-t- und v-t-Diagramm des Radfahrers" src="diagramme/radfahrer-a-v.svg" /></p>
+<blockquote>
+<p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a = 0\) (liegt auf der t-Achse).</p>
+<p><strong>v-t-Diagramm:</strong> waagrechte Gerade bei \(v = 5\) m/s von \(t = 0\) bis \(t = 3\) s. Die Rechteckfläche darunter ist der
+zurückgelegte Weg: \(\Delta s \mathrel{\widehat{=}} A\), \(\Delta s = v \cdot \Delta t\).</p>
+</blockquote>
+<p>Der zurückgelegte Weg entspricht immer der Fläche unter der Kurve im v-t-Diagramm. Achte dabei auf den Maßstab.</p>
+<p><sub>Heft Seite 16</sub></p>
+<p><strong>s-t-Diagramm</strong></p>
+<p>\[v = \frac{s}{t} \;\rightarrow\; s = v \cdot t \qquad s = 5 \cdot t\]</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>0,5</th>
+<th>1</th>
+<th>1,5</th>
+<th>2</th>
+<th>2,5</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(s\) [m]</td>
+<td>0</td>
+<td>2,5</td>
+<td>5</td>
+<td>7,5</td>
+<td>10</td>
+<td>12,5</td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="s-t-Diagramm des Radfahrers" src="diagramme/radfahrer-s.svg" /></p>
+<blockquote>
+<p><strong>s-t-Diagramm:</strong> Gerade \(s(t)\) durch den Ursprung bis (3 s | 15 m), mit Steigungsdreieck zwischen \(t_1 = 1\) s und
+\(t_2 = 2{,}5\) s.</p>
+</blockquote>
+<p>\[\Delta s = s_2 - s_1 = 12{,}5 - 5 = 7{,}5\ \text{m} \qquad \Delta t = t_2 - t_1 = 2{,}5 - 1 = 1{,}5\ \text{s}\]</p>
+<p>\[v = \frac{7{,}5\ \text{m}}{1{,}5\ \text{s}} = 5\ \text{m/s}\]</p>
+<p>\(k\) … Steigung:</p>
+<p>\[k = \frac{\Delta y}{\Delta x} \mathrel{\widehat{=}} \frac{\Delta s}{\Delta t} \mathrel{\widehat{=}} v \qquad \text{(Definition von } v\text{)}\]</p>
+<blockquote>
+<p>⇒ <strong>Die Steigung</strong> der Kurve im <strong>s-t-Diagramm</strong> bei der <strong>gleichförmigen</strong> Bewegung <strong>entspricht der
+Geschwindigkeit.</strong></p>
+</blockquote>
+<p><strong>Zusammenfassung</strong></p>
+<ul>
+<li>Zwischen dem Weg \(s\) und der Zeit \(t\) besteht ein linearer Zusammenhang. Es gilt: \(s(t) = v \cdot t\)</li>
+<li>Die Darstellung des zurückgelegten Weges im s(t)-Diagramm ist eine Gerade.</li>
+<li>Die Steigung der Gerade ist eine Maßzahl für die Geschwindigkeit. Je größer die Geschwindigkeit, desto steiler die
+  Gerade.</li>
+</ul>
+<p><sub>Heft Seite 17</sub></p>
+<p><strong>Beispiel 3.2 – Fußgänger:</strong> Strecke 2 km in 25 min zurückgelegt.</p>
+<p>\[v = \frac{s}{t} = \frac{2 \cdot 1000\ \text{m}}{25 \cdot 60\ \text{s}} = 1{,}\dot{3}\ \text{m/s} \xrightarrow{\ \cdot 3{,}6\ } 4{,}8\ \text{km/h}\]</p>
+<p><strong>Beispiel 3.3 – Lichtjahr:</strong> Ein Lichtjahr ist jene Entfernung, die <strong>Licht</strong> in <strong>einem Jahr</strong> zurücklegt.</p>
+<p>\[c = 300\,000\ \text{km/s} \qquad v = \frac{s}{t} \;\rightarrow\; s = v \cdot t\]</p>
+<p>\[v = 300\,000\ \text{km/s} \qquad t = 1 \cdot 365 \cdot 24 \cdot 60 \cdot 60\ \text{s} \quad \text{(1 Jahr in Sekunden)}\]</p>
+<p>\[s = 3 \cdot 10^{5} \cdot 365 \cdot 24 \cdot 60 \cdot 60 = 9{,}4608 \cdot 10^{12}\ \text{km} = 9{,}4608 \cdot 10^{15}\ \text{m}\]</p>
+<p>Einheitenkontrolle: \(s = v \cdot t = \dfrac{\text{km}}{\text{s}} \cdot \text{s} = \text{km}\)</p>
+<h2>3.2 Durchschnittsgeschwindigkeit</h2>
+<p><strong>Beispiel 3.4:</strong> Die erste Teilstrecke beträgt <strong>60 km</strong>, die zweite <strong>40 km</strong>. Ein LKW legt die erste Strecke mit
+<strong>30 km/h</strong>, die zweite mit <strong>80 km/h</strong> zurück. Wie lange dauert die ganze Fahrt in Minuten, und wie groß ist die
+Durchschnittsgeschwindigkeit der gesamten Fahrt?</p>
+<p><sub>Heft Seite 18</sub></p>
+<p>a) Fahrzeit, mit \(v = \dfrac{s}{t}\):</p>
+<p>\[v_1 = \frac{s_1}{t_1} \qquad v_2 = \frac{s_2}{t_2}\]</p>
+<p>\[t_{ges} = t_1 + t_2 = \frac{s_1}{v_1} + \frac{s_2}{v_2} = \frac{60}{30} + \frac{40}{80} = 2\ \text{h} + \frac{1}{2}\ \text{h} = 2\tfrac{1}{2}\ \text{h} = 150\ \text{min}\]</p>
+<p>b) Durchschnittsgeschwindigkeit:</p>
+<p>\[\boxed{\bar v = \frac{s_{ges}}{t_{ges}}}\]</p>
+<p>\[s_{ges} = s_1 + s_2 = 60 + 40 = 100\ \text{km} \qquad \bar v = \frac{100\ \text{km}}{2{,}5\ \text{h}} = 40\ \text{km/h}\]</p>
+<p><img alt="v-t- und s-t-Diagramm der LKW-Fahrt" src="diagramme/lkw-durchschnitt.svg" /></p>
+<blockquote>
+<p><strong>v-t-Diagramm:</strong> Stufen – 30 km/h von 0 bis 2 h (Fläche \(s_1\)), dann 80 km/h von 2 bis 2,5 h (Fläche \(s_2\)).</p>
+<p><strong>s-t-Diagramm:</strong> Knick bei (2 h | 60 km), Ende bei (2,5 h | 100 km); im zweiten Abschnitt
+\(v_2 = \frac{\Delta s}{\Delta t} = \frac{40}{0{,}5} = 80\) km/h. Die Verbindungsgerade vom Ursprung zum Endpunkt hat die
+Steigung \(\bar v = \frac{100}{2{,}5} = 40\) km/h.</p>
+</blockquote>
+<p><strong>Beispiel 3.5:</strong> Ein Autofahrer fährt 10 min mit 80 km/h und dann 15 min mit 65 km/h. Wie groß ist der insgesamt
+zurückgelegte Weg, und wie groß ist die Durchschnittsgeschwindigkeit?</p>
+<p>\[t_1 = 10\ \text{min} = \frac{10}{60}\ \text{h} = \frac{1}{6}\ \text{h} \qquad v_1 = 80\ \text{km/h}\]</p>
+<p>\[t_2 = 15\ \text{min} = \frac{15}{60}\ \text{h} = \frac{1}{4}\ \text{h} \qquad v_2 = 65\ \text{km/h}\]</p>
+<p>\[t_{ges} = t_1 + t_2 = \frac{1}{6}\ \text{h} + \frac{1}{4}\ \text{h} = \frac{2}{12} + \frac{3}{12} = \frac{5}{12}\ \text{h}\]</p>
+<p>\[v_1 = \frac{s_1}{t_1} \;\rightarrow\; s_1 = v_1 \cdot t_1 = 80 \cdot \frac{2}{12} = \frac{160}{12}\ \text{km} \approx 13{,}33\ \text{km}\]</p>
+<p><em>(Im Heft endet die Rechnung hier. Ergänzt:)</em></p>
+<p>\[s_2 = v_2 \cdot t_2 = 65 \cdot \frac{1}{4} = 16{,}25\ \text{km} \qquad s_{ges} = s_1 + s_2 \approx 29{,}58\ \text{km}\]</p>
+<p>\[\bar v = \frac{s_{ges}}{t_{ges}} = \frac{29{,}58\ \text{km}}{\frac{5}{12}\ \text{h}} = 71\ \text{km/h}\]</p>
+<p><sub>Heft Seite 19</sub></p>
+<h2>3.3 Verfolgungsaufgabe</h2>
+<p>Ein Radfahrer fährt um <strong>8 Uhr</strong> mit einer Geschwindigkeit von <strong>15 km/h</strong> los. Nach <strong>30 min</strong> folgt ein Auto mit
+<strong>50 km/h</strong>. In welcher Entfernung vom Start und um wie viel Uhr erreicht das Auto den Radfahrer?</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>\(v\) [km/h]</th>
+<th>\(t\) [h]</th>
+<th>\(s\) [km]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radfahrer (R)</td>
+<td>15</td>
+<td>\(x\)</td>
+<td>\(15x\)</td>
+</tr>
+<tr>
+<td>Auto (A)</td>
+<td>50</td>
+<td>\(x - 0{,}5\)</td>
+<td>\(50 \cdot (x - 0{,}5)\)</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="s-t-Diagramm der Verfolgungsaufgabe" src="diagramme/verfolgung.svg" /></p>
+<blockquote>
+<p><strong>s-t-Diagramm:</strong> Die Gerade des Radfahrers startet um 8:00, die steilere Gerade des Autos um 8:30; im Schnittpunkt
+holt das Auto den Radfahrer ein.</p>
+</blockquote>
+<p><strong>Bedingung bei der Verfolgungsaufgabe:</strong> gleiche Wege, d. h. \(s_R = s_A\)</p>
+<p>\[\begin{aligned}
+15x &amp;= 50 \cdot (x - 0{,}5) \\
+15x &amp;= 50x - 25 &amp;&amp; |\ -50x \\
+-35x &amp;= -25 &amp;&amp; |\ :(-35) \\
+x &amp;= \frac{25}{35} = \frac{5}{7} = 0{,}71428\ \text{h}
+\end{aligned}\]</p>
+<p>\[0{,}71428 \cdot 60 = 42{,}86\ \text{min} \qquad t_R = 42{,}86\ \text{min} \qquad t_A = 12{,}86\ \text{min}\]</p>
+<p>\[s_R = v_R \cdot t_R = 15 \cdot 0{,}71428 \approx 10{,}71\ \text{km}\]</p>
+<p>\[s_A = v_A \cdot t_A = 50 \cdot (0{,}71428 - 0{,}5) \approx 10{,}71\ \text{km}\]</p>
+<p>Das Auto erreicht den Radfahrer also rund 10,71 km vom Start, um ca. 8:43 Uhr. <em>(Uhrzeit ergänzt.)</em></p>
+<p><sub>Heft Seite 20</sub></p>
+<h2>3.4 Begegnungsaufgabe</h2>
+<p>Ein Auto (VW-Käfer) fährt um <strong>14:00 Uhr</strong> mit <strong>50 km/h</strong> von a in Richtung b. In b startet gleichzeitig ein zweites
+Auto (Ente) und fährt mit <strong>70 km/h</strong> in Richtung a. Um wie viel Uhr treffen sich die Fahrzeuge, und wie weit sind sie
+dann von a entfernt, wenn die Strecke <strong>240 km</strong> beträgt?</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>\(v\) [km/h]</th>
+<th>\(t\) [h]</th>
+<th>\(s\) [km]</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Käfer (K)</td>
+<td>50</td>
+<td>\(x\)</td>
+<td>\(50 \cdot x\)</td>
+</tr>
+<tr>
+<td>Ente (E)</td>
+<td>70</td>
+<td>\(x\)</td>
+<td>\(70 \cdot x\)</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="s-t-Diagramm der Begegnungsaufgabe" src="diagramme/begegnung.svg" /></p>
+<blockquote>
+<p><strong>s-t-Diagramm:</strong> Der Käfer startet bei \(s = 0\) und steigt, die Ente startet bei \(s = 240\) km und fällt; im
+Schnittpunkt treffen sie einander.</p>
+</blockquote>
+<p><strong>Bedingung bei der Begegnungsaufgabe:</strong> \(s_{ges} = s_K + s_E\)</p>
+<p>\[\begin{aligned}
+240 &amp;= 50x + 70x \\
+240 &amp;= 120x \\
+x &amp;= 2\ \text{h}
+\end{aligned}\]</p>
+<p>\[s_K = 50 \cdot 2 = 100\ \text{km} \qquad s_E = 70 \cdot 2 = 140\ \text{km} \qquad s_K + s_E = 240\ \text{km}\]</p>
+<p>Die Fahrzeuge treffen einander also um 16:00 Uhr, 100 km von a entfernt. <em>(Antwortsatz ergänzt.)</em></p>
+<p>Am Seitenende stehen drei angefangene Achsenkreuze (v-t mit Markierung 5 m/s, a-t, v-t mit 5 m/s bis 3 s) ohne
+weiteren Inhalt.</p>
+<p><a id="04-beschleunigte-bewegung"></a></p>
+<h1>4 Gleichmäßig beschleunigte Bewegung</h1>
+<p><sub>Heft Seite 21</sub></p>
+<h2>4.1 Gleichmäßig beschleunigte und gleichmäßig verzögerte Bewegung (geradlinig)</h2>
+<p><strong>Gleichmäßig beschleunigte Bewegung</strong></p>
+<p>\[a &gt; 0 \qquad \Delta v &gt; 0 \qquad \Delta v = v_2 - v_1 \qquad v_2 &gt; v_1\]</p>
+<p><img alt="Diagramme der gleichmäßig beschleunigten Bewegung" src="diagramme/beschleunigt-allgemein.svg" /></p>
+<blockquote>
+<p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a &gt; 0\).</p>
+<p><strong>v-t-Diagramm:</strong> steigende Gerade von \(v_1\) auf \(v_2\); die Fläche darunter ist \(\Delta s\). Sonderfall \(v_1 = 0\):
+Gerade durch den Ursprung, die Fläche \(\Delta s\) ist ein Dreieck.</p>
+<p><strong>s-t-Diagramm:</strong> nach oben gekrümmte Kurve \(s(t)\) (Parabel), wird immer steiler.</p>
+</blockquote>
+<p><strong>Gleichmäßig verzögerte Bewegung</strong></p>
+<p>\[a &lt; 0 \qquad \Delta v &lt; 0 \qquad \Delta v = v_2 - v_1 \qquad v_2 &lt; v_1\]</p>
+<p><img alt="Diagramme der gleichmäßig verzögerten Bewegung" src="diagramme/verzoegert-allgemein.svg" /></p>
+<blockquote>
+<p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a &lt; 0\) (im Heft ist nur das Achsenkreuz gezeichnet).</p>
+<p><strong>v-t-Diagramm:</strong> fallende Gerade von \(v_1\) auf \(v_2\). Sonderfall \(v_2 = 0\): Gerade fällt bis auf die t-Achse.</p>
+<p><strong>s-t-Diagramm:</strong> Kurve \(s(t)\) steigt zuerst steil und wird immer flacher.</p>
+<p><strong>Bemerkung:</strong> Man erhält in beiden Fällen für den zurückgelegten Weg die gleiche Formel:</p>
+</blockquote>
+<p><sub>Heft Seite 22</sub></p>
+<p>① beschleunigt (Rechteck plus Dreieck unter der Geraden):</p>
+<p>\[\Delta s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t\]</p>
+<p>② verzögert (Rechteck minus Dreieck, mit dem Betrag von \(\Delta v\)):</p>
+<p>\[\Delta s = v_1 \cdot t - \frac{1}{2} \cdot |\Delta v| \cdot t\]</p>
+<p>Da \(\Delta v\) bei der Verzögerung negativ ist, gilt in beiden Fällen:</p>
+<p>\[\Delta s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t\]</p>
+<p><strong>Weitere Formeln</strong></p>
+<p>\[a = \frac{\Delta v}{t} = \frac{v_2 - v_1}{t} \qquad |\ \cdot t\]</p>
+<p>\[a \cdot t = v_2 - v_1 \qquad |\ + v_1\]</p>
+<p>\[v_2 = a \cdot t + v_1 \qquad\qquad v_1 = v_2 - a \cdot t \qquad\qquad t = \frac{v_2 - v_1}{a}\]</p>
+<blockquote>
+<p><strong>Wichtig:</strong></p>
+<p>\[\Delta s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t\]</p>
+<p>\[\Delta s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t\]</p>
+<p>\[a = \frac{\Delta v}{t} \;\rightarrow\; \Delta v = a \cdot t\]</p>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2\]</p>
+</blockquote>
+<p><strong>Zeitunabhängige Formel für die Berechnung des Weges</strong></p>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t \qquad \text{mit } a = \frac{\Delta v}{t} \;\rightarrow\; t = \frac{\Delta v}{a}\]</p>
+<p>\[s = v_1 \cdot \frac{\Delta v}{a} + \frac{1}{2} \cdot \Delta v \cdot \frac{\Delta v}{a}\]</p>
+<p>\[s = \frac{v_1 \cdot (v_2 - v_1)}{a} + \frac{1}{2} \cdot \frac{(v_2 - v_1) \cdot (v_2 - v_1)}{a}\]</p>
+<p>\[s = \frac{v_1 \cdot v_2 - v_1^2}{a} + \frac{1}{2} \cdot \frac{v_2^2 - 2 v_1 v_2 + v_1^2}{a} \qquad \text{(binomische Formel!)}\]</p>
+<p>Ersten Bruch mit 2 erweitern und auf einen Bruchstrich schreiben:</p>
+<p>\[s = \frac{2 v_1 v_2 - 2 v_1^2 + v_2^2 - 2 v_1 v_2 + v_1^2}{2a} \qquad \text{(kürzen!)}\]</p>
+<p><sub>Heft Seite 23</sub></p>
+<p>\[\boxed{s = \frac{v_2^2 - v_1^2}{2 \cdot a}}\]</p>
+<p><strong>Zusammenfassung</strong></p>
+<p>Eine Bewegung heißt <strong>gleichmäßig</strong> beschleunigt bzw. <strong>verzögert</strong>, wenn die Beschleunigung nach Betrag und Richtung
+<strong>gleich bleibt</strong>. Somit sind diese Bewegungen immer <strong>geradlinige</strong> Bewegungen. In <strong>gleichen Zeitabständen</strong> ändert
+sich dabei die Geschwindigkeit um den gleichen Betrag ⇒ Die Geschwindigkeitsänderung pro Zeiteinheit ist <strong>konstant</strong>.</p>
+<p><sub>Heft Seite 24</sub></p>
+<p><strong>Beispiel 4.1:</strong> Ein Auto beschleunigt aus dem Stillstand mit 3 m/s².</p>
+<p>a) Zeichne das a-t-, v-t- und s-t-Diagramm im Intervall \(t \in [0\ \text{s}; 3\ \text{s}]\).</p>
+<p><img alt="a-t-, v-t- und s-t-Diagramm für a = 3 m/s²" src="diagramme/auto-beschleunigung.svg" /></p>
+<blockquote>
+<p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a = 3\) m/s².</p>
+</blockquote>
+<p>\[a = \frac{v_2 - v_1}{t} \;\rightarrow\; v_2 = a \cdot t \qquad v = 3 \cdot t\]</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>0,5</th>
+<th>1</th>
+<th>1,5</th>
+<th>2</th>
+<th>2,5</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(v\) [m/s]</td>
+<td>0</td>
+<td>1,5</td>
+<td>3</td>
+<td>4,5</td>
+<td>6</td>
+<td>7,5</td>
+<td>9</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>v-t-Diagramm:</strong> Gerade durch den Ursprung mit der Steigung 3 m/s², \(v = 3 \cdot t\).</p>
+</blockquote>
+<p>\[s = \underbrace{v_1 \cdot t}_{v_1 = 0\ \Rightarrow\ 0} + \frac{1}{2} \cdot a \cdot t^2 \;\Rightarrow\; s = \frac{1}{2} \cdot a \cdot t^2 \qquad s = \frac{1}{2} \cdot 3 \cdot t^2\]</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>0,25</th>
+<th>0,5</th>
+<th>0,75</th>
+<th>1</th>
+<th>1,5</th>
+<th>2</th>
+<th>2,5</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(s\) [m]</td>
+<td>0</td>
+<td>0,09375</td>
+<td>0,375</td>
+<td>0,84375</td>
+<td>1,5</td>
+<td>3,375</td>
+<td>6</td>
+<td>9,375</td>
+<td>13,5</td>
+</tr>
+</tbody>
+</table>
+<p>Rechenweg für einen Tabellenwert, z. B. \(t = 0{,}25\): \(\dfrac{0{,}25^2 \cdot 3}{2}\)</p>
+<p><sub>Heft Seite 25</sub></p>
+<blockquote>
+<p><strong>s-t-Diagramm:</strong> Parabel \(s = \frac{1}{2} \cdot a \cdot t^2 = \frac{1}{2} \cdot 3 \cdot t^2\) durch (1 | 1,5), (2 | 6) und
+(3 | 13,5).</p>
+</blockquote>
+<p><strong>Beispiel 4.2:</strong> Verzögerung mit \(v_1 = 9\ \text{m/s}\) und \(a = -3\ \text{m/s}^2\)</p>
+<p><img alt="a-t- und v-t-Diagramm der Verzögerung" src="diagramme/verzoegerung-a-v.svg" /></p>
+<blockquote>
+<p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a = -3\) m/s² von 0 bis 3 s.</p>
+</blockquote>
+<p>\[a = \frac{v_2 - v_1}{t} \;\Rightarrow\; v_2 = v_1 + a \cdot t \qquad v_2 = 9 - 3 \cdot t\]</p>
+<p>Für \(t\) die Werte 0 / 0,5 / 1 / 1,5 / 2 / 2,5 / 3 einsetzen.</p>
+<p><sub>Heft Seite 26</sub></p>
+<blockquote>
+<p><strong>v-t-Diagramm:</strong> fallende Gerade von (0 | 9) bis (3 | 0); die Dreiecksfläche darunter ist \(\Delta s\). Die Steigung
+der Geraden ist die Beschleunigung: \(a = \frac{\Delta v}{\Delta t} = k\).</p>
+</blockquote>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 \qquad \boxed{s = 9 \cdot t - \frac{3}{2} \cdot t^2}\]</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>0,25</th>
+<th>0,5</th>
+<th>1</th>
+<th>1,5</th>
+<th>1,75</th>
+<th>2</th>
+<th>2,5</th>
+<th>3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(s\) [m]</td>
+<td>0</td>
+<td>2,156</td>
+<td>4,125</td>
+<td>7,5</td>
+<td>10,125</td>
+<td>11,1563</td>
+<td>12</td>
+<td>13,125</td>
+<td>13,5</td>
+</tr>
+</tbody>
+</table>
+<p>Rechenweg für einen Tabellenwert, z. B. \(t = 0{,}5\): \(0{,}5 \cdot 9 - \frac{3}{2} \cdot 0{,}5^2\)</p>
+<p><img alt="s-t-Diagramm der Verzögerung mit Tangente und Sekante" src="diagramme/verzoegerung-s.svg" /></p>
+<blockquote>
+<p><strong>s-t-Diagramm:</strong> Kurve steigt zuerst steil und wird bis (3 | 13,5) immer flacher; eingezeichnet sind eine Tangente
+und eine Sekante.</p>
+</blockquote>
+<ul>
+<li><strong>Tangente:</strong> berührt die Kurve in einem Punkt.</li>
+<li><strong>Passante:</strong> geht an der Kurve vorbei.</li>
+<li><strong>Sekante:</strong> schneidet die Kurve in zwei Punkten. Die Steigung der Sekante ist die mittlere Geschwindigkeit:</li>
+</ul>
+<p>\[\bar v = \frac{\Delta s}{\Delta t} = \frac{s_2 - s_1}{t_2 - t_1} = \frac{13{,}5 - 0}{3 - 0} = 4{,}5\ \text{m/s}\]</p>
+<p><sub>Heft Seite 27</sub></p>
+<p><strong>Beispiel 4.3:</strong> \(v_1 = 40\ \text{km/h}\), \(a = 1{,}5\ \text{m/s}^2\), \(t = 10\ \text{s}\). Gesucht: \(v_2\) und \(s\).</p>
+<p>Formeln:</p>
+<p>\[a = \frac{v_2 - v_1}{t} \;\Rightarrow\; v_2 = v_1 + a \cdot t\]</p>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t \qquad s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 \qquad s = \frac{v_2^2 - v_1^2}{2 \cdot a}\]</p>
+<p>Endgeschwindigkeit:</p>
+<p>\[v_2 = v_1 + a \cdot t = \frac{40}{3{,}6} + 1{,}5 \cdot 10 = 26{,}\dot{1}\ \text{m/s}\]</p>
+<p>Weg, auf drei Arten gerechnet:</p>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = \frac{40}{3{,}6} \cdot 10 + \frac{1}{2} \cdot \left(26{,}\dot{1} - \frac{40}{3{,}6}\right) \cdot 10 = 186{,}11\ \text{m}\]</p>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 = \frac{40}{3{,}6} \cdot 10 + \frac{1}{2} \cdot 1{,}5 \cdot 10^2 = 186{,}\dot{1}\ \text{m}\]</p>
+<p>\[s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{26{,}11^2 - \left(\frac{40}{3{,}6}\right)^2}{2 \cdot 1{,}5} \approx 186{,}09\ \text{m}\]</p>
+<p>Die kleinen Unterschiede (im Heft 186,05 / 186,11 / 185,9 bzw. 186,09 m) entstehen nur durch das Runden von \(v_2\).</p>
+<p>Am Seitenende beginnt eine weitere Aufstellung (\(v_2 = 26{,}\dot{1}\) m/s, \(v_1 = 40\) km/h; \(v_1\), \(v_2\), \(a\), \(t\), \(s\) ohne
+Werte), die im Heft nicht weitergeführt ist.</p>
+<p><sub>Heft Seite 28</sub></p>
+<h2>4.2 Zusammengesetzte Bewegungen</h2>
+<p>Bisher haben wir die gleichförmige und die gleichmäßig beschleunigte Bewegung nur getrennt voneinander betrachtet. Im
+Alltag treten jedoch sehr oft Kombinationen dieser Bewegungsformen (zeitlich hintereinander oder zugleich) auf.</p>
+<p><strong>Beispiel 4.4 (Bremsvorgang):</strong></p>
+<p><img alt="v-t-Diagramm des Bremsvorgangs" src="diagramme/bremsvorgang.svg" /></p>
+<blockquote>
+<p><strong>v-t-Diagramm:</strong> Abschnitt I – 1 s lang konstant 75 km/h; Abschnitt II – gleichmäßige Verzögerung bis zum
+Stillstand.</p>
+</blockquote>
+<p>Abschnitt I (gleichförmig):</p>
+<p>\[v = \frac{s}{t} \;\rightarrow\; s_I = v \cdot t = \frac{75}{3{,}6} \cdot 1 = 20{,}8\ \text{m}\]</p>
+<p>Abschnitt II (gleichmäßig verzögert): \(v_1 = \dfrac{75}{3{,}6}\ \text{m/s}\), \(v_2 = 0\ \text{m/s}\), \(a = -2{,}5\ \text{m/s}^2\)</p>
+<p>\[a = \frac{v_2 - v_1}{t} \;\rightarrow\; t_{II} = \frac{v_2 - v_1}{a} = \frac{0 - \frac{75}{3{,}6}}{-2{,}5} = 8{,}\dot{3}\ \text{s}\]</p>
+<p>\[s_{II} = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{0^2 - \left(\frac{75}{3{,}6}\right)^2}{2 \cdot (-2{,}5)} = 86{,}81\ \text{m}\]</p>
+<p>Gesamt:</p>
+<p>\[t_B = t_I + t_{II} = 9{,}\dot{3}\ \text{s} \qquad s_B = s_I + s_{II} = 107{,}6\ \text{m}\]</p>
+<p><strong>Beispiel 4.5:</strong></p>
+<p><img alt="v-t-Diagramm mit drei Abschnitten" src="diagramme/drei-abschnitte.svg" /></p>
+<blockquote>
+<p><strong>v-t-Diagramm:</strong> Abschnitt I – von 0 auf 50 km/h in 5 s; Abschnitt II – von 50 auf 100 km/h zwischen 5 s und 13 s
+(8 s); Abschnitt III – konstant 100 km/h zwischen 13 s und 20 s (7 s).</p>
+</blockquote>
+<p>Abschnitt I: \(v_1 = 0\ \text{m/s}\), \(v_2 = \dfrac{50}{3{,}6}\ \text{m/s}\), \(t = 5\ \text{s}\)</p>
+<p>\[a = \frac{v_2 - v_1}{t} = \frac{\frac{50}{3{,}6} - 0}{5} = 2{,}78\ \text{m/s}^2\]</p>
+<p>\[s_I = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{\left(\frac{50}{3{,}6}\right)^2 - 0^2}{2 \cdot 2{,}78} = 34{,}72\ \text{m}\]</p>
+<p><sub>Heft Seite 29</sub></p>
+<p>Abschnitt II: \(v_1 = \dfrac{50}{3{,}6}\ \text{m/s}\), \(v_2 = \dfrac{100}{3{,}6}\ \text{m/s}\), \(t = 8\ \text{s}\)</p>
+<p>\[a = \frac{v_2 - v_1}{t} = \frac{\frac{100}{3{,}6} - \frac{50}{3{,}6}}{8} = 1{,}74\ \text{m/s}^2\]</p>
+<p>\[s_{II} = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{\left(\frac{100}{3{,}6}\right)^2 - \left(\frac{50}{3{,}6}\right)^2}{2 \cdot 1{,}74} = 166{,}29\ \text{m}\]</p>
+<p>Abschnitt III: Hier <strong>nicht</strong> mit den Formeln der beschleunigten Bewegung rechnen („Nein!“) – die Bewegung ist
+gleichförmig:</p>
+<p>\[v = \frac{s}{t} \;\rightarrow\; s_{III} = v \cdot t = \frac{100}{3{,}6} \cdot 7 = 194{,}4\ \text{m}\]</p>
+<p>Gesamt:</p>
+<p>\[s_{ges} = s_I + s_{II} + s_{III} = 395{,}46\ \text{m} \qquad t_{ges} = t_I + t_{II} + t_{III} = 20\ \text{s}\]</p>
+<p><em>(Mit ungerundetem \(a = 1{,}736\ \text{m/s}^2\) ergibt sich \(s_{II} = 166{,}67\) m und \(s_{ges} = 395{,}83\) m.)</em></p>
+<p><a id="05-fall-wurf-ueberlagerung"></a></p>
+<h1>5 Freier Fall, Würfe und Überlagerung</h1>
+<h2>5.1 Freier Fall</h2>
+<p>Im luftleeren Raum werden alle Körper mit der Erdbeschleunigung \(g = 9{,}81\ \text{m/s}^2\) in Richtung Erdmittelpunkt
+beschleunigt. Der freie Fall kann demnach als eine beschleunigte Bewegung in Richtung Erdmittelpunkt angesehen werden,
+wobei der zurückgelegte Weg der Fallhöhe entspricht.</p>
+<p>\[s \mathrel{\widehat{=}} h\]</p>
+<blockquote>
+<p><strong>Lücke:</strong> Die folgende Heftseite mit den Formeln und Beispielen zum freien Fall ist nicht fotografiert (siehe
+<a href="#anmerkungen">Anmerkungen</a>). Seite 30 beginnt mitten in einer Rechnung.</p>
+</blockquote>
+<p><sub>Heft Seite 30</sub></p>
+<p>Schluss eines Beispiels – Zeitunterschied zwischen den Fallhöhen \(s_1 = 70\) m und \(s_2 = 100\) m:</p>
+<p>\[t_{s_2,s_1} = \sqrt{\frac{2 \cdot s_2}{g}} - \sqrt{\frac{2 \cdot s_1}{g}} = \sqrt{\frac{2 \cdot 100}{9{,}81}} - \sqrt{\frac{2 \cdot 70}{9{,}81}} = 0{,}737\ \text{s}\]</p>
+<h2>5.2 Lotrechter Wurf nach oben</h2>
+<p>Ein Körper wird mit einer Anfangsgeschwindigkeit \(v_0\) nach oben geworfen. Ohne Erdbeschleunigung würde er eine
+geradlinige gleichförmige Bewegung nach oben durchführen. Durch die Erdbeschleunigung wird er aber auch gleichzeitig
+nach unten beschleunigt. Die Überlagerung dieser beiden Bewegungen beschreibt die wirkliche Bewegung des Körpers.</p>
+<p>\[a(t) = -g \qquad \text{(Minus, weil nach unten; } s \text{ zeigt nach oben)}\]</p>
+<p>\[v(t) = v_0 - g \cdot t\]</p>
+<p>\[h(t) = v_0 \cdot t - \frac{1}{2} \cdot g \cdot t^2\]</p>
+<p><strong>Beispiel 5.1:</strong> \(v_0 = 20\ \text{m/s}\), \(g = 10\ \text{m/s}^2\)</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(v\) [m/s]</td>
+<td>20</td>
+<td>10</td>
+<td>0</td>
+<td>−10</td>
+<td>−20</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="v-t- und h-t-Diagramm des lotrechten Wurfs" src="diagramme/lotrechter-wurf.svg" /></p>
+<blockquote>
+<p><strong>v-t-Diagramm:</strong> fallende Gerade von (0 | 20) durch (2 | 0) bis (4 | −20).</p>
+</blockquote>
+<p><sub>Heft Seite 31</sub></p>
+<p>\[h(t) = 20 \cdot t - \frac{1}{2} \cdot 10 \cdot t^2\]</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>1</th>
+<th>1,5</th>
+<th>2</th>
+<th>2,5</th>
+<th>3</th>
+<th>3,5</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(h\) [m]</td>
+<td>0</td>
+<td>15</td>
+<td>18,75</td>
+<td>20</td>
+<td>18,75</td>
+<td>15</td>
+<td>8,75</td>
+<td>0</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>h-t-Diagramm:</strong> Bogen von (0 | 0) über den Höchstwert (2 | 20) bis (4 | 0). Das ist <strong>keine Wurfparabel</strong> (keine
+Flugbahn), sondern die Höhe über der Zeit.</p>
+</blockquote>
+<p>Solange die Geschwindigkeit positiv ist, steigt der Körper nach oben. An seinem höchsten Punkt (Scheitelpunkt /
+Hochpunkt) ist seine Geschwindigkeit \(v(t) = 0\) – danach beginnt er zu fallen. Die Aufstiegszeit und die Fallzeit sind
+dann gleich lang.</p>
+<p><strong>Gesucht:</strong> Umkehrzeitpunkt \(t_u\), Flugzeit \(t_F\), maximale Höhe \(h_{max}\)</p>
+<p>Umkehrzeitpunkt – im höchsten Punkt ist \(v(t) = 0\):</p>
+<p>\[\begin{aligned}
+v_0 - g \cdot t &amp;= 0 &amp;&amp; |\ + g \cdot t \\
+v_0 &amp;= g \cdot t &amp;&amp; |\ : g \\
+\frac{v_0}{g} &amp;= t
+\end{aligned}\]</p>
+<p>\[\boxed{t_u = \frac{v_0}{g}}\]</p>
+<p>Flugzeit:</p>
+<p>\[\boxed{t_F = t_u \cdot 2 = 2 \cdot \frac{v_0}{g}}\]</p>
+<p>Das, was er nach oben (↑) braucht, braucht er auch nach unten (↓).</p>
+<p><sub>Heft Seite 32</sub></p>
+<p>Maximale Höhe – \(t_u\) in \(h(t)\) einsetzen:</p>
+<p>\[h(t_u) = v_0 \cdot t_u - \frac{1}{2} \cdot g \cdot t_u^2\]</p>
+<p>\[h_{max} = \frac{v_0 \cdot v_0}{g} - \frac{1}{2} \cdot g \cdot \frac{v_0^2}{g^2} \qquad \text{(kürzen!)}\]</p>
+<p>\[h_{max} = \frac{v_0^2}{g} - \frac{v_0^2}{2g} = \frac{2 v_0^2 - v_0^2}{2g}\]</p>
+<p>\[\boxed{h_{max} = \frac{v_0^2}{2 \cdot g}}\]</p>
+<p><strong>Beispiel 5.2:</strong> Flugzeit \(t_F = 3\ \text{s}\), also \(t_u = 1{,}5\ \text{s}\)</p>
+<p>\[t_u = \frac{v_0}{g} \;\rightarrow\; v_0 = g \cdot t_u = 9{,}81 \cdot 1{,}5 = 14{,}715\ \text{m/s}\]</p>
+<p>\[h_{max} = \frac{v_0^2}{2 \cdot g} = \frac{14{,}715^2}{2 \cdot 9{,}81} = 11{,}036\ \text{m}\]</p>
+<p><strong>Beispiel 5.3:</strong> \(h_{max} = 100\ \text{m}\)</p>
+<p>\[h_{max} = \frac{v_0^2}{2 \cdot g} \;\rightarrow\; v_0 = \sqrt{h_{max} \cdot 2 \cdot g} = \sqrt{100 \cdot 2 \cdot 9{,}81} = 44{,}29\ \text{m/s}\]</p>
+<p>\[t_u = \frac{v_0}{g} = \frac{44{,}29\ \text{m/s}}{9{,}81\ \text{m/s}^2} = 4{,}515\ \text{s}\]</p>
+<p><sub>Heft Seite 33</sub></p>
+<p>\[t_F = 2 \cdot t_u = 9{,}029\ \text{s}\]</p>
+<p>Höhe eine Sekunde vor dem Umkehrpunkt, \(t_x = t_u - 1\ \text{s} = 3{,}515\ \text{s}\):</p>
+<p>\[h(t_x) = v_0 \cdot t_x - \frac{1}{2} \cdot g \cdot t_x^2 = 44{,}29 \cdot 3{,}515 - \frac{1}{2} \cdot 9{,}81 \cdot 3{,}515^2 = 95{,}08\ \text{m}\]</p>
+<h2>5.3 Horizontaler Wurf</h2>
+<p>Ein horizontaler Wurf wird durch die Überlagerung einer gleichförmigen Bewegung in x-Richtung und einer gleichmäßig
+beschleunigten Bewegung nach unten beschrieben.</p>
+<p><img alt="Skizze des horizontalen Wurfs" src="diagramme/horizontaler-wurf.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Abwurf mit \(v_0\) waagrecht nach rechts, die Bahn krümmt sich nach unten bis zum Auftreffpunkt A; dort
+sind die Geschwindigkeitskomponenten \(v_{x,A}\) (waagrecht) und \(v_{y,A}\) (senkrecht) sowie die resultierende
+Geschwindigkeit \(v_A\) eingezeichnet.</p>
+</blockquote>
+<p>Waagrecht (gleichförmig):</p>
+<p>\[s_x = v_x \cdot t \qquad s_x(t_{Fall}) = v_x \cdot t_{Fall}\]</p>
+<p>Senkrecht (gleichmäßig beschleunigt):</p>
+<p>\[s_g = \frac{1}{2} \cdot g \cdot t^2 \qquad v_g = g \cdot t \qquad s_y(t_{Fall}) = \frac{1}{2} \cdot g \cdot t_{Fall}^2\]</p>
+<p>Auftreffgeschwindigkeit:</p>
+<p>\[v_A = \sqrt{v_{x,A}^2 + v_{y,A}^2}\]</p>
+<p><strong>Beispiel 5.4:</strong> \(v_0 = 10\ \text{m/s}\), \(g \approx 10\ \text{m/s}^2\)</p>
+<table>
+<thead>
+<tr>
+<th>\(t\) [s]</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(x\) [m]</td>
+<td>0</td>
+<td>10</td>
+<td>20</td>
+<td>30</td>
+<td>40</td>
+</tr>
+<tr>
+<td>\(y\) [m]</td>
+<td>0</td>
+<td>5</td>
+<td>20</td>
+<td>45</td>
+<td>80</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Bahnkurve des horizontalen Wurfs" src="diagramme/horizontaler-wurf-bahn.svg" /></p>
+<blockquote>
+<p><strong>Bahnkurve:</strong> x-Achse nach rechts, y-Achse nach unten; die Punkte der Tabelle ergeben eine nach unten geöffnete
+Parabel.</p>
+<p><strong>Lücke:</strong> Die gegenüberliegende Heftseite (ein Beispiel mit 100 m Höhe) ist nicht fotografiert (siehe
+<a href="#anmerkungen">Anmerkungen</a>).</p>
+</blockquote>
+<p><sub>Heft Seite 34</sub></p>
+<p><strong>Beispiel 5.5:</strong> Wurfweite \(s_{x,A} = 10\ \text{m}\), Fallhöhe \(s_{y,A} = 2\ \text{m}\). Gesucht: \(v_x\)</p>
+<p>\[s_{x,A} = v_x \cdot t_{Fall} \qquad s_{y,A} = \frac{1}{2} \cdot g \cdot t_{Fall}^2 \qquad v_{y,A} = g \cdot t_{Fall} \qquad v_A = \sqrt{v_{x,A}^2 + v_{y,A}^2}\]</p>
+<p>Fallzeit aus der Fallhöhe:</p>
+<p>\[t = \sqrt{\frac{2 \cdot s_{y,A}}{g}} = \sqrt{\frac{2 \cdot 2}{9{,}81}} = 0{,}639\ \text{s}\]</p>
+<p>Geschwindigkeit aus der Wurfweite:</p>
+<p>\[s_x = v_x \cdot t \;\rightarrow\; v_x = \frac{s_x}{t} = \frac{10}{0{,}639} = 15{,}65\ \text{m/s}\]</p>
+<h2>5.4 Schiefer Wurf</h2>
+<p><img alt="Skizze des schiefen Wurfs" src="diagramme/schiefer-wurf.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Abwurf im Ursprung mit \(v_0\) unter dem Winkel \(\alpha\) zur x-Achse, punktierte Wurfparabel.</p>
+</blockquote>
+<p>\[s_x(t) = v_0 \cdot \cos(\alpha) \cdot t\]</p>
+<p>\[s_y(t) = v_0 \cdot \sin(\alpha) \cdot t - \frac{1}{2} \cdot g \cdot t^2\]</p>
+<p>Bei einer gegebenen Geschwindigkeit \(v_0\) erreicht man die maximale Reichweite immer für einen Winkel
+\(\alpha = 45^\circ\).</p>
+<p><sub>Heft Seite 35</sub></p>
+<h2>5.5 Überlagerung von Bewegungen</h2>
+<p>Die Geschwindigkeit ist eigentlich eine vektorielle Größe, und dies muss in einigen Beispielen berücksichtigt werden.</p>
+<p><strong>Beispiel 5.6 – Boot fährt flussabwärts hin und flussaufwärts zurück:</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Fluss</th>
+<th>Boot</th>
+<th>resultierend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>① Hinweg</td>
+<td>\(v_F = 5\) km/h</td>
+<td>\(v_B = 10\) km/h</td>
+<td>\(v_{Hin} = v_F + v_B = 15\) km/h</td>
+</tr>
+<tr>
+<td>② Rückweg</td>
+<td>\(v_F = 5\) km/h</td>
+<td>\(v_B = -10\) km/h</td>
+<td>\(v_{Rück} = v_F + v_B = -5\) km/h</td>
+</tr>
+</tbody>
+</table>
+<p>\[s_{Hin} = 20\ \text{km} \qquad s_{Rück} = -20\ \text{km}\]</p>
+<p>\[t_{ges} = t_{Hin} + t_{Rück} = \frac{s_{Hin}}{v_{Hin}} + \frac{s_{Rück}}{v_{Rück}} = \frac{20}{15} + \frac{-20}{-5} = 5{,}\dot{3}\ \text{h}\]</p>
+<p><strong>Beispiel 5.7 – Boot quert den Fluss:</strong></p>
+<p><img alt="Geschwindigkeitsdreieck des Boots" src="diagramme/boot-quer.svg" /></p>
+<blockquote>
+<p><strong>Skizze:</strong> Das Boot steuert mit \(v_B\) quer zum Fluss, die Strömung \(v_F\) treibt es seitlich ab; die resultierende
+Geschwindigkeit \(v_R\) ist die Diagonale.</p>
+</blockquote>
+<ul>
+<li>B … Boot</li>
+<li>F … Fluss</li>
+<li>R … resultierende Geschwindigkeit</li>
+</ul>
+<p>\[v_F = 5\ \text{m/s} \qquad v_R = 10\ \text{m/s}\]</p>
+<p>\[v_R = \sqrt{v_B^2 + v_F^2} \;\rightarrow\; v_B = \sqrt{v_R^2 - v_F^2} = \sqrt{10^2 - 5^2} = 8{,}66\ \text{m/s}\]</p>
+<p>Fahrzeit (Abdrift 50 m mit \(v_F\)) und Flussbreite:</p>
+<p>\[v = \frac{s}{t} \;\rightarrow\; t = \frac{s}{v} = \frac{50}{5} = 10\ \text{s}\]</p>
+<p>\[v = \frac{s}{t} \;\Rightarrow\; s = v_B \cdot t = 8{,}66 \cdot 10 = 86{,}6\ \text{m}\]</p>
+<p><a id="06-rotation"></a></p>
+<h1>6 Kinematik der Rotation</h1>
+<p><sub>Heft Seite 36</sub></p>
+<h2>6.1 Gleichförmige Drehbewegung</h2>
+<p>Bei der geradlinigen gleichförmigen Bewegung legen die Punkte eines Körpers pro Zeiteinheit gleich große Wegstücke
+zurück. Das heißt:</p>
+<p>\[\frac{s}{t} = v \;\rightarrow\; \text{konstant} \qquad v_1 = v_2 = \text{konst.}\]</p>
+<p><img alt="Geradlinige Bewegung und Drehbewegung im Vergleich" src="diagramme/drehbewegung.svg" /></p>
+<blockquote>
+<p><strong>Erste Skizze:</strong> Körper mit zwei Punkten 1 und 2, beide mit gleich langen, parallelen Geschwindigkeitspfeilen
+\(v_1\), \(v_2\).</p>
+<p><strong>Zweite Skizze:</strong> Scheibe mit Drehachse im Mittelpunkt; zwei Punkte 1 und 2 in verschiedenem Abstand von der Achse
+überstreichen denselben Winkel \(\varphi\).</p>
+</blockquote>
+<p>\[v_1 \neq v_2 \qquad \omega = \frac{\varphi}{t} = \text{konst.}\]</p>
+<p>Bei der gleichförmigen Drehbewegung legen die Punkte eines Körpers mit unterschiedlichem Abstand von der Drehachse pro
+Zeiteinheit verschieden große Wegstücke zurück. Sie überstreichen jedoch in gleichen Zeiten den gleichen Drehwinkel.</p>
+<p><a id="formelsammlung"></a></p>
+<h1>Formelsammlung</h1>
+<p>Alle Formeln des Skriptums auf einen Blick. Die Kapitelnummer verweist auf die Herleitung und die Beispiele.</p>
+<h2>Größen und Messen (<a href="#01-groessen-und-messen">Kapitel 1</a>)</h2>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+<th>Einheit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physikalische Größe</td>
+<td>\(G = \{G\} \cdot [G]\) (Maßzahl mal Maßeinheit)</td>
+<td></td>
+</tr>
+<tr>
+<td>Absoluter Fehler</td>
+<td>\(\Delta x = \lvert x - x_0 \rvert\)</td>
+<td>wie \(x\)</td>
+</tr>
+<tr>
+<td>Relativer Fehler</td>
+<td>\(\dfrac{\Delta x}{x_0}\)</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Prozentueller Fehler</td>
+<td>\(\dfrac{\Delta x}{x_0} \cdot 100\)</td>
+<td>%</td>
+</tr>
+<tr>
+<td>Umrechnung</td>
+<td>\(x\ \text{km/h} = \dfrac{x}{3{,}6}\ \text{m/s}\), \(\quad x\ \text{m/s} = x \cdot 3{,}6\ \text{km/h}\)</td>
+<td></td>
+</tr>
+<tr>
+<td>Mittlere Geschwindigkeit</td>
+<td>\(\bar v = \dfrac{\Delta s}{\Delta t}\)</td>
+<td>m/s</td>
+</tr>
+<tr>
+<td>Mittlere Beschleunigung</td>
+<td>\(\bar a = \dfrac{\Delta v}{\Delta t}\)</td>
+<td>m/s²</td>
+</tr>
+<tr>
+<td>Kraft</td>
+<td>\(F = m \cdot a\)</td>
+<td>N = kg·m/s²</td>
+</tr>
+<tr>
+<td>Impuls</td>
+<td>\(p = m \cdot v\)</td>
+<td>N·s</td>
+</tr>
+<tr>
+<td>Arbeit</td>
+<td>\(W = F \cdot s\)</td>
+<td>J = N·m</td>
+</tr>
+<tr>
+<td>Kinetische Energie</td>
+<td>\(E_{kin} = \dfrac{m \cdot v^2}{2}\)</td>
+<td>J</td>
+</tr>
+<tr>
+<td>Druck</td>
+<td>\(p = \dfrac{F}{A}\)</td>
+<td>Pa = N/m², \(10^5\) Pa = 1 bar</td>
+</tr>
+<tr>
+<td>Gewichtskraft</td>
+<td>\(F_g = m \cdot g\)</td>
+<td>N</td>
+</tr>
+<tr>
+<td>Dichte</td>
+<td>\(\rho = \dfrac{m}{V}\)</td>
+<td>kg/m³</td>
+</tr>
+</tbody>
+</table>
+<h2>Bezugssysteme und Schwerpunkt (<a href="#02-bezugssysteme-und-schwerpunkt">Kapitel 2</a>)</h2>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Relativgeschwindigkeit von A aus Sicht von B</td>
+<td>\(v_{A,B} = v_A - v_B\)</td>
+</tr>
+<tr>
+<td>Massenmittelpunkt</td>
+<td>\(x_{Mm} = \dfrac{m_1 \cdot x_1 + m_2 \cdot x_2 + \dots}{m_1 + m_2 + \dots}\) (ebenso für \(y\) und \(z\))</td>
+</tr>
+<tr>
+<td>Flächenschwerpunkt</td>
+<td>\(x_{Mm} = \dfrac{A_1 \cdot x_{1s} + A_2 \cdot x_{2s} + \dots}{A_1 + A_2 + \dots}\) (ebenso für \(y\))</td>
+</tr>
+<tr>
+<td>Fläche mit Ausschnitt</td>
+<td>\(x_{Mm} = \dfrac{A_1 \cdot x_{1s} - A_2 \cdot x_{2s}}{A_1 - A_2}\) (ebenso für \(y\))</td>
+</tr>
+</tbody>
+</table>
+<h2>Gleichförmige Bewegung (<a href="#03-gleichfoermige-bewegung">Kapitel 3</a>)</h2>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weg</td>
+<td>\(s(t) = v \cdot t\)</td>
+</tr>
+<tr>
+<td>Durchschnittsgeschwindigkeit</td>
+<td>\(\bar v = \dfrac{s_{ges}}{t_{ges}}\)</td>
+</tr>
+<tr>
+<td>Verfolgungsaufgabe</td>
+<td>gleiche Wege: \(s_1 = s_2\)</td>
+</tr>
+<tr>
+<td>Begegnungsaufgabe</td>
+<td>\(s_{ges} = s_1 + s_2\)</td>
+</tr>
+</tbody>
+</table>
+<p>Im v-t-Diagramm ist die Fläche unter der Kurve der Weg, im s-t-Diagramm ist die Steigung die Geschwindigkeit.</p>
+<h2>Gleichmäßig beschleunigte Bewegung (<a href="#04-beschleunigte-bewegung">Kapitel 4</a>)</h2>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Beschleunigung</td>
+<td>\(a = \dfrac{v_2 - v_1}{t}\)</td>
+</tr>
+<tr>
+<td>Endgeschwindigkeit</td>
+<td>\(v_2 = v_1 + a \cdot t\)</td>
+</tr>
+<tr>
+<td>Zeit</td>
+<td>\(t = \dfrac{v_2 - v_1}{a}\)</td>
+</tr>
+<tr>
+<td>Weg aus den Geschwindigkeiten</td>
+<td>\(s = v_1 \cdot t + \dfrac{1}{2} \cdot (v_2 - v_1) \cdot t\)</td>
+</tr>
+<tr>
+<td>Weg aus der Beschleunigung</td>
+<td>\(s = v_1 \cdot t + \dfrac{1}{2} \cdot a \cdot t^2\)</td>
+</tr>
+<tr>
+<td>Weg ohne Zeit</td>
+<td>\(s = \dfrac{v_2^2 - v_1^2}{2 \cdot a}\)</td>
+</tr>
+</tbody>
+</table>
+<p>Bei einer Verzögerung ist \(a\) negativ; die Formeln bleiben gleich.</p>
+<h2>Freier Fall, Würfe und Überlagerung (<a href="#05-fall-wurf-ueberlagerung">Kapitel 5</a>)</h2>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Erdbeschleunigung</td>
+<td>\(g = 9{,}81\ \text{m/s}^2\)</td>
+</tr>
+<tr>
+<td>Freier Fall</td>
+<td>\(s = \dfrac{1}{2} \cdot g \cdot t^2\), \(\quad v = g \cdot t\), \(\quad t = \sqrt{\dfrac{2 \cdot s}{g}}\)</td>
+</tr>
+<tr>
+<td>Lotrechter Wurf nach oben</td>
+<td>\(v(t) = v_0 - g \cdot t\), \(\quad h(t) = v_0 \cdot t - \dfrac{1}{2} \cdot g \cdot t^2\)</td>
+</tr>
+<tr>
+<td>Umkehrzeitpunkt</td>
+<td>\(t_u = \dfrac{v_0}{g}\)</td>
+</tr>
+<tr>
+<td>Flugzeit</td>
+<td>\(t_F = 2 \cdot \dfrac{v_0}{g}\)</td>
+</tr>
+<tr>
+<td>Maximale Höhe</td>
+<td>\(h_{max} = \dfrac{v_0^2}{2 \cdot g}\)</td>
+</tr>
+<tr>
+<td>Horizontaler Wurf</td>
+<td>\(s_x = v_x \cdot t\), \(\quad s_y = \dfrac{1}{2} \cdot g \cdot t^2\), \(\quad v_y = g \cdot t\)</td>
+</tr>
+<tr>
+<td>Auftreffgeschwindigkeit</td>
+<td>\(v_A = \sqrt{v_{x,A}^2 + v_{y,A}^2}\)</td>
+</tr>
+<tr>
+<td>Schiefer Wurf</td>
+<td>\(s_x(t) = v_0 \cdot \cos(\alpha) \cdot t\), \(\quad s_y(t) = v_0 \cdot \sin(\alpha) \cdot t - \dfrac{1}{2} \cdot g \cdot t^2\)</td>
+</tr>
+<tr>
+<td>Größte Wurfweite</td>
+<td>bei \(\alpha = 45^\circ\)</td>
+</tr>
+<tr>
+<td>Geschwindigkeiten in einer Linie</td>
+<td>\(v = v_1 + v_2\) (mit Vorzeichen)</td>
+</tr>
+<tr>
+<td>Geschwindigkeiten im rechten Winkel</td>
+<td>\(v_R = \sqrt{v_1^2 + v_2^2}\)</td>
+</tr>
+</tbody>
+</table>
+<p>Die Formeln zum freien Fall stehen auf einer Heftseite, die nicht fotografiert ist; sie sind hier aus dem Beispiel auf
+Seite 30 und aus Kapitel 4 (mit \(v_1 = 0\), \(a = g\)) übernommen.</p>
+<h2>Rotation (<a href="#06-rotation">Kapitel 6</a>)</h2>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Winkelgeschwindigkeit</td>
+<td>\(\omega = \dfrac{\varphi}{t}\)</td>
+</tr>
+</tbody>
+</table>
+<p><a id="anmerkungen"></a></p>
+<h1>Anmerkungen zur Abschrift</h1>
+<h2>Nicht fotografierte Heftseiten</h2>
+<p>An drei Stellen zeigen die Fotos am Rand eine Nachbarseite, deren Inhalt in keinem der 36 Bilder vorkommt:</p>
+<table>
+<thead>
+<tr>
+<th>Stelle</th>
+<th>Was fehlt</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>zwischen Seite 7 und 8</td>
+<td>zwei Heftseiten: das Ergebnis der Schneelast-Rechnung und mindestens eine Dichte-Umrechnung (am Rand von Seite 8 ist „… g/dm³ … = 3,507 g/cm³“ zu erkennen). Rechnerisch ergibt die begonnene Zeile \(m = 200 \cdot 12{,}8 \cdot 7{,}2 \cdot 0{,}25 \cdot 2 = 9216\) kg.</td>
+</tr>
+<tr>
+<td>zwischen Seite 29 und 30</td>
+<td>eine Heftseite: Formeln und Beispiele zum freien Fall (am Rand von Seite 30 ist u. a. „\(\frac{1}{2} g \cdot …^2 = 24{,}525\)“ zu erkennen)</td>
+</tr>
+<tr>
+<td>zwischen Seite 33 und 34</td>
+<td>eine Heftseite: ein Beispiel zum horizontalen Wurf mit 100 m Höhe</td>
+</tr>
+</tbody>
+</table>
+<p>Außerdem sind zwei eingeklebte Arbeitsblätter (neben Seite 1 und neben Seite 16) nur am Rand sichtbar.</p>
+<h2>Korrigierte Stellen</h2>
+<p>Alle Rechnungen wurden nachgerechnet. Wo das Heft von der richtigen Lösung abweicht, steht oben die richtige Fassung;
+hier ist aufgelistet, was im Heft steht.</p>
+<table>
+<thead>
+<tr>
+<th>Seite</th>
+<th>Im Heft</th>
+<th>In der Abschrift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>\(3 \cdot 10^{-6}\) m = 3 mm</td>
+<td>3 µm</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Bemerkung: Energie und Arbeit besitzen „dieselbe Arbeit“</td>
+<td>dieselbe Einheit</td>
+</tr>
+<tr>
+<td>7</td>
+<td>\(h_s\) = 2,5 cm = 0,25 m</td>
+<td>25 cm = 0,25 m (gerechnet wird mit 0,25 m)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>\(v_{MR,PKW}\) = 50 km/h − 100 km/h = −150 km/h</td>
+<td>−50 km/h − 100 km/h = −150 km/h</td>
+</tr>
+<tr>
+<td>11</td>
+<td>\(y_{Mm}\): Zähler „10·4 + 10·(−4) · 10·3“</td>
+<td>10·4 + 10·(−4) + 10·3</td>
+</tr>
+<tr>
+<td>12</td>
+<td>\(A_1\) = 800 mm; \(S_x\) von \(A_1\) zuerst 20 mm, überschrieben</td>
+<td>800 mm²; 30 mm</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Schwerpunktformeln mit „\(A_1 + x_{1s}\)“; Ausschnitt in der Skizze als „A3“ beschriftet</td>
+<td>\(A_1 \cdot x_{1s}\); Ausschnitt ist \(A_2\)</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Ergebnisse für \(x_{Mm}\) und \(y_{Mm}\) fehlen</td>
+<td>53,8 mm und 10 mm ergänzt</td>
+</tr>
+<tr>
+<td>15</td>
+<td>\(a\) = (3 m/s − 5 m/s) / t = 0</td>
+<td>(5 m/s − 5 m/s) / t = 0</td>
+</tr>
+<tr>
+<td>17</td>
+<td>s = 9,468 · 10¹² km; Exponent bei Metern undeutlich (10¹³?)</td>
+<td>9,4608 · 10¹² km = 9,4608 · 10¹⁵ m</td>
+</tr>
+<tr>
+<td>18</td>
+<td>\(t_{ges} = \frac{s_1}{v_1} + \frac{s_2}{v_1}\); Beispiel 2 bricht nach \(s_1\) ab</td>
+<td>\(\frac{s_2}{v_2}\); Rest ergänzt (29,58 km, 71 km/h)</td>
+</tr>
+<tr>
+<td>19, 20</td>
+<td>Antwortsätze (Uhrzeiten) fehlen</td>
+<td>ergänzt: ca. 8:43 Uhr bzw. 16:00 Uhr</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Formel ② mit Minus, ohne Betragsstriche</td>
+<td>mit \(\lvert\Delta v\rvert\) geschrieben, damit sie zur gemeinsamen Formel passt</td>
+</tr>
+<tr>
+<td>27</td>
+<td>drei leicht verschiedene Ergebnisse (186,05 / 186,11 / 185,9 bzw. 186,09 m)</td>
+<td>exakt 186,11 m; Unterschiede sind Rundung</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Beispiel 2, Abschnitt I: \(a\) = (30/3,6 − 0) / 5</td>
+<td>(50/3,6 − 0) / 5 = 2,78 m/s² (Ergebnis im Heft passt zu 50)</td>
+</tr>
+<tr>
+<td>29</td>
+<td>\(s = \frac{v_2^2 - v_1^3}{2a}\); \(s_{II}\) = 166,29 m, \(s_{ges}\) = 395,46 m</td>
+<td>\(v_1^2\); Werte übernommen, exakt wären es 166,67 m und 395,83 m</td>
+</tr>
+<tr>
+<td>35</td>
+<td>\(v_B = \sqrt{v_R^2 + v_F^2}\) = 8,66 m/s</td>
+<td>\(\sqrt{v_R^2 - v_F^2}\) = 8,66 m/s (Ergebnis im Heft stimmt)</td>
+</tr>
+</tbody>
+</table>
+<h2>Unsichere Lesungen</h2>
+<ul>
+<li>Seite 6: kleine Randnotiz ganz oben („Kraft, Druck, …“) nicht vollständig lesbar, nicht übernommen.</li>
+<li>Seite 33: ein einzelnes Wort über der ersten Zeile ist nicht lesbar, nicht übernommen.</li>
+<li>Seite 33: das Verb im Einleitungssatz zum horizontalen Wurf ist undeutlich; „beschrieben“ ist sinngemäß gesetzt.</li>
+<li>Seite 34: Der Hinweis „Siehe Abbildung links“ bezieht sich auf eine Abbildung, die auf den Fotos nicht zu sehen ist.</li>
+</ul>
+</body>
+</html>

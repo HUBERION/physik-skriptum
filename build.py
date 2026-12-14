@@ -1,0 +1,121 @@
+"""Prüft die Kapitel und erzeugt skriptum.html (alle Kapitel, Formelsammlung und Anmerkungen in einer Datei).
+
+Aufruf:  python build.py
+Braucht: pip install markdown
+Formeln ($...$ und $$...$$) werden unverändert an MathJax durchgereicht.
+Endet mit Fehlercode 1, wenn ein Bild oder ein verlinktes Ziel fehlt.
+"""
+import html
+import re
+import sys
+from pathlib import Path
+
+import markdown
+
+ROOT = Path(__file__).parent
+kapitel = sorted((ROOT / "kapitel").glob("*.md"))
+quellen = kapitel + [ROOT / "formelsammlung.md", ROOT / "anmerkungen.md"]
+ZIEL = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
+
+# ---- Prüfen: jedes verlinkte Bild und jede verlinkte Datei muss es geben ----
+fehler = []
+for q in quellen + [ROOT / "README.md"]:
+    text = q.read_text(encoding="utf-8")
+    for ziel, _ in ZIEL.findall(text):
+        if not ziel.startswith("http") and not (q.parent / ziel).exists():
+            fehler.append(f"{q.relative_to(ROOT)}: Ziel fehlt: {ziel}")
+    if text.count("$$") % 2:
+        fehler.append(f"{q.relative_to(ROOT)}: ungerade Anzahl von $$")
+if fehler:
+    print("\n".join(fehler))
+    sys.exit(1)
+
+
+# ---- Zusammensetzen: Verweise zwischen den Dateien werden zu Sprungmarken in der einen Seite ----
+def marke(pfad):
+    return Path(pfad).stem
+
+
+def verweis(m, ordner):
+    ziel, anker = m.group(1), m.group(2) or ""
+    if ziel.startswith("http"):
+        return m.group(0)
+    p = (ordner / ziel).resolve()
+    if p.suffix == ".md":
+        return f"](#{marke(p)})" if p != ROOT / "README.md" else "](#inhalt)"
+    return f"]({p.relative_to(ROOT).as_posix()}{anker})"
+
+
+teile, inhalt = [], []
+for q in quellen:
+    text = q.read_text(encoding="utf-8")
+    text = text.split("\n---\n")[0] if q in kapitel else text  # Fußzeile mit vor/zurück weglassen
+    text = ZIEL.sub(lambda m: verweis(m, q.parent), text)
+    titel = text.split("\n", 1)[0].lstrip("# ")
+    inhalt.append(f"- [{titel}](#{marke(q)})")
+    teile.append(f'<a id="{marke(q)}"></a>\n\n{text}')
+
+gesamt = "# Physik-Skriptum\n\n<a id=\"inhalt\"></a>\n\n" + "\n".join(inhalt) + "\n\n" + "\n\n".join(teile)
+
+# Formeln vor dem Markdown-Lauf herausnehmen, damit _ * | \ darin unangetastet bleiben.
+formeln = []
+
+
+def merken(m):
+    block = m.group(0).startswith("$$")
+    formeln.append((block, m.group(1) if block else m.group(2)))
+    return f"@@F{len(formeln) - 1}@@"
+
+
+gesamt = re.sub(r"\$\$(.+?)\$\$|\$([^$\n]+?)\$", merken, gesamt, flags=re.S)
+body = markdown.markdown(gesamt, extensions=["tables", "sane_lists"])
+
+
+def einsetzen(m):
+    block, f = formeln[int(m.group(1))]
+    f = html.escape(f, quote=False)
+    return f"\\[{f}\\]" if block else f"\\({f}\\)"
+
+
+body = re.sub(r"@@F(\d+)@@", einsetzen, body)
+
+seite = f"""<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physik-Skriptum</title>
+<style>
+  body {{ font: 17px/1.6 system-ui, "Segoe UI", sans-serif; max-width: 54rem; margin: 2rem auto; padding: 0 1.2rem; color: #1c1c1c; background: #fff; }}
+  h1, h2, h3 {{ line-height: 1.25; }}
+  h1 {{ margin-top: 3.5rem; padding-bottom: .3rem; border-bottom: 3px solid #1f5fbf; }}
+  body > h1:first-child {{ margin-top: 0; border: 0; }}
+  h2 {{ margin-top: 2.4rem; }}
+  img {{ max-width: 100%; height: auto; display: block; margin: 1rem auto .3rem; border: 1px solid #ddd; border-radius: 4px; }}
+  table {{ border-collapse: collapse; margin: 1rem 0; display: block; overflow-x: auto; }}
+  th, td {{ border: 1px solid #c8c8c8; padding: .35rem .7rem; text-align: left; }}
+  th {{ background: #f1f1f1; }}
+  blockquote {{ margin: .6rem 0 1rem; padding: .4rem 1rem; border-left: 4px solid #d9a400; background: #fdf7e3; }}
+  blockquote p {{ margin: .4rem 0; }}
+  sub a {{ font-size: .8rem; color: #777; text-decoration: none; }}
+  sub a::before {{ content: "\\1F4F7\\00A0"; }}
+  mjx-container[display="true"] {{ overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }}
+  @media print {{
+    body {{ font-size: 11pt; max-width: none; margin: 0; }}
+    h1 {{ break-before: page; }} body > h1:first-child {{ break-before: auto; }}
+    h2, h3 {{ break-after: avoid; }} blockquote, table, img {{ break-inside: avoid; }}
+  }}
+</style>
+<script>
+  MathJax = {{ tex: {{ inlineMath: [["\\\\(", "\\\\)"]], displayMath: [["\\\\[", "\\\\]"]] }} }};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+</head>
+<body>
+{body}
+</body>
+</html>
+"""
+
+(ROOT / "skriptum.html").write_text(seite, encoding="utf-8", newline="\n")
+print(f"skriptum.html geschrieben: {len(quellen)} Dateien, {len(formeln)} Formeln, keine fehlenden Ziele")
