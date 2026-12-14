@@ -60,7 +60,7 @@ $$y_{Mm} = \frac{m_1 \cdot y_1 + m_2 \cdot y_2}{m_1 + m_2}$$
 
 $$z_{Mm} = \frac{m_1 \cdot z_1 + m_2 \cdot z_2 + m_3 \cdot z_3 + \dots}{m_1 + m_2 + m_3 + \dots}$$
 
-**Beispiel 2.2:** $m_1\,(5\,|\,6)$, $m_2\,(-2\,|\,-3)$, $m_1 = m_2 = 5\ \text{kg}$
+**Beispiel 2.2:** $m_1\thinspace (5\thinspace |\thinspace 6)$, $m_2\thinspace (-2\thinspace |\thinspace -3)$, $m_1 = m_2 = 5\ \text{kg}$
 
 ![Massenmittelpunkt zweier Massen](../diagramme/massenmittelpunkt-1.svg)
 
@@ -72,7 +72,7 @@ $$y_{Mm} = \frac{5 \cdot 6 + 5 \cdot (-3)}{5 + 5} = 1{,}5\ \text{dm}$$
 
 <sub>Heft Seite 11</sub>
 
-**Beispiel 2.3:** $m_1\,(6\,|\,4)$, $m_2\,(3\,|\,-4)$, $m_3\,(-4\,|\,3)$, $m_1 = m_2 = m_3 = 10\ \text{kg}$
+**Beispiel 2.3:** $m_1\thinspace (6\thinspace |\thinspace 4)$, $m_2\thinspace (3\thinspace |\thinspace -4)$, $m_3\thinspace (-4\thinspace |\thinspace 3)$, $m_1 = m_2 = m_3 = 10\ \text{kg}$
 
 ![Massenmittelpunkt dreier Massen](../diagramme/massenmittelpunkt-2.svg)
 

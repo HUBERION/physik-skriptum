@@ -237,7 +237,7 @@ Gesamt:
 
 $$s_{ges} = s_I + s_{II} + s_{III} = 395{,}46\ \text{m} \qquad t_{ges} = t_I + t_{II} + t_{III} = 20\ \text{s}$$
 
-*(Mit ungerundetem $a = 1{,}736\ \text{m/s}^2$ ergibt sich $s_{II} = 166{,}67$ m und $s_{ges} = 395{,}83$ m.)*
+(Mit ungerundetem $a = 1{,}736\ \text{m/s}^2$ ergibt sich $s_{II} = 166{,}67$ m und $s_{ges} = 395{,}83$ m.)
 
 ---
 

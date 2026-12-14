@@ -49,3 +49,9 @@ hochgeladen (weder ganze Seiten noch Ausschnitte).
 > `3{,}6`). Formeln in LaTeX mit `$...$` und `$$...$$`. Überschriften, Beispielnummern, Bildverweise und die Zeilen
 > `<sub>Heft Seite n</sub>` bleiben unverändert. Ändere nur, worum ich dich bitte, und gib das ganze Kapitel als
 > einen Markdown-Codeblock zurück. Rechne jede geänderte Rechnung nach und sag mir, was du geändert hast.
+
+## Formeln, die GitHub sonst falsch darstellt
+
+- Geschweifte Klammern in Formeln als `\lbrace` und `\rbrace` schreiben, nicht als `\{` und `\}`.
+- In Formeln im Satz (`$...$`) kein `\,` und kein `\;` verwenden; für einen kleinen Abstand `\thinspace`.
+- Formeln nicht in Kursiv- oder Fettschrift einschließen (`*...$x$...*`), sonst bleibt der Rohtext stehen.

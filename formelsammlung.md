@@ -6,7 +6,7 @@ Alle Formeln des Skriptums auf einen Blick. Die Kapitelnummer verweist auf die H
 
 | Was | Formel | Einheit |
 |---|---|---|
-| Physikalische Größe | $G = \{G\} \cdot [G]$ (Maßzahl mal Maßeinheit) | |
+| Physikalische Größe | $G = \lbrace G \rbrace \cdot [G]$ (Maßzahl mal Maßeinheit) | |
 | Absoluter Fehler | $\Delta x = \lvert x - x_0 \rvert$ | wie $x$ |
 | Relativer Fehler | $\dfrac{\Delta x}{x_0}$ | – |
 | Prozentueller Fehler | $\dfrac{\Delta x}{x_0} \cdot 100$ | % |

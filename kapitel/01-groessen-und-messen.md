@@ -5,10 +5,10 @@
 Jede Messung ist ein **Vergleich** mit einer **Maßeinheit**. Die Maßzahl bei einer physikalisch gemessenen Größe gibt
 an, wie **oft** die Maßeinheit in ihr enthalten ist.
 
-$$G = \{G\} \cdot [G]$$
+$$G = \lbrace G \rbrace \cdot [G]$$
 
 - $G$ … physikalische Größe
-- $\{G\}$ … Maßzahl
+- $\lbrace G \rbrace$ … Maßzahl
 - $[G]$ … Maßeinheit
 
 ## 1.1 SI-System und Basisgrößen
@@ -118,7 +118,7 @@ $$1\ \frac{\text{km}}{\text{h}} = \frac{10^{3}\ \text{m}}{3600\ \text{s}} = \fra
 
 $$x\ \frac{\text{km}}{\text{h}} = \frac{x}{3{,}6}\ \frac{\text{m}}{\text{s}} \qquad\qquad x\ \frac{\text{m}}{\text{s}} = x \cdot 3{,}6\ \frac{\text{km}}{\text{h}}$$
 
-> **Merkregel:** $v\,[\text{km/h}] \xrightarrow{\ :3{,}6\ } v\,[\text{m/s}]$ und $v\,[\text{m/s}] \xrightarrow{\ \cdot 3{,}6\ } v\,[\text{km/h}]$
+> **Merkregel:** $v\thinspace [\text{km/h}] \xrightarrow{\ :3{,}6\ } v\thinspace [\text{m/s}]$ und $v\thinspace [\text{m/s}] \xrightarrow{\ \cdot 3{,}6\ } v\thinspace [\text{km/h}]$
 
 <sub>Heft Seite 5</sub>
 
@@ -153,7 +153,7 @@ $$\bar a = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1} \qquad\qquad 
 
 $$[\bar a] = \frac{[\Delta v]}{[\Delta t]} = \frac{\text{m/s}}{\text{s}} = \frac{\text{m}}{\text{s}^2}$$
 
-Nebenrechnung: $\dfrac{\;\frac{\text{m}}{\text{s}}\;}{\frac{\text{s}}{1}} = \dfrac{\text{m}}{\text{s}} \cdot \dfrac{1}{\text{s}} = \dfrac{\text{m}}{\text{s}^2}$
+Nebenrechnung: $\dfrac{\frac{\text{m}}{\text{s}}}{\frac{\text{s}}{1}} = \dfrac{\text{m}}{\text{s}} \cdot \dfrac{1}{\text{s}} = \dfrac{\text{m}}{\text{s}^2}$
 
 > **Kommentar:** Die momentane Geschwindigkeit / Beschleunigung kann nach obigen Formeln nicht bestimmt werden.
 
