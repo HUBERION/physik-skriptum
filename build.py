@@ -20,7 +20,7 @@ ZIEL = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
 
 # ---- Prüfen: jedes verlinkte Bild und jede verlinkte Datei muss es geben ----
 fehler = []
-for q in quellen + [ROOT / "README.md"]:
+for q in quellen + [ROOT / "README.md", ROOT / "offene-punkte.md"]:
     text = q.read_text(encoding="utf-8")
     for ziel, _ in ZIEL.findall(text):
         if not ziel.startswith("http") and not (q.parent / ziel).exists():

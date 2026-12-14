@@ -1,5 +1,7 @@
 # Anmerkungen zur Abschrift
 
+Was davon noch im Heft nachzusehen ist, steht als Liste zum Abhaken in [offene-punkte.md](offene-punkte.md).
+
 
 ## Nicht fotografierte Heftseiten
 

@@ -33,6 +33,8 @@ ihren Quelltext.
 ## Weitere Dateien
 
 - **[Formelsammlung](formelsammlung.md)** – alle Formeln auf einer Seite
+- **[Offene Punkte](offene-punkte.md)** – Liste zum Abhaken: was im Heft noch nachzusehen ist (fehlende Seiten,
+  unsichere Lesungen, gedeutete Angaben)
 - **[Anmerkungen zur Abschrift](anmerkungen.md)** – was im Heft anders steht, welche Heftseiten in den Fotos fehlen
 - **[skriptum.html](skriptum.html)** – alles in einer Datei zum Öffnen im Browser und Drucken (Formeln über MathJax,
   braucht Internet)

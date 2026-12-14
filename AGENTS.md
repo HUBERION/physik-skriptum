@@ -10,6 +10,7 @@ Diese Datei gilt für alle, die hier etwas ändern, Menschen wie KI-Assistenten 
 | `erklaerungen/*.md` | optionale Erklärkapitel E1, E2, …, die nicht im Heft stehen | ja, hier kommen Erklärungen und Übungen hin |
 | `interaktiv.html` | Rechner und Animationen, eine Datei ohne Zusatzpakete | ja |
 | `formelsammlung.md` | alle Formeln auf einer Seite | ja, wenn sich im Kapitel eine Formel ändert |
+| `offene-punkte.md` | Liste der ungeklärten Stellen, zum Abhaken | ja, erledigte Punkte abhaken, neue ergänzen |
 | `anmerkungen.md` | Abweichungen vom Heft, fehlende Seiten, unsichere Lesungen | ja, ergänzen |
 | `diagramme.py` | erzeugt die SVG-Diagramme in `diagramme/` | ja, für neue oder geänderte Diagramme |
 | `diagramme/*.svg` | erzeugte Diagramme | nie von Hand, nur über `python diagramme.py` |
