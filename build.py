@@ -14,7 +14,8 @@ import markdown
 
 ROOT = Path(__file__).parent
 kapitel = sorted((ROOT / "kapitel").glob("*.md"))
-quellen = kapitel + [ROOT / "formelsammlung.md", ROOT / "anmerkungen.md"]
+erklaerungen = sorted((ROOT / "erklaerungen").glob("*.md"))
+quellen = kapitel + erklaerungen + [ROOT / "formelsammlung.md", ROOT / "anmerkungen.md"]
 ZIEL = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
 
 # ---- Prüfen: jedes verlinkte Bild und jede verlinkte Datei muss es geben ----
@@ -49,7 +50,7 @@ def verweis(m, ordner):
 teile, inhalt = [], []
 for q in quellen:
     text = q.read_text(encoding="utf-8")
-    text = text.split("\n---\n")[0] if q in kapitel else text  # Fußzeile mit vor/zurück weglassen
+    text = text.split("\n---\n")[0] if q in kapitel + erklaerungen else text  # Fußzeile mit vor/zurück weglassen
     text = ZIEL.sub(lambda m: verweis(m, q.parent), text)
     titel = text.split("\n", 1)[0].lstrip("# ")
     inhalt.append(f"- [{titel}](#{marke(q)})")
@@ -68,7 +69,9 @@ def merken(m):
 
 
 gesamt = re.sub(r"\$\$(.+?)\$\$|\$([^$\n]+?)\$", merken, gesamt, flags=re.S)
-body = markdown.markdown(gesamt, extensions=["tables", "sane_lists"])
+# Einklappbare Lösungen: Inhalt von <details> soll als Markdown verarbeitet werden.
+gesamt = gesamt.replace("<details>", '<details markdown="block">').replace("<summary>", '<summary markdown="span">')
+body = markdown.markdown(gesamt, extensions=["tables", "sane_lists", "md_in_html"])
 
 
 def einsetzen(m):
@@ -97,6 +100,8 @@ seite = f"""<!DOCTYPE html>
   th {{ background: #f1f1f1; }}
   blockquote {{ margin: .6rem 0 1rem; padding: .4rem 1rem; border-left: 4px solid #d9a400; background: #fdf7e3; }}
   blockquote p {{ margin: .4rem 0; }}
+  details {{ margin: .4rem 0 1.4rem; padding: .3rem 1rem; border: 1px solid #c8c8c8; border-radius: 4px; }}
+  summary {{ cursor: pointer; font-weight: 600; color: #1f5fbf; }}
   sub a {{ font-size: .8rem; color: #777; text-decoration: none; }}
   sub a::before {{ content: "\\1F4F7\\00A0"; }}
   mjx-container[display="true"] {{ overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }}

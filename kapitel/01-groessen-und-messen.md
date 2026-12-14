@@ -51,6 +51,8 @@ nicht gerichtete Größe.
 Eine **vektorielle Größe** (gerichtete Größe) wird durch die Angabe ihres Betrags, ihrer Richtung und Einheit
 vollständig beschrieben, z. B. $\vec v$, $\vec p$ (Impuls). Vektorielle Größen werden mit einem Pfeil markiert.
 
+> **Mehr dazu:** [E1 Vektoren und Skalare](../erklaerungen/e1-vektoren-und-skalare.md) (optionales Erklärkapitel)
+
 ## 1.4 Messfehler
 
 Bei jeder Messung sind Messfehler unvermeidbar; auch digitale Messgeräte verhindern keine Fehler.

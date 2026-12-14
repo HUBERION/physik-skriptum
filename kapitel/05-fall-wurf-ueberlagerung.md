@@ -173,6 +173,9 @@ $\alpha = 45^\circ$.
 
 ## 5.5 Überlagerung von Bewegungen
 
+> **Mehr dazu:** [E2 Überlagerung von Bewegungen](../erklaerungen/e2-ueberlagerung-von-bewegungen.md) erklärt die beiden
+> Boot-Beispiele Schritt für Schritt, mit Pythagoras, Übungen und Lösungen (optionales Erklärkapitel).
+
 Die Geschwindigkeit ist eigentlich eine vektorielle Größe, und dies muss in einigen Beispielen berücksichtigt werden.
 
 **Beispiel 5.6 – Boot fährt flussabwärts hin und flussaufwärts zurück:**

@@ -4,6 +4,9 @@
 
 ## 6.1 Gleichförmige Drehbewegung
 
+> **Mehr dazu:** [E3 Drehbewegung](../erklaerungen/e3-drehbewegung.md) erklärt Radiant, Winkelgeschwindigkeit,
+> Bahngeschwindigkeit, Drehzahl und Frequenz (optionales Erklärkapitel).
+
 Bei der geradlinigen gleichförmigen Bewegung legen die Punkte eines Körpers pro Zeiteinheit gleich große Wegstücke
 zurück. Das heißt:
 

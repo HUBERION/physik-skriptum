@@ -16,6 +16,8 @@
   th { background: #f1f1f1; }
   blockquote { margin: .6rem 0 1rem; padding: .4rem 1rem; border-left: 4px solid #d9a400; background: #fdf7e3; }
   blockquote p { margin: .4rem 0; }
+  details { margin: .4rem 0 1.4rem; padding: .3rem 1rem; border: 1px solid #c8c8c8; border-radius: 4px; }
+  summary { cursor: pointer; font-weight: 600; color: #1f5fbf; }
   sub a { font-size: .8rem; color: #777; text-decoration: none; }
   sub a::before { content: "\1F4F7\00A0"; }
   mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
@@ -40,6 +42,10 @@
 <li><a href="#04-beschleunigte-bewegung">4 Gleichmäßig beschleunigte Bewegung</a></li>
 <li><a href="#05-fall-wurf-ueberlagerung">5 Freier Fall, Würfe und Überlagerung</a></li>
 <li><a href="#06-rotation">6 Kinematik der Rotation</a></li>
+<li><a href="#e1-vektoren-und-skalare">E1 Vektoren und Skalare</a></li>
+<li><a href="#e2-ueberlagerung-von-bewegungen">E2 Überlagerung von Bewegungen</a></li>
+<li><a href="#e3-drehbewegung">E3 Drehbewegung: Winkel, Winkelgeschwindigkeit, Drehzahl</a></li>
+<li><a href="#e4-aufgaben-loesen">E4 Aufgaben lösen: Schema und typische Fehler</a></li>
 <li><a href="#formelsammlung">Formelsammlung</a></li>
 <li><a href="#anmerkungen">Anmerkungen zur Abschrift</a></li>
 </ul>
@@ -128,6 +134,9 @@ aus den Basisgrößen erhalten.</p>
 nicht gerichtete Größe.</p>
 <p>Eine <strong>vektorielle Größe</strong> (gerichtete Größe) wird durch die Angabe ihres Betrags, ihrer Richtung und Einheit
 vollständig beschrieben, z. B. \(\vec v\), \(\vec p\) (Impuls). Vektorielle Größen werden mit einem Pfeil markiert.</p>
+<blockquote>
+<p><strong>Mehr dazu:</strong> <a href="#e1-vektoren-und-skalare">E1 Vektoren und Skalare</a> (optionales Erklärkapitel)</p>
+</blockquote>
 <h2>1.4 Messfehler</h2>
 <p>Bei jeder Messung sind Messfehler unvermeidbar; auch digitale Messgeräte verhindern keine Fehler.</p>
 <p><sub>Heft Seite 3</sub></p>
@@ -1078,6 +1087,10 @@ Parabel.</p>
 \(\alpha = 45^\circ\).</p>
 <p><sub>Heft Seite 35</sub></p>
 <h2>5.5 Überlagerung von Bewegungen</h2>
+<blockquote>
+<p><strong>Mehr dazu:</strong> <a href="#e2-ueberlagerung-von-bewegungen">E2 Überlagerung von Bewegungen</a> erklärt die beiden
+Boot-Beispiele Schritt für Schritt, mit Pythagoras, Übungen und Lösungen (optionales Erklärkapitel).</p>
+</blockquote>
 <p>Die Geschwindigkeit ist eigentlich eine vektorielle Größe, und dies muss in einigen Beispielen berücksichtigt werden.</p>
 <p><strong>Beispiel 5.6 – Boot fährt flussabwärts hin und flussaufwärts zurück:</strong></p>
 <table>
@@ -1126,6 +1139,10 @@ Geschwindigkeit \(v_R\) ist die Diagonale.</p>
 <h1>6 Kinematik der Rotation</h1>
 <p><sub>Heft Seite 36</sub></p>
 <h2>6.1 Gleichförmige Drehbewegung</h2>
+<blockquote>
+<p><strong>Mehr dazu:</strong> <a href="#e3-drehbewegung">E3 Drehbewegung</a> erklärt Radiant, Winkelgeschwindigkeit,
+Bahngeschwindigkeit, Drehzahl und Frequenz (optionales Erklärkapitel).</p>
+</blockquote>
 <p>Bei der geradlinigen gleichförmigen Bewegung legen die Punkte eines Körpers pro Zeiteinheit gleich große Wegstücke
 zurück. Das heißt:</p>
 <p>\[\frac{s}{t} = v \;\rightarrow\; \text{konstant} \qquad v_1 = v_2 = \text{konst.}\]</p>
@@ -1139,6 +1156,759 @@ zurück. Das heißt:</p>
 <p>\[v_1 \neq v_2 \qquad \omega = \frac{\varphi}{t} = \text{konst.}\]</p>
 <p>Bei der gleichförmigen Drehbewegung legen die Punkte eines Körpers mit unterschiedlichem Abstand von der Drehachse pro
 Zeiteinheit verschieden große Wegstücke zurück. Sie überstreichen jedoch in gleichen Zeiten den gleichen Drehwinkel.</p>
+<p><a id="e1-vektoren-und-skalare"></a></p>
+<h1>E1 Vektoren und Skalare</h1>
+<blockquote>
+<p><strong>Optionales Erklärkapitel.</strong> Es ergänzt <a href="#01-groessen-und-messen">Kapitel 1.3</a> und wird für
+<a href="#e2-ueberlagerung-von-bewegungen">E2 Überlagerung von Bewegungen</a> gebraucht. Es steht nicht im Heft.</p>
+</blockquote>
+<h2>Worum geht es?</h2>
+<p>Manche Größen sind mit einer Zahl und einer Einheit vollständig beschrieben: „Es hat 20 °C.“ Bei anderen fehlt dann
+noch etwas. „Das Auto fährt mit 100 km/h“ sagt nicht, <strong>wohin</strong> es fährt. Erst „100 km/h nach Norden“ beschreibt die
+Bewegung vollständig.</p>
+<ul>
+<li>Ein <strong>Skalar</strong> hat nur einen Betrag (Zahl mal Einheit).</li>
+<li>Ein <strong>Vektor</strong> hat einen Betrag <strong>und</strong> eine Richtung.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Skalar</th>
+<th>Vektor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Temperatur</td>
+<td>Geschwindigkeit</td>
+</tr>
+<tr>
+<td>Masse</td>
+<td>Kraft</td>
+</tr>
+<tr>
+<td>Zeit</td>
+<td>Beschleunigung</td>
+</tr>
+<tr>
+<td>Energie</td>
+<td>Winkelgeschwindigkeit</td>
+</tr>
+<tr>
+<td>Länge</td>
+<td>Verschiebung (Weg mit Richtung)</td>
+</tr>
+</tbody>
+</table>
+<h2>Wie zeichnet man einen Vektor?</h2>
+<p>Ein Vektor wird als Pfeil gezeichnet:</p>
+<ul>
+<li>Die <strong>Pfeillänge</strong> stellt den Betrag dar. Doppelte Geschwindigkeit bedeutet doppelt so langer Pfeil.</li>
+<li>Die <strong>Pfeilspitze</strong> zeigt die Richtung an.</li>
+</ul>
+<p><img alt="Vier Geschwindigkeitspfeile mit verschiedener Länge und Richtung" src="diagramme/vektoren.svg" /></p>
+<p>In Formeln bekommt ein Vektor einen kleinen Pfeil über dem Buchstaben: \(\vec v\). Meint man nur den Betrag, schreibt man
+\(v\) ohne Pfeil.</p>
+<h2>Rechnen mit Vektoren</h2>
+<p>Zwei Vektoren darf man nur dann wie gewöhnliche Zahlen zusammenzählen, wenn sie auf <strong>derselben Linie</strong> liegen:</p>
+<table>
+<thead>
+<tr>
+<th>Lage der Pfeile</th>
+<th>Rechnung</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gleiche Richtung</td>
+<td>Beträge addieren</td>
+</tr>
+<tr>
+<td>entgegengesetzte Richtung</td>
+<td>Beträge subtrahieren (eine Richtung bekommt ein Minus)</td>
+</tr>
+<tr>
+<td>im rechten Winkel</td>
+<td>Satz des Pythagoras, siehe <a href="#e2-ueberlagerung-von-bewegungen">E2</a></td>
+</tr>
+</tbody>
+</table>
+<h2>Typische Fehler</h2>
+<ul>
+<li>Die Richtung weglassen. „5 m/s“ ist nur der Betrag der Geschwindigkeit.</li>
+<li>Vektoren in verschiedenen Richtungen wie einfache Zahlen addieren. 3 m/s nach Osten und 4 m/s nach Norden ergeben
+  nicht 7 m/s, sondern 5 m/s.</li>
+</ul>
+<blockquote>
+<p><strong>Merksatz:</strong> Ein Skalar sagt, wie viel. Ein Vektor sagt, wie viel und wohin.</p>
+</blockquote>
+<h2>Übungen</h2>
+<p><strong>Aufgabe E1.1:</strong> Skalar oder Vektor? a) 3 kg Mehl, b) 30 N nach unten, c) 12 Sekunden, d) 5 m/s nach links,
+e) 2 m/s² nach oben, f) 500 Joule.</p>
+<details>
+<summary>Lösung</summary>
+<p>Skalare: a) Masse, c) Zeit, f) Energie. Vektoren: b) Kraft, d) Geschwindigkeit, e) Beschleunigung.</p>
+</details>
+<p><strong>Aufgabe E1.2:</strong> Zwei Personen schieben einen Kasten, eine mit 200 N nach rechts, die andere mit 150 N nach rechts.
+Wie groß ist die gesamte Kraft? Wie groß ist sie, wenn die zweite Person nach links schiebt?</p>
+<details>
+<summary>Lösung</summary>
+<p>Gleiche Richtung: \(200\ \text{N} + 150\ \text{N} = 350\ \text{N}\) nach rechts.</p>
+<p>Entgegengesetzt: \(200\ \text{N} - 150\ \text{N} = 50\ \text{N}\) nach rechts.</p>
+</details>
+<p><a id="e2-ueberlagerung-von-bewegungen"></a></p>
+<h1>E2 Überlagerung von Bewegungen</h1>
+<blockquote>
+<p><strong>Optionales Erklärkapitel.</strong> Es erklärt <a href="#05-fall-wurf-ueberlagerung">Kapitel 5.5</a> Schritt für Schritt
+und rechnet die beiden Boot-Beispiele aus dem Heft ausführlich nach. Der Text steht nicht im Heft.
+Voraussetzung: <a href="#e1-vektoren-und-skalare">E1 Vektoren und Skalare</a>.</p>
+</blockquote>
+<h2>E2.1 Die Idee: mehrere Bewegungen gleichzeitig</h2>
+<p>Ein Körper kann mehrere Bewegungen <strong>gleichzeitig</strong> ausführen:</p>
+<ul>
+<li>Ein Boot fährt auf einem strömenden Fluss.</li>
+<li>Ein Flugzeug fliegt bei Seitenwind.</li>
+<li>Eine Person geht in einem fahrenden Zug nach vorne.</li>
+<li>Eine Person geht auf einem Laufband.</li>
+</ul>
+<p>Die tatsächliche Bewegung (vom Ufer oder vom Boden aus gesehen) entsteht, indem man die einzelnen Geschwindigkeiten als
+<strong>Vektoren</strong> addiert. Man nennt das Überlagerung oder Superposition.</p>
+<blockquote>
+<p><strong>Wichtig:</strong> Die Teilbewegungen darf man getrennt berechnen, aber sie laufen gleichzeitig ab. Es gibt deshalb nur
+<strong>eine</strong> Zeit, die für alle Teilbewegungen gilt.</p>
+</blockquote>
+<h2>E2.2 Bewegungen auf derselben Linie</h2>
+<p>Liegen die Geschwindigkeiten auf einer Linie, rechnet man mit Plus und Minus.</p>
+<p><img alt="Boot flussabwärts und flussaufwärts mit Geschwindigkeitspfeilen" src="diagramme/boot-laengs.svg" /></p>
+<p><strong>Beispiel E2.1 (aus dem Heft, Beispiel 5.6):</strong> Ein Motorboot fährt relativ zum Wasser mit 10 km/h. Die Strömung
+beträgt 5 km/h. Es fährt 20 km flussabwärts und dieselbe Strecke zurück. Wie lange dauert die Fahrt?</p>
+<p>Gegeben: \(v_B = 10\ \text{km/h}\), \(v_F = 5\ \text{km/h}\), \(s = 20\ \text{km}\) je Richtung. Gesucht: \(t_{ges}\).</p>
+<p>Flussabwärts hilft die Strömung, flussaufwärts bremst sie:</p>
+<p>\[v_{Hin} = v_B + v_F = 10 + 5 = 15\ \text{km/h}\]</p>
+<p>\[v_{Rück} = v_B - v_F = 10 - 5 = 5\ \text{km/h}\]</p>
+<p>Aus \(v = \dfrac{s}{t}\) wird durch Umstellen \(t = \dfrac{s}{v}\):</p>
+<p>\[t_{Hin} = \frac{20\ \text{km}}{15\ \text{km/h}} = 1{,}333\ \text{h} = 1\ \text{h}\ 20\ \text{min}\]</p>
+<p>\[t_{Rück} = \frac{20\ \text{km}}{5\ \text{km/h}} = 4\ \text{h}\]</p>
+<p>\[t_{ges} = 1\ \text{h}\ 20\ \text{min} + 4\ \text{h} = 5\ \text{h}\ 20\ \text{min}\]</p>
+<p>Das Heft rechnet dasselbe mit Vorzeichen (Rückweg: \(v_B = -10\) km/h, \(s = -20\) km) und kommt ebenfalls auf
+\(5{,}\dot{3}\) h.</p>
+<h2>E2.3 Bewegungen im rechten Winkel</h2>
+<p>Stehen zwei Geschwindigkeiten im rechten Winkel zueinander, darf man die Beträge <strong>nicht</strong> einfach addieren. Die
+Pfeile bilden ein rechtwinkliges Dreieck.</p>
+<p><img alt="Rechtwinkliges Dreieck aus zwei Geschwindigkeiten und der resultierenden Geschwindigkeit" src="diagramme/pythagoras-geschwindigkeit.svg" /></p>
+<p>Dafür gilt der Satz des Pythagoras. Die beiden kurzen Seiten am rechten Winkel heißen Katheten, die lange Seite
+gegenüber heißt Hypotenuse:</p>
+<p>\[a^2 + b^2 = c^2 \qquad\Rightarrow\qquad v_1^2 + v_2^2 = v_R^2\]</p>
+<ul>
+<li>\(v_1\), \(v_2\) … die beiden Geschwindigkeiten im rechten Winkel (Katheten), in m/s</li>
+<li>\(v_R\) … resultierende Geschwindigkeit (Hypotenuse), in m/s</li>
+</ul>
+<h3>Warum braucht man die Quadratwurzel?</h3>
+<p>Ein Zahlenbeispiel mit den Seiten 4 und 3:</p>
+<p>\[4^2 + 3^2 = c^2\]</p>
+<p>\[16 + 9 = c^2\]</p>
+<p>\[25 = c^2\]</p>
+<p>Gesucht ist aber \(c\) und nicht \(c^2\). Das Quadrieren macht man rückgängig, indem man auf <strong>beiden Seiten</strong> die
+Quadratwurzel zieht:</p>
+<p>\[\sqrt{25} = \sqrt{c^2}\]</p>
+<p>\[5 = c\]</p>
+<p>Die Quadratwurzel ist die Umkehrung des Quadrierens. Weil hier Längen und Geschwindigkeitsbeträge gesucht sind, nimmt
+man die positive Lösung.</p>
+<h3>Die Formel umstellen</h3>
+<p><strong>Resultierende gesucht</strong> (Hypotenuse): Wurzel aus der Summe der Quadrate.</p>
+<p>\[v_R^2 = v_1^2 + v_2^2 \qquad\Rightarrow\qquad \boxed{v_R = \sqrt{v_1^2 + v_2^2}}\]</p>
+<p><strong>Eine Teilgeschwindigkeit gesucht</strong> (Kathete): zuerst \(v_2^2\) auf die andere Seite bringen, dann die Wurzel ziehen.</p>
+<p>\[v_R^2 = v_1^2 + v_2^2 \qquad |\ - v_2^2\]</p>
+<p>\[v_R^2 - v_2^2 = v_1^2\]</p>
+<p>\[\boxed{v_1 = \sqrt{v_R^2 - v_2^2}}\]</p>
+<blockquote>
+<p><strong>Merksatz:</strong> Hypotenuse gesucht: Quadrate addieren. Kathete gesucht: Quadrate subtrahieren. Danach immer die
+Quadratwurzel ziehen.</p>
+</blockquote>
+<h2>E2.4 Flussüberquerung: die drei Strecken</h2>
+<p>Ein Boot steuert senkrecht zur Strömung auf das andere Ufer zu. Gleichzeitig treibt die Strömung es seitlich ab.</p>
+<p><img alt="Flussüberquerung mit Flussbreite, Abdrift und Fahrstrecke" src="diagramme/flussquerung.svg" /></p>
+<p>Drei Strecken muss man auseinanderhalten:</p>
+<table>
+<thead>
+<tr>
+<th>Strecke</th>
+<th>Bedeutung</th>
+<th>gehört zur Geschwindigkeit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Flussbreite</strong> \(b\)</td>
+<td>kürzester Abstand zwischen den Ufern</td>
+<td>\(v_B\) (Boot quer zum Fluss)</td>
+</tr>
+<tr>
+<td><strong>Abdrift</strong> \(s_F\)</td>
+<td>seitliche Verschiebung durch die Strömung</td>
+<td>\(v_F\) (Fluss)</td>
+</tr>
+<tr>
+<td><strong>Fahrstrecke</strong> \(s_R\)</td>
+<td>tatsächlich gefahrene, schräge Strecke</td>
+<td>\(v_R\) (resultierend)</td>
+</tr>
+</tbody>
+</table>
+<p>Die drei Strecken bilden ein rechtwinkliges Dreieck, die drei Geschwindigkeiten ebenfalls. Jede Strecke gehört zu
+„ihrer“ Geschwindigkeit, und für alle drei gilt dieselbe Zeit \(t\):</p>
+<p>\[b = v_B \cdot t \qquad s_F = v_F \cdot t \qquad s_R = v_R \cdot t\]</p>
+<h2>E2.5 Das Beispiel aus dem Heft, ausführlich</h2>
+<p><strong>Beispiel E2.2 (aus dem Heft, Beispiel 5.7):</strong> Ein Boot steuert senkrecht zur Strömung über einen Fluss und wird dabei
+50 m abgetrieben. Die Strömung hat 5 m/s, die resultierende Geschwindigkeit beträgt 10 m/s.</p>
+<p>Gegeben: \(s_F = 50\ \text{m}\), \(v_F = 5\ \text{m/s}\), \(v_R = 10\ \text{m/s}\).
+Gesucht: Eigengeschwindigkeit \(v_B\), Fahrzeit \(t\), Flussbreite \(b\), Fahrstrecke \(s_R\).</p>
+<p><strong>Schritt 1 – Eigengeschwindigkeit des Boots.</strong> \(v_R\) ist die Hypotenuse, gesucht ist eine Kathete:</p>
+<p>\[v_R^2 = v_B^2 + v_F^2 \qquad |\ - v_F^2\]</p>
+<p>\[v_B^2 = v_R^2 - v_F^2\]</p>
+<p>\[v_B = \sqrt{v_R^2 - v_F^2} = \sqrt{10^2 - 5^2} = \sqrt{100 - 25} = \sqrt{75} = 8{,}66\ \text{m/s}\]</p>
+<p><strong>Schritt 2 – Fahrzeit.</strong> Die Strömung verschiebt das Boot jede Sekunde um 5 m zur Seite. Insgesamt sind es 50 m:</p>
+<p>\[v = \frac{s}{t} \qquad\Rightarrow\qquad t = \frac{s_F}{v_F} = \frac{50\ \text{m}}{5\ \text{m/s}} = 10\ \text{s}\]</p>
+<p><strong>Schritt 3 – Flussbreite.</strong> In jeder Sekunde bewegt sich das Boot 8,66 m quer zum Fluss <strong>und gleichzeitig</strong> 5 m zur
+Seite:</p>
+<table>
+<thead>
+<tr>
+<th>Zeit</th>
+<th>quer zum Fluss</th>
+<th>seitliche Abdrift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 s</td>
+<td>8,66 m</td>
+<td>5 m</td>
+</tr>
+<tr>
+<td>2 s</td>
+<td>17,32 m</td>
+<td>10 m</td>
+</tr>
+<tr>
+<td>5 s</td>
+<td>43,3 m</td>
+<td>25 m</td>
+</tr>
+<tr>
+<td>10 s</td>
+<td>86,6 m</td>
+<td>50 m</td>
+</tr>
+</tbody>
+</table>
+<p>Nach 10 s sind die 50 m Abdrift erreicht, also ist das Boot genau dann am anderen Ufer. Quer zum Fluss hat es in dieser
+Zeit zurückgelegt:</p>
+<p>\[b = v_B \cdot t = 8{,}66\ \text{m/s} \cdot 10\ \text{s} = 86{,}6\ \text{m}\]</p>
+<p>Für die Flussbreite zählt nur die Geschwindigkeit <strong>quer</strong> zum Fluss, nicht die resultierende Geschwindigkeit.</p>
+<p><strong>Schritt 4 – tatsächliche Fahrstrecke.</strong></p>
+<p>\[s_R = v_R \cdot t = 10\ \text{m/s} \cdot 10\ \text{s} = 100\ \text{m}\]</p>
+<p><strong>Kontrolle</strong> mit dem Pythagoras der Strecken:</p>
+<p>\[\sqrt{b^2 + s_F^2} = \sqrt{86{,}6^2 + 50^2} = \sqrt{7499{,}56 + 2500} \approx 100\ \text{m}\]</p>
+<table>
+<thead>
+<tr>
+<th>Ergebnis</th>
+<th>Wert</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Eigengeschwindigkeit</td>
+<td>8,66 m/s</td>
+</tr>
+<tr>
+<td>Fahrzeit</td>
+<td>10 s</td>
+</tr>
+<tr>
+<td>Flussbreite</td>
+<td>86,6 m</td>
+</tr>
+<tr>
+<td>Abdrift</td>
+<td>50 m</td>
+</tr>
+<tr>
+<td>Fahrstrecke</td>
+<td>100 m</td>
+</tr>
+</tbody>
+</table>
+<p>Zum Ausprobieren mit Schieberegler: <a href="interaktiv.html">interaktiv.html</a> (im Browser öffnen).</p>
+<h2>E2.6 Überquerung ohne Abdrift</h2>
+<p>Will das Boot genau gegenüber ankommen, muss es schräg <strong>gegen</strong> die Strömung steuern. Ein Teil seiner Geschwindigkeit
+gleicht dann die Strömung aus, nur der Rest bringt es über den Fluss.</p>
+<p><img alt="Vergleich: gerade steuern mit Abdrift und schräg gegensteuern ohne Abdrift" src="diagramme/flussquerung-vergleich.svg" /></p>
+<p><strong>Beispiel E2.3:</strong> Eigengeschwindigkeit des Boots 5 m/s, Strömung 3 m/s, die Überquerung dauert 30 s. Wie breit ist der
+Fluss?</p>
+<p>Jetzt ist die Eigengeschwindigkeit des Boots die Hypotenuse (der schräge Pfeil). Gegen die Strömung braucht es genau
+3 m/s. Für die Geschwindigkeit quer zum Fluss bleibt:</p>
+<p>\[v_{quer} = \sqrt{v_B^2 - v_F^2} = \sqrt{5^2 - 3^2} = \sqrt{25 - 9} = \sqrt{16} = 4\ \text{m/s}\]</p>
+<p>\[b = v_{quer} \cdot t = 4\ \text{m/s} \cdot 30\ \text{s} = 120\ \text{m}\]</p>
+<h2>Typische Fehler</h2>
+<ul>
+<li>Geschwindigkeiten im rechten Winkel einfach addieren (5 + 10 = 15 ist hier falsch).</li>
+<li>Den Pythagoras anwenden, obwohl die Richtungen keinen rechten Winkel bilden.</li>
+<li>Nach dem Umstellen die Quadratwurzel vergessen.</li>
+<li>Hypotenuse und Kathete verwechseln: Die Hypotenuse ist immer der längste Pfeil und liegt dem rechten Winkel gegenüber.</li>
+<li>Flussbreite und Abdrift verwechseln.</li>
+<li>Die Flussbreite mit der resultierenden Geschwindigkeit ausrechnen statt mit der Geschwindigkeit quer zum Fluss.</li>
+<li>Für jede Teilbewegung eine eigene Zeit ausrechnen. Es gibt nur eine Fahrzeit.</li>
+<li>Zwischenergebnisse zu früh runden.</li>
+</ul>
+<h2>Übungen</h2>
+<p><strong>Aufgabe E2.1 (leicht):</strong> Ein Laufband bewegt sich mit 1 m/s. Eine Person geht darauf mit 1,5 m/s. Wie schnell ist
+sie vom Boden aus gesehen, wenn sie a) in Laufrichtung, b) gegen die Laufrichtung geht? Wie lange braucht sie jeweils
+für 60 m?</p>
+<details>
+<summary>Lösung</summary>
+<p>a) \(v = 1{,}5 + 1 = 2{,}5\ \text{m/s}\), \(\quad t = \dfrac{60}{2{,}5} = 24\ \text{s}\)</p>
+<p>b) \(v = 1{,}5 - 1 = 0{,}5\ \text{m/s}\), \(\quad t = \dfrac{60}{0{,}5} = 120\ \text{s}\)</p>
+</details>
+<p><strong>Aufgabe E2.2 (leicht):</strong> Ein Flugzeug fliegt mit 80 m/s nach Norden. Ein Seitenwind bläst mit 60 m/s nach Osten. Wie
+groß ist die resultierende Geschwindigkeit?</p>
+<details>
+<summary>Lösung</summary>
+<p>\[v_R = \sqrt{80^2 + 60^2} = \sqrt{6400 + 3600} = \sqrt{10\,000} = 100\ \text{m/s}\]</p>
+</details>
+<p><strong>Aufgabe E2.3 (mittel):</strong> Ein Boot steuert senkrecht über einen Fluss. Die resultierende Geschwindigkeit beträgt
+13 m/s, die Strömung 5 m/s. Wie groß ist die Eigengeschwindigkeit des Boots?</p>
+<details>
+<summary>Lösung</summary>
+<p>\[v_B = \sqrt{13^2 - 5^2} = \sqrt{169 - 25} = \sqrt{144} = 12\ \text{m/s}\]</p>
+</details>
+<p><strong>Aufgabe E2.4 (mittel):</strong> Ein Boot überquert einen Fluss und wird dabei 60 m abgetrieben. Flussgeschwindigkeit 3 m/s,
+resultierende Geschwindigkeit 5 m/s. Gesucht: Eigengeschwindigkeit, Fahrzeit, Flussbreite, tatsächliche Fahrstrecke.</p>
+<details>
+<summary>Lösung</summary>
+<p>\[v_B = \sqrt{5^2 - 3^2} = \sqrt{25 - 9} = \sqrt{16} = 4\ \text{m/s}\]</p>
+<p>\[t = \frac{60\ \text{m}}{3\ \text{m/s}} = 20\ \text{s}\]</p>
+<p>\[b = 4\ \text{m/s} \cdot 20\ \text{s} = 80\ \text{m}\]</p>
+<p>\[s_R = 5\ \text{m/s} \cdot 20\ \text{s} = 100\ \text{m}\]</p>
+<p>Kontrolle: \(\sqrt{80^2 + 60^2} = 100\ \text{m}\).</p>
+</details>
+<p><strong>Aufgabe E2.5 (schwer):</strong> Ein Boot mit 10 m/s Eigengeschwindigkeit soll einen 160 m breiten Fluss mit 6 m/s Strömung
+ohne Abdrift überqueren. Wie lange dauert das?</p>
+<details>
+<summary>Lösung</summary>
+<p>Das Boot steuert schräg gegen die Strömung, seine Eigengeschwindigkeit ist die Hypotenuse:</p>
+<p>\[v_{quer} = \sqrt{10^2 - 6^2} = \sqrt{100 - 36} = \sqrt{64} = 8\ \text{m/s}\]</p>
+<p>\[t = \frac{b}{v_{quer}} = \frac{160\ \text{m}}{8\ \text{m/s}} = 20\ \text{s}\]</p>
+</details>
+<p><a id="e3-drehbewegung"></a></p>
+<h1>E3 Drehbewegung: Winkel, Winkelgeschwindigkeit, Drehzahl</h1>
+<blockquote>
+<p><strong>Optionales Erklärkapitel.</strong> Es erklärt und erweitert <a href="#06-rotation">Kapitel 6</a>. Im Heft steht bisher
+nur der Anfang (gleichförmige Drehbewegung, \(\omega = \varphi / t\)); alles Weitere ist hier ergänzt.</p>
+</blockquote>
+<h2>E3.1 Geradlinige Bewegung und Drehbewegung</h2>
+<p>Stell dir ein Karussell vor, auf dem ein Kind innen und ein Kind außen sitzt.</p>
+<ul>
+<li>Beide Kinder drehen sich in derselben Zeit um <strong>denselben Winkel</strong>. Nach einer Runde sind beide wieder vorne.</li>
+<li>Das äußere Kind legt dabei eine <strong>längere Strecke</strong> zurück, weil sein Kreis größer ist.</li>
+<li>Je größer der Abstand zur Drehachse, desto größer ist deshalb die Geschwindigkeit auf der Bahn (Bahngeschwindigkeit).</li>
+<li>Die Winkelgeschwindigkeit ist für alle Punkte des Karussells gleich.</li>
+</ul>
+<p><img alt="Geradlinige Bewegung und Drehbewegung im Vergleich" src="diagramme/drehbewegung.svg" /></p>
+<p>Jede Größe der geradlinigen Bewegung hat ein Gegenstück bei der Drehbewegung:</p>
+<table>
+<thead>
+<tr>
+<th>Geradlinige Bewegung</th>
+<th>Einheit</th>
+<th>Drehbewegung</th>
+<th>Einheit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weg \(s\)</td>
+<td>m</td>
+<td>Drehwinkel \(\varphi\)</td>
+<td>rad</td>
+</tr>
+<tr>
+<td>Geschwindigkeit \(v\)</td>
+<td>m/s</td>
+<td>Winkelgeschwindigkeit \(\omega\)</td>
+<td>rad/s</td>
+</tr>
+<tr>
+<td>Beschleunigung \(a\)</td>
+<td>m/s²</td>
+<td>Winkelbeschleunigung \(\alpha\)</td>
+<td>rad/s²</td>
+</tr>
+</tbody>
+</table>
+<h2>E3.2 Drehwinkel und Radiant</h2>
+<p>Der Drehwinkel \(\varphi\) (sprich: „Phi“) gibt an, um welchen Winkel sich ein Körper gedreht hat. In der Physik misst
+man ihn meist nicht in Grad, sondern in <strong>Radiant</strong> (rad), dem Bogenmaß:</p>
+<p>\[\boxed{\varphi = \frac{b}{r}}\]</p>
+<ul>
+<li>\(\varphi\) … Drehwinkel in Radiant (rad)</li>
+<li>\(b\) … Bogenlänge, das Stück Kreislinie, das der Punkt zurücklegt, in m</li>
+<li>\(r\) … Radius, der Abstand von der Drehachse, in m</li>
+</ul>
+<blockquote>
+<p><strong>Achtung:</strong> „rad“ bedeutet Radiant, nicht Radius. Radiant ist eine Einheit für Winkel.</p>
+</blockquote>
+<p>Ein Winkel von genau 1 rad entsteht, wenn der Bogen so lang ist wie der Radius.</p>
+<p><img alt="Kreis mit Radius, Bogenlänge und dem Winkel 1 rad" src="diagramme/radiant.svg" /></p>
+<p><strong>Beispiel E3.1:</strong> \(r = 10\ \text{cm}\), \(b = 20\ \text{cm}\)</p>
+<p>\[\varphi = \frac{b}{r} = \frac{20\ \text{cm}}{10\ \text{cm}} = 2\ \text{rad}\]</p>
+<p>Die Zentimeter kürzen sich weg. Radiant ist also eigentlich eine reine Zahl; „rad“ schreibt man dazu, damit klar ist,
+dass ein Winkel gemeint ist.</p>
+<p>Umgestellt nach der Bogenlänge (beide Seiten mal \(r\)):</p>
+<p>\[b = \varphi \cdot r\]</p>
+<h3>Wie viel Radiant hat eine volle Umdrehung?</h3>
+<p>Bei einer vollen Umdrehung ist der Bogen der ganze Kreisumfang \(U = 2 \cdot \pi \cdot r\):</p>
+<p>\[\varphi = \frac{U}{r} = \frac{2 \cdot \pi \cdot r}{r} = 2\pi\ \text{rad}\]</p>
+<p>Daraus folgt:</p>
+<p>\[360^\circ = 2\pi\ \text{rad} \qquad 180^\circ = \pi\ \text{rad} \qquad 90^\circ = \frac{\pi}{2}\ \text{rad}\]</p>
+<h3>Umrechnung zwischen Grad und Radiant</h3>
+<p>\[\varphi_{rad} = \varphi_{Grad} \cdot \frac{\pi}{180} \qquad\qquad \varphi_{Grad} = \varphi_{rad} \cdot \frac{180}{\pi}\]</p>
+<table>
+<thead>
+<tr>
+<th>Grad</th>
+<th>30°</th>
+<th>45°</th>
+<th>57,3°</th>
+<th>60°</th>
+<th>90°</th>
+<th>180°</th>
+<th>270°</th>
+<th>360°</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radiant</td>
+<td>\(\frac{\pi}{6}\)</td>
+<td>\(\frac{\pi}{4}\)</td>
+<td>≈ 1</td>
+<td>\(\frac{\pi}{3}\)</td>
+<td>\(\frac{\pi}{2}\)</td>
+<td>\(\pi\)</td>
+<td>\(\frac{3\pi}{2}\)</td>
+<td>\(2\pi\)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beispiel E3.2:</strong> Drei Umrechnungen</p>
+<p>\[\frac{\pi}{4}\ \text{rad} = \frac{180^\circ}{4} = 45^\circ\]</p>
+<p>\[90^\circ \cdot \frac{\pi}{180} = \frac{\pi}{2}\ \text{rad} \approx 1{,}571\ \text{rad}\]</p>
+<p>\[3{,}5\ \text{rad} \cdot \frac{180}{\pi} = 200{,}54^\circ\]</p>
+<blockquote>
+<p><strong>Merksatz:</strong> \(\pi\) rad sind immer 180°.</p>
+</blockquote>
+<h2>E3.3 Winkelgeschwindigkeit</h2>
+<p>Die Winkelgeschwindigkeit \(\omega\) (sprich: „Omega“) gibt an, wie schnell sich der Drehwinkel ändert:</p>
+<p>\[\boxed{\omega = \frac{\Delta \varphi}{\Delta t}}\]</p>
+<ul>
+<li>\(\omega\) … Winkelgeschwindigkeit in rad/s (auch als 1/s oder s⁻¹ geschrieben)</li>
+<li>\(\Delta \varphi\) … Änderung des Drehwinkels in rad</li>
+<li>\(\Delta t\) … dafür benötigte Zeit in s</li>
+<li>\(\Delta\) (Delta) steht für eine Änderung, also „Endwert minus Anfangswert“</li>
+</ul>
+<p>Beginnt man bei \(\varphi = 0\) und \(t = 0\) zu zählen, wird daraus die Formel aus dem Heft: \(\omega = \dfrac{\varphi}{t}\).</p>
+<p><strong>Beispiel E3.3 (Rad):</strong> Ein Rad dreht sich in 2 s um 90°. Wie groß ist die Winkelgeschwindigkeit?</p>
+<p>Zuerst den Winkel in Radiant umrechnen: \(90^\circ = \dfrac{\pi}{2}\ \text{rad}\)</p>
+<p>\[\omega = \frac{\Delta \varphi}{\Delta t} = \frac{\frac{\pi}{2}\ \text{rad}}{2\ \text{s}} = \frac{\pi}{4}\ \text{rad/s} = 0{,}7854\ \text{rad/s}\]</p>
+<p>Das Rad dreht sich pro Sekunde um 45°.</p>
+<p><strong>Beispiel E3.4 (Elektromotor):</strong> Ein Elektromotor macht 120 Umdrehungen in 60 s.</p>
+<p>Eine Umdrehung entspricht \(2\pi\) rad:</p>
+<p>\[\varphi = 120 \cdot 2\pi = 240\pi\ \text{rad}\]</p>
+<p>\[\omega = \frac{240\pi\ \text{rad}}{60\ \text{s}} = 4\pi\ \text{rad/s} = 12{,}57\ \text{rad/s}\]</p>
+<h3>Zusammenhang mit der Bahngeschwindigkeit</h3>
+<p>Wie schnell ein Punkt auf seiner Kreisbahn unterwegs ist, hängt vom Radius ab. Aus \(b = \varphi \cdot r\) wird, wenn man
+beide Seiten durch die Zeit dividiert:</p>
+<p>\[\frac{b}{t} = \frac{\varphi}{t} \cdot r \qquad\Rightarrow\qquad \boxed{v = \omega \cdot r}\]</p>
+<ul>
+<li>\(v\) … Bahngeschwindigkeit in m/s</li>
+<li>\(\omega\) … Winkelgeschwindigkeit in rad/s</li>
+<li>\(r\) … Abstand von der Drehachse in m</li>
+</ul>
+<p><strong>Beispiel E3.5:</strong> \(\omega = 2\ \text{rad/s}\)</p>
+<table>
+<thead>
+<tr>
+<th>Punkt</th>
+<th>Radius</th>
+<th>Bahngeschwindigkeit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>\(r = 1\ \text{m}\)</td>
+<td>\(v = 2 \cdot 1 = 2\ \text{m/s}\)</td>
+</tr>
+<tr>
+<td>B</td>
+<td>\(r = 2\ \text{m}\)</td>
+<td>\(v = 2 \cdot 2 = 4\ \text{m/s}\)</td>
+</tr>
+</tbody>
+</table>
+<p>Beide Punkte haben dieselbe Winkelgeschwindigkeit, aber verschiedene Bahngeschwindigkeiten.</p>
+<h2>E3.4 Die Richtung der Winkelgeschwindigkeit: Rechtsschraubenregel</h2>
+<p>Auch die Winkelgeschwindigkeit ist ein Vektor (siehe <a href="#e1-vektoren-und-skalare">E1</a>). Ihr Pfeil zeigt aber nicht
+entlang der Kreisbahn, sondern <strong>entlang der Drehachse</strong>. Die Richtung findet man mit der rechten Hand:</p>
+<ul>
+<li>Die gekrümmten Finger zeigen in die Drehrichtung.</li>
+<li>Der ausgestreckte Daumen zeigt die Richtung von \(\vec \omega\).</li>
+</ul>
+<p>Dasselbe sagt die Schraube: Dreht man eine gewöhnliche Schraube rechtsherum (im Uhrzeigersinn), bewegt sie sich hinein.
+Dreht man sie linksherum, kommt sie heraus.</p>
+<p><img alt="Drehung gegen den Uhrzeigersinn und im Uhrzeigersinn mit der Richtung der Winkelgeschwindigkeit" src="diagramme/rechtsschraube.svg" /></p>
+<p>Für Pfeile, die senkrecht zur Zeichenebene stehen, gibt es zwei Symbole:</p>
+<table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Bedeutung</th>
+<th>Eselsbrücke</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>⊙</td>
+<td>Pfeil zeigt aus der Zeichenebene heraus, auf dich zu</td>
+<td>Man sieht die Pfeilspitze von vorne.</td>
+</tr>
+<tr>
+<td>⊗</td>
+<td>Pfeil zeigt in die Zeichenebene hinein, von dir weg</td>
+<td>Man sieht das Pfeilende mit den Federn von hinten.</td>
+</tr>
+</tbody>
+</table>
+<h2>E3.5 Drehzahl, Frequenz und Periodendauer</h2>
+<p>Die <strong>Drehzahl</strong> \(n\) gibt an, wie viele Umdrehungen in einer bestimmten Zeit stattfinden:</p>
+<p>\[n = \frac{N}{t}\]</p>
+<ul>
+<li>\(n\) … Drehzahl in Umdrehungen pro Minute (U/min) oder pro Sekunde (U/s)</li>
+<li>\(N\) … Anzahl der Umdrehungen</li>
+<li>\(t\) … Zeit</li>
+</ul>
+<p>Umrechnung: von U/min auf U/s durch 60 dividieren, von U/s auf U/min mit 60 multiplizieren.</p>
+<p>Die <strong>Frequenz</strong> \(f\) gibt an, wie oft sich ein Vorgang pro Sekunde wiederholt:</p>
+<p>\[f = \frac{N}{t} \qquad \text{Einheit: Hertz (Hz)}, \quad 1\ \text{Hz} = \frac{1}{\text{s}}\]</p>
+<p>Beispiele: Ein Pendel mit zwei vollen Schwingungen pro Sekunde hat 2 Hz. Der Wechselstrom im Haushalt hat 50 Hz. Ein
+Motor mit 50 Umdrehungen pro Sekunde hat die Drehfrequenz 50 Hz.</p>
+<p>Die <strong>Periodendauer</strong> \(T\) ist die Zeit für eine volle Umdrehung oder Wiederholung:</p>
+<p>\[T = \frac{1}{f}\]</p>
+<p><strong>Zusammenhang mit der Winkelgeschwindigkeit:</strong> Pro Umdrehung wird der Winkel \(2\pi\) überstrichen, pro Sekunde gibt es
+\(f\) Umdrehungen:</p>
+<p>\[\boxed{\omega = 2\pi \cdot f} \qquad\qquad \omega = \frac{2\pi \cdot n}{60} \quad (n \text{ in U/min})\]</p>
+<p><strong>Beispiel E3.6 (Automotor):</strong> Ein Motor dreht mit 3000 U/min.</p>
+<p>\[f = \frac{3000}{60} = 50\ \text{U/s} = 50\ \text{Hz}\]</p>
+<p>\[T = \frac{1}{f} = \frac{1}{50\ \text{Hz}} = 0{,}02\ \text{s}\]</p>
+<p>\[\omega = 2\pi \cdot f = 2\pi \cdot 50 = 314{,}16\ \text{rad/s}\]</p>
+<p>Zum Ausprobieren: Drehzahlrechner, Winkelrechner und ein drehendes Rad auf <a href="interaktiv.html">interaktiv.html</a>
+(im Browser öffnen).</p>
+<h2>Typische Fehler</h2>
+<ul>
+<li>Radius und Radiant verwechseln.</li>
+<li>Grad statt Radiant in eine Formel einsetzen. Für \(\varphi = b / r\), \(\omega = \Delta\varphi / \Delta t\) und
+  \(v = \omega \cdot r\) muss der Winkel in Radiant sein.</li>
+<li>Den Taschenrechner auf DEG lassen, obwohl in Radiant gerechnet wird (oder umgekehrt).</li>
+<li>U/min nicht in U/s umrechnen, bevor man die Frequenz oder \(\omega\) ausrechnet.</li>
+<li>Drehzahl und Winkelgeschwindigkeit verwechseln: 50 U/s sind nicht 50 rad/s, sondern \(2\pi \cdot 50 \approx 314\) rad/s.</li>
+</ul>
+<h2>Übungen</h2>
+<p><strong>Aufgabe E3.1 (leicht):</strong> Rechne 120° in Radiant und 2,5 rad in Grad um.</p>
+<details>
+<summary>Lösung</summary>
+<p>\[120^\circ \cdot \frac{\pi}{180} = \frac{2\pi}{3}\ \text{rad} \approx 2{,}094\ \text{rad}\]</p>
+<p>\[2{,}5\ \text{rad} \cdot \frac{180}{\pi} \approx 143{,}24^\circ\]</p>
+</details>
+<p><strong>Aufgabe E3.2 (leicht):</strong> Ein Rad mit dem Radius 0,3 m dreht sich um 4 rad. Welche Strecke legt ein Punkt am Rand
+zurück?</p>
+<details>
+<summary>Lösung</summary>
+<p>\[b = \varphi \cdot r = 4 \cdot 0{,}3\ \text{m} = 1{,}2\ \text{m}\]</p>
+</details>
+<p><strong>Aufgabe E3.3 (mittel):</strong> Ein Karussell braucht für eine Umdrehung 8 s. Wie groß ist die Winkelgeschwindigkeit? Wie
+schnell ist ein Kind, das 2 m von der Achse entfernt sitzt, und wie schnell eines in 4 m Entfernung?</p>
+<details>
+<summary>Lösung</summary>
+<p>\[\omega = \frac{2\pi\ \text{rad}}{8\ \text{s}} = 0{,}785\ \text{rad/s}\]</p>
+<p>\[v_1 = \omega \cdot r_1 = 0{,}785 \cdot 2 = 1{,}57\ \text{m/s} \qquad v_2 = \omega \cdot r_2 = 0{,}785 \cdot 4 = 3{,}14\ \text{m/s}\]</p>
+</details>
+<p><strong>Aufgabe E3.4 (schwer):</strong> Eine Trennscheibe dreht mit 1500 U/min. Berechne Frequenz, Periodendauer und
+Winkelgeschwindigkeit. Wie schnell ist ein Punkt 10 cm von der Achse entfernt?</p>
+<details>
+<summary>Lösung</summary>
+<p>\[f = \frac{1500}{60} = 25\ \text{Hz} \qquad T = \frac{1}{25} = 0{,}04\ \text{s}\]</p>
+<p>\[\omega = 2\pi \cdot 25 = 157{,}08\ \text{rad/s}\]</p>
+<p>\[v = \omega \cdot r = 157{,}08 \cdot 0{,}1\ \text{m} = 15{,}71\ \text{m/s}\]</p>
+</details>
+<p><a id="e4-aufgaben-loesen"></a></p>
+<h1>E4 Aufgaben lösen: Schema und typische Fehler</h1>
+<blockquote>
+<p><strong>Optionales Erklärkapitel.</strong> Es gilt für alle Kapitel und steht nicht im Heft.</p>
+</blockquote>
+<h2>E4.1 Das Lösungsschema</h2>
+<p>Bei jeder Textaufgabe hilft dieselbe Reihenfolge:</p>
+<ol>
+<li>Aufgabe aufmerksam lesen.</li>
+<li><strong>Gegeben:</strong> alle bekannten Größen mit Formelzeichen und Einheit notieren.</li>
+<li><strong>Gesucht:</strong> die gefragten Größen notieren.</li>
+<li>Einheiten kontrollieren und wenn nötig umrechnen (km/h in m/s, min in s, cm in m, Grad in Radiant).</li>
+<li>Skizze machen und die Größen eintragen.</li>
+<li>Passende Formel auswählen.</li>
+<li>Formel nach der gesuchten Größe umstellen.</li>
+<li>Zahlen <strong>mit Einheiten</strong> einsetzen.</li>
+<li>Ergebnis ausrechnen, erst am Schluss runden.</li>
+<li>Plausibilität prüfen: Stimmt die Einheit? Kann die Größenordnung stimmen?</li>
+</ol>
+<p><strong>Beispiel E4.1:</strong> Ein Radfahrer fährt 12 km in 40 min. Wie groß ist seine Geschwindigkeit in m/s?</p>
+<table>
+<thead>
+<tr>
+<th>Schritt</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gegeben</td>
+<td>\(s = 12\ \text{km}\), \(t = 40\ \text{min}\)</td>
+</tr>
+<tr>
+<td>Gesucht</td>
+<td>\(v\) in m/s</td>
+</tr>
+<tr>
+<td>Einheiten</td>
+<td>\(s = 12\,000\ \text{m}\), \(t = 40 \cdot 60 = 2400\ \text{s}\)</td>
+</tr>
+<tr>
+<td>Formel</td>
+<td>\(v = \dfrac{s}{t}\) (schon nach \(v\) aufgelöst)</td>
+</tr>
+<tr>
+<td>Einsetzen</td>
+<td>\(v = \dfrac{12\,000\ \text{m}}{2400\ \text{s}} = 5\ \text{m/s}\)</td>
+</tr>
+<tr>
+<td>Plausibilität</td>
+<td>5 m/s sind 18 km/h, das passt zu einem Radfahrer.</td>
+</tr>
+</tbody>
+</table>
+<h2>E4.2 Formeln umstellen</h2>
+<p>Eine Formel umstellen heißt: auf beiden Seiten dasselbe tun, bis die gesuchte Größe allein steht.</p>
+<table>
+<thead>
+<tr>
+<th>Steht bei der gesuchten Größe …</th>
+<th>… dann auf beiden Seiten</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ein Plus</td>
+<td>subtrahieren</td>
+</tr>
+<tr>
+<td>ein Minus</td>
+<td>addieren</td>
+</tr>
+<tr>
+<td>ein Mal</td>
+<td>dividieren</td>
+</tr>
+<tr>
+<td>ein Bruchstrich (gesuchte Größe im Nenner)</td>
+<td>zuerst mit dem Nenner multiplizieren</td>
+</tr>
+<tr>
+<td>ein Quadrat</td>
+<td>die Quadratwurzel ziehen</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Beispiel E4.2:</strong> \(v = \dfrac{s}{t}\) nach \(t\) umstellen.</p>
+<p>\[v = \frac{s}{t} \qquad |\ \cdot t\]</p>
+<p>\[v \cdot t = s \qquad |\ : v\]</p>
+<p>\[t = \frac{s}{v}\]</p>
+<h2>E4.3 Typische Fehler</h2>
+<table>
+<thead>
+<tr>
+<th>Fehler</th>
+<th>Richtig</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>km/h und m/s mischen</td>
+<td>vor dem Rechnen umrechnen: durch 3,6 oder mal 3,6</td>
+</tr>
+<tr>
+<td>Zwischenergebnisse zu früh runden</td>
+<td>mit allen Stellen weiterrechnen, am Schluss runden</td>
+</tr>
+<tr>
+<td>Einheit im Ergebnis vergessen</td>
+<td>jede Zahl bekommt ihre Einheit</td>
+</tr>
+<tr>
+<td>Radius und Radiant verwechseln</td>
+<td>rad ist eine Winkeleinheit, siehe <a href="#e3-drehbewegung">E3</a></td>
+</tr>
+<tr>
+<td>Grad in eine Formel mit rad einsetzen</td>
+<td>zuerst in Radiant umrechnen</td>
+</tr>
+<tr>
+<td>U/min nicht in U/s umrechnen</td>
+<td>durch 60 dividieren</td>
+</tr>
+<tr>
+<td>Drehzahl und Winkelgeschwindigkeit verwechseln</td>
+<td>\(\omega = 2\pi \cdot f\)</td>
+</tr>
+<tr>
+<td>Vektoren wie einfache Zahlen addieren</td>
+<td>Richtung beachten, siehe <a href="#e1-vektoren-und-skalare">E1</a></td>
+</tr>
+<tr>
+<td>Pythagoras ohne rechten Winkel anwenden</td>
+<td>gilt nur im rechtwinkligen Dreieck</td>
+</tr>
+<tr>
+<td>Quadratwurzel nach dem Umstellen vergessen</td>
+<td>\(c^2 = 25\) ist noch nicht \(c\)</td>
+</tr>
+<tr>
+<td>Hypotenuse und Kathete verwechseln</td>
+<td>die Hypotenuse ist die längste Seite</td>
+</tr>
+<tr>
+<td>Flussbreite und Abdrift verwechseln</td>
+<td>siehe <a href="#e2-ueberlagerung-von-bewegungen">E2.4</a></td>
+</tr>
+<tr>
+<td>Flussbreite mit der resultierenden Geschwindigkeit rechnen</td>
+<td>nur die Geschwindigkeit quer zum Fluss zählt</td>
+</tr>
+<tr>
+<td>für gleichzeitige Teilbewegungen verschiedene Zeiten ausrechnen</td>
+<td>es gibt nur eine gemeinsame Zeit</td>
+</tr>
+</tbody>
+</table>
 <p><a id="formelsammlung"></a></p>
 <h1>Formelsammlung</h1>
 <p>Alle Formeln des Skriptums auf einen Blick. Die Kapitelnummer verweist auf die Herleitung und die Beispiele.</p>
@@ -1376,7 +2146,65 @@ Zeiteinheit verschieden große Wegstücke zurück. Sie überstreichen jedoch in 
 </table>
 <p>Die Formeln zum freien Fall stehen auf einer Heftseite, die nicht fotografiert ist; sie sind hier aus dem Beispiel auf
 Seite 30 und aus Kapitel 4 (mit \(v_1 = 0\), \(a = g\)) übernommen.</p>
-<h2>Rotation (<a href="#06-rotation">Kapitel 6</a>)</h2>
+<h2>Rotation (<a href="#06-rotation">Kapitel 6</a>, <a href="#e3-drehbewegung">E3</a>)</h2>
+<p>Aus dem Heft stammt nur die erste Zeile; die übrigen Formeln sind im Erklärkapitel E3 ergänzt.</p>
+<table>
+<thead>
+<tr>
+<th>Was</th>
+<th>Formel</th>
+<th>Einheit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Winkelgeschwindigkeit</td>
+<td>\(\omega = \dfrac{\varphi}{t}\), allgemein \(\omega = \dfrac{\Delta \varphi}{\Delta t}\)</td>
+<td>rad/s</td>
+</tr>
+<tr>
+<td>Drehwinkel</td>
+<td>\(\varphi = \dfrac{b}{r}\) (\(b\) Bogenlänge, \(r\) Radius)</td>
+<td>rad</td>
+</tr>
+<tr>
+<td>Bogenlänge</td>
+<td>\(b = \varphi \cdot r\)</td>
+<td>m</td>
+</tr>
+<tr>
+<td>Grad in Radiant</td>
+<td>\(\varphi_{rad} = \varphi_{Grad} \cdot \dfrac{\pi}{180}\)</td>
+<td>\(360^\circ = 2\pi\) rad</td>
+</tr>
+<tr>
+<td>Radiant in Grad</td>
+<td>\(\varphi_{Grad} = \varphi_{rad} \cdot \dfrac{180}{\pi}\)</td>
+<td></td>
+</tr>
+<tr>
+<td>Bahngeschwindigkeit</td>
+<td>\(v = \omega \cdot r\)</td>
+<td>m/s</td>
+</tr>
+<tr>
+<td>Drehzahl, Frequenz</td>
+<td>\(n = \dfrac{N}{t}\), \(\quad f = \dfrac{N}{t}\) (\(N\) Anzahl der Umdrehungen)</td>
+<td>U/min, Hz = 1/s</td>
+</tr>
+<tr>
+<td>Periodendauer</td>
+<td>\(T = \dfrac{1}{f}\)</td>
+<td>s</td>
+</tr>
+<tr>
+<td>Winkelgeschwindigkeit aus der Frequenz</td>
+<td>\(\omega = 2\pi \cdot f\), \(\quad \omega = \dfrac{2\pi \cdot n}{60}\) (\(n\) in U/min)</td>
+<td>rad/s</td>
+</tr>
+</tbody>
+</table>
+<h2>Flussüberquerung (<a href="#e2-ueberlagerung-von-bewegungen">E2</a>)</h2>
 <table>
 <thead>
 <tr>
@@ -1386,8 +2214,16 @@ Seite 30 und aus Kapitel 4 (mit \(v_1 = 0\), \(a = g\)) übernommen.</p>
 </thead>
 <tbody>
 <tr>
-<td>Winkelgeschwindigkeit</td>
-<td>\(\omega = \dfrac{\varphi}{t}\)</td>
+<td>Resultierende Geschwindigkeit (Hypotenuse)</td>
+<td>\(v_R = \sqrt{v_B^2 + v_F^2}\)</td>
+</tr>
+<tr>
+<td>Teilgeschwindigkeit (Kathete)</td>
+<td>\(v_B = \sqrt{v_R^2 - v_F^2}\)</td>
+</tr>
+<tr>
+<td>Flussbreite, Abdrift, Fahrstrecke</td>
+<td>\(b = v_B \cdot t\), \(\quad s_F = v_F \cdot t\), \(\quad s_R = v_R \cdot t\) (dieselbe Zeit \(t\))</td>
 </tr>
 </tbody>
 </table>

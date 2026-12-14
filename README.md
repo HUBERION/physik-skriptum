@@ -14,7 +14,23 @@ der Translation, Fall und Wurf, Beginn der Rotation.
 | 5 | [Freier Fall, Würfe und Überlagerung](kapitel/05-fall-wurf-ueberlagerung.md) | freier Fall, lotrechter, horizontaler und schiefer Wurf, Boot im Fluss |
 | 6 | [Kinematik der Rotation](kapitel/06-rotation.md) | gleichförmige Drehbewegung |
 
-Dazu:
+## Optionale Erklärkapitel
+
+Die Kapitel oben folgen dem Heft. Die Erklärkapitel sind Ergänzungen zum Selbstlernen: Erklärung in Alltagssprache,
+jeder Rechenschritt, typische Fehler, Übungen mit einklappbaren Lösungen. Sie stehen nicht im Heft.
+
+| | Erklärkapitel | gehört zu |
+|---|---|---|
+| E1 | [Vektoren und Skalare](erklaerungen/e1-vektoren-und-skalare.md) | Kapitel 1.3 |
+| E2 | [Überlagerung von Bewegungen](erklaerungen/e2-ueberlagerung-von-bewegungen.md) – Pythagoras, Boot im Fluss | Kapitel 5.5 |
+| E3 | [Drehbewegung](erklaerungen/e3-drehbewegung.md) – Radiant, Winkelgeschwindigkeit, Drehzahl, Frequenz | Kapitel 6 |
+| E4 | [Aufgaben lösen](erklaerungen/e4-aufgaben-loesen.md) – Lösungsschema, Formeln umstellen, typische Fehler | alle |
+
+Zum Ausprobieren gibt es [interaktiv.html](interaktiv.html) mit vier Rechnern und Animationen (Boot im Fluss, drehendes
+Rad, Winkelrechner, Drehzahlrechner). Die Datei muss heruntergeladen und im Browser geöffnet werden; GitHub zeigt nur
+ihren Quelltext.
+
+## Weitere Dateien
 
 - **[Formelsammlung](formelsammlung.md)** – alle Formeln auf einer Seite
 - **[Anmerkungen zur Abschrift](anmerkungen.md)** – was im Heft anders steht, welche Heftseiten in den Fotos fehlen
@@ -46,3 +62,9 @@ python build.py
 ```
 
 `diagramme.py` zeichnet die SVG-Diagramme, `build.py` prüft Bilder und Verweise und schreibt `skriptum.html`.
+
+## Lizenz
+
+Texte, Diagramme und Skripte stehen unter der Lizenz
+[Creative Commons Namensnennung – Weitergabe unter gleichen Bedingungen 4.0 International (CC BY-SA 4.0)](LICENSE).
+Als Namensnennung genügt „Physik-Skriptum, github.com/HUBERION/physik-skriptum“.

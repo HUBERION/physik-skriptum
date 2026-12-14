@@ -6,7 +6,9 @@ Diese Datei gilt für alle, die hier etwas ändern, Menschen wie KI-Assistenten 
 
 | Pfad | Inhalt | Ändern? |
 |---|---|---|
-| `kapitel/*.md` | der Text des Skriptums, eine Datei pro Kapitel | ja, hier wird gearbeitet |
+| `kapitel/*.md` | der Text des Skriptums, eine Datei pro Kapitel, in der Reihenfolge des Hefts | ja, aber Reihenfolge nicht umstellen |
+| `erklaerungen/*.md` | optionale Erklärkapitel E1, E2, …, die nicht im Heft stehen | ja, hier kommen Erklärungen und Übungen hin |
+| `interaktiv.html` | Rechner und Animationen, eine Datei ohne Zusatzpakete | ja |
 | `formelsammlung.md` | alle Formeln auf einer Seite | ja, wenn sich im Kapitel eine Formel ändert |
 | `anmerkungen.md` | Abweichungen vom Heft, fehlende Seiten, unsichere Lesungen | ja, ergänzen |
 | `diagramme.py` | erzeugt die SVG-Diagramme in `diagramme/` | ja, für neue oder geänderte Diagramme |
@@ -27,6 +29,19 @@ hochgeladen (weder ganze Seiten noch Ausschnitte).
 - Merksätze und Diagrammbeschreibungen stehen als Zitatblock (`> ...`).
 - Diagramme: `![Beschreibung](../diagramme/name.svg)`, darunter die Beschreibung in Worten.
 - Zeilen höchstens etwa 120 Zeichen.
+
+## Heftkapitel und Erklärkapitel
+
+- Die Kapitel in `kapitel/` geben das Heft wieder. Ihre Reihenfolge und die Reihenfolge der Abschnitte bleiben, wie
+  sie sind.
+- Zusätzliche Erklärungen, Herleitungen und Übungen kommen in ein Erklärkapitel in `erklaerungen/`. Im Heftkapitel
+  steht dann nur ein Verweis: `> **Mehr dazu:** [E2 ...](../erklaerungen/...)`.
+- Aufbau eines Erklärkapitels, soweit es passt: Erklärung in Alltagssprache, Beispiel, Bild, Formel, Bedeutung und
+  Einheit jeder Variablen, Umstellen der Formel Schritt für Schritt, durchgerechnetes Beispiel, typische Fehler,
+  Merksatz, Übungen.
+- Lösungen von Übungen stehen einklappbar in `<details><summary>Lösung</summary>`, mit je einer Leerzeile nach
+  `</summary>` und vor `</details>`.
+- Keine Namen von Personen, Schulen oder Lehrkräften und keine Kontaktdaten in den Dateien.
 
 ## Was nicht verändert wird
 

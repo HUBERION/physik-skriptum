@@ -74,8 +74,26 @@ Bei einer Verzögerung ist $a$ negativ; die Formeln bleiben gleich.
 Die Formeln zum freien Fall stehen auf einer Heftseite, die nicht fotografiert ist; sie sind hier aus dem Beispiel auf
 Seite 30 und aus Kapitel 4 (mit $v_1 = 0$, $a = g$) übernommen.
 
-## Rotation ([Kapitel 6](kapitel/06-rotation.md))
+## Rotation ([Kapitel 6](kapitel/06-rotation.md), [E3](erklaerungen/e3-drehbewegung.md))
+
+Aus dem Heft stammt nur die erste Zeile; die übrigen Formeln sind im Erklärkapitel E3 ergänzt.
+
+| Was | Formel | Einheit |
+|---|---|---|
+| Winkelgeschwindigkeit | $\omega = \dfrac{\varphi}{t}$, allgemein $\omega = \dfrac{\Delta \varphi}{\Delta t}$ | rad/s |
+| Drehwinkel | $\varphi = \dfrac{b}{r}$ ($b$ Bogenlänge, $r$ Radius) | rad |
+| Bogenlänge | $b = \varphi \cdot r$ | m |
+| Grad in Radiant | $\varphi_{rad} = \varphi_{Grad} \cdot \dfrac{\pi}{180}$ | $360^\circ = 2\pi$ rad |
+| Radiant in Grad | $\varphi_{Grad} = \varphi_{rad} \cdot \dfrac{180}{\pi}$ | |
+| Bahngeschwindigkeit | $v = \omega \cdot r$ | m/s |
+| Drehzahl, Frequenz | $n = \dfrac{N}{t}$, $\quad f = \dfrac{N}{t}$ ($N$ Anzahl der Umdrehungen) | U/min, Hz = 1/s |
+| Periodendauer | $T = \dfrac{1}{f}$ | s |
+| Winkelgeschwindigkeit aus der Frequenz | $\omega = 2\pi \cdot f$, $\quad \omega = \dfrac{2\pi \cdot n}{60}$ ($n$ in U/min) | rad/s |
+
+## Flussüberquerung ([E2](erklaerungen/e2-ueberlagerung-von-bewegungen.md))
 
 | Was | Formel |
 |---|---|
-| Winkelgeschwindigkeit | $\omega = \dfrac{\varphi}{t}$ |
+| Resultierende Geschwindigkeit (Hypotenuse) | $v_R = \sqrt{v_B^2 + v_F^2}$ |
+| Teilgeschwindigkeit (Kathete) | $v_B = \sqrt{v_R^2 - v_F^2}$ |
+| Flussbreite, Abdrift, Fahrstrecke | $b = v_B \cdot t$, $\quad s_F = v_F \cdot t$, $\quad s_R = v_R \cdot t$ (dieselbe Zeit $t$) |

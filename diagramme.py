@@ -345,4 +345,86 @@ d.text(5.75, 5.05, "\u03c6", TINTE, bold=True).text(6.1, 5.7, "1", GRUEN, dx=4, 
 d.text(5, 0.6, "gleicher Winkel \u03c6, verschieden lange Wege", TINTE, "middle", size=12)
 save("drehbewegung", g, d)
 
+# ---------- Erklärkapitel ----------
+def pol(cx, cy, r, grad):
+    return (cx + r * math.cos(math.radians(grad)), cy + r * math.sin(math.radians(grad)))
+
+
+p = P((0, 10), (0, 8.4), w=380, h=320, axes=False)
+kreis(p, 5, 4.2, 3, BLAU)
+p.line([(5, 4.2), pol(5, 4.2, 3, 0)], GRUEN, 2.4).line([(5, 4.2), pol(5, 4.2, 3, 57.3)], GRUEN, 2.4)
+kreis(p, 5, 4.2, 3, ORANGE, 4, 0, 57.3)
+kreis(p, 5, 4.2, 0.9, TINTE, 1.3, 0, 57.3)
+p.dot(5, 4.2, TINTE, 4).text(6.5, 4.2, "r", GRUEN, "middle", dy=16, bold=True).text(5.6, 5.6, "r", GRUEN, "end", dx=-6, bold=True)
+p.text(8.0, 5.9, "b = r", ORANGE, dx=6, bold=True).text(6.05, 4.55, "\u03c6 = 1 rad", TINTE, dx=4, size=12)
+p.text(5, 0.5, "Bogen so lang wie der Radius: Winkel = 1 rad \u2248 57,3\u00b0", TINTE, "middle", size=12)
+save("radiant", p)
+
+p = P((0, 12), (0, 7), w=460, h=260, axes=False)
+p.arrow((1, 5.6), (4, 5.6), BLAU).text(4.2, 5.6, "50 km/h nach Osten", BLAU, dy=4)
+p.arrow((1, 4.2), (7, 4.2), BLAU).text(7.2, 4.2, "100 km/h nach Osten", BLAU, dy=4)
+p.arrow((2, 0.6), (2, 3.4), ORANGE).text(2.2, 2, "50 km/h nach Norden", ORANGE, dx=4, dy=4)
+p.arrow((7, 0.9), (10.6, 3.0), GRUEN).text(8.4, 1.3, "70 km/h nach Nordosten", GRUEN, dx=10, dy=10)
+p.text(6, 6.6, "Pfeill\u00e4nge = Betrag, Pfeilspitze = Richtung", TINTE, "middle", bold=True)
+save("vektoren", p)
+
+
+def drehsinn(titel, a0, a1, heraus, text):
+    q = P((0, 10), (0, 8.4), w=330, h=290, axes=False, title=titel)
+    kreis(q, 5, 4.6, 2.7, BLAU, 2.6, a0, a1)
+    q.arrow(pol(5, 4.6, 2.7, a1 - (6 if a1 > a0 else -6)), pol(5, 4.6, 2.7, a1), BLAU)
+    kreis(q, 5, 4.6, 0.55, ORANGE, 2.4)
+    if heraus:
+        q.dot(5, 4.6, ORANGE, 4)
+    else:
+        q.line([pol(5, 4.6, 0.55, 45), pol(5, 4.6, 0.55, 225)], ORANGE, 2.4).line([pol(5, 4.6, 0.55, 135), pol(5, 4.6, 0.55, 315)], ORANGE, 2.4)
+    q.text(5, 0.7, text, ORANGE, "middle", bold=True)
+    return q
+
+
+save("rechtsschraube", drehsinn("Drehung gegen den Uhrzeigersinn", 30, 320, True, "\u03c9 zeigt heraus (zu dir)"),
+     drehsinn("Drehung im Uhrzeigersinn", 150, -140, False, "\u03c9 zeigt hinein (von dir weg)"))
+
+p = P((0, 20), (0, 8), w=520, h=260, axes=False)
+p.text(0.3, 7.2, "flussabw\u00e4rts", TINTE, bold=True).arrow((1, 6), (11, 6), BLAU).arrow((11, 6), (16, 6), GRUEN)
+p.text(6, 6, "Boot 10 km/h", BLAU, "middle", dy=-8).text(13.5, 6, "Fluss 5 km/h", GRUEN, "middle", dy=-8)
+p.arrow((1, 5), (16, 5), ORANGE).text(16.3, 5, "15 km/h", ORANGE, dy=4, bold=True)
+p.text(0.3, 3.4, "flussaufw\u00e4rts", TINTE, bold=True).arrow((16, 2.2), (6, 2.2), BLAU).arrow((6, 2.2), (11, 2.2), GRUEN)
+p.el.pop(); p.el.pop()
+p.arrow((6, 1.9), (11, 1.9), GRUEN).text(11, 2.2, "Boot 10 km/h", BLAU, "middle", dy=-8).text(8.5, 1.9, "Fluss 5 km/h", GRUEN, "middle", dy=18)
+p.arrow((16, 0.6), (11, 0.6), ORANGE).text(10.7, 0.6, "5 km/h", ORANGE, "end", dy=4, bold=True)
+save("boot-laengs", p)
+
+p = P((0, 10), (0, 7), w=400, h=280, axes=False)
+p.arrow((1.5, 1.5), (7.5, 1.5), GRUEN).arrow((7.5, 1.5), (7.5, 6), BLAU).arrow((1.5, 1.5), (7.5, 6), ORANGE)
+p.line([(7.0, 1.5), (7.0, 2.0), (7.5, 2.0)], TINTE, 1.2)
+p.text(4.5, 1.5, "v_1  (Kathete)", GRUEN, "middle", dy=18, bold=True).text(7.5, 3.7, "v_2  (Kathete)", BLAU, dx=8, bold=True)
+p.text(4.2, 4.0, "v_R  (Hypotenuse)", ORANGE, "end", dx=-4, bold=True)
+save("pythagoras-geschwindigkeit", p)
+
+
+def fluss(q, y0, y1):
+    q.fill([(0, y0), (10, y0), (10, y1), (0, y1)], BLAU, 0.07).line([(0, y0), (10, y0)], GRAU, 2).line([(0, y1), (10, y1)], GRAU, 2)
+    q.arrow((7.6, (y0 + y1) / 2 - 1.3), (9.4, (y0 + y1) / 2 - 1.3), GRAU, 1.6).text(8.5, (y0 + y1) / 2 - 1.3, "Str\u00f6mung", GRAU, "middle", dy=-7, size=11)
+
+
+p = P((0, 10), (-1, 10.2), w=470, h=420, axes=False)
+fluss(p, 0, 8.66)
+p.line([(2, 0), (2, 8.66)], BLAU, 2.4).line([(2, 8.66), (7, 8.66)], GRUEN, 2.4).arrow((2, 0), (7, 8.66), ORANGE, 2.8)
+p.line([(2, 8.16), (2.5, 8.16), (2.5, 8.66)], TINTE, 1.2)
+p.dot(2, 0, TINTE, 5).text(2, 0, "Start", TINTE, "middle", dy=18).text(7, 8.66, "Ziel", TINTE, "middle", dy=-9)
+p.text(2, 4.3, "Flussbreite 86,6 m", BLAU, "end", dx=118, dy=-40, bold=True)
+p.text(4.5, 8.66, "Abdrift 50 m", GRUEN, "middle", dy=-9, bold=True).text(5.0, 4.0, "Fahrstrecke 100 m", ORANGE, dx=8, bold=True)
+save("flussquerung", p)
+
+a = P((0, 10), (-1, 7.4), w=330, h=300, axes=False, title="gerade steuern: Abdrift")
+fluss(a, 0, 6)
+a.arrow((3, 0), (3, 4), BLAU).arrow((3, 4), (6, 4), GRUEN).arrow((3, 0), (6, 4), ORANGE)
+a.text(3, 2, "Boot 4", BLAU, "end", dx=-7).text(4.5, 4, "Fluss 3", GRUEN, "middle", dy=-8).text(4.9, 1.9, "ergibt 5", ORANGE, dx=6)
+b = P((0, 10), (-1, 7.4), w=330, h=300, axes=False, title="schr\u00e4g gegensteuern: kein Abdrift")
+fluss(b, 0, 6)
+b.arrow((5, 0), (2, 4), BLAU).arrow((2, 4), (5, 4), GRUEN).arrow((5, 0), (5, 4), ORANGE)
+b.text(3.2, 1.9, "Boot 5", BLAU, "end", dx=-6).text(3.5, 4, "Fluss 3", GRUEN, "middle", dy=-8).text(5, 2, "ergibt 4", ORANGE, dx=7)
+save("flussquerung-vergleich", a, b)
+
 print(len(list(OUT.glob("*.svg"))), "SVG in diagramme/")
