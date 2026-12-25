@@ -2,8 +2,8 @@
 
 > **Optionales Erklärkapitel.** Es fasst zusammen, was laut den Unterlagen zum 2. Test (Formelzettel, Beispielsammlung,
 > fünf Übungsblätter) verlangt wird. Die Unterlagen selbst sind nicht Teil dieses Repositorys. In
-> [E5.5](#e55-die-aufgaben-der-übungsblätter-mit-lösungen) stehen alle Aufgaben in eigenen Worten, jeweils mit Lösungsweg
-> und Ergebnis zum Aufklappen.
+> [E5.5](#e55-die-aufgaben-der-übungsblätter-mit-lösungen) stehen alle Aufgaben in eigenen Worten, jeweils mit durchgerechnetem
+> Lösungsweg zum Aufklappen.
 
 ## E5.1 Der Stoff
 
@@ -138,9 +138,15 @@ Zuerst selbst rechnen, dann die Lösung aufklappen.
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $a = \frac{v_2 - v_1}{t}$, dann $s = \frac{v_2^2 - v_1^2}{2a}$
+Gegeben: $v_1 = 0$, $v_2 = \frac{100}{3{,}6} = 27{,}78\ \text{m/s}$, $t = 12\ \text{s}$. Gesucht: $a$, $s$.
 
-Ergebnis: 2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem $a$)
+$$a = \frac{v_2 - v_1}{t} = \frac{27{,}78 - 0}{12} = 2{,}31\ \text{m/s²}$$
+
+$$s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = 0 \cdot 12 + \frac{1}{2} \cdot 27{,}78 \cdot 12 = 166{,}7\ \text{m}$$
+
+Das Lösungsblatt rechnet mit $s = \frac{v_2^2 - v_1^2}{2a}$ und dem gerundeten $a = 2{,}31$ und kommt auf 167,01 m.
+
+**Ergebnis:** 2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem $a$)
 
 </details>
 
@@ -149,9 +155,17 @@ Ergebnis: 2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem $a$)
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: Beschleunigen: $s = \frac{1}{2} (v_2 - v_1) t$; dann $s = v \cdot t$; addieren
+Abschnitt I (beschleunigt, $v_1 = 0$, $v_2 = 5\ \text{m/s}$, $t = 4\ \text{s}$):
 
-Ergebnis: 10 m + 100 m = 110 m
+$$s_I = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = 0 + \frac{1}{2} \cdot 5 \cdot 4 = 10\ \text{m}$$
+
+Abschnitt II (gleichförmig, 20 s):
+
+$$s_{II} = v \cdot t = 5 \cdot 20 = 100\ \text{m}$$
+
+$$s_{ges} = 10 + 100 = 110\ \text{m}$$
+
+**Ergebnis:** 10 m + 100 m = 110 m
 
 </details>
 
@@ -160,9 +174,15 @@ Ergebnis: 10 m + 100 m = 110 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $v_2 = a \cdot t$; b) $s = \frac{v_2^2}{2a}$
+a) $v_1 = 0$, $a = 2\ \text{m/s²}$, $t = 5\ \text{s}$:
 
-Ergebnis: a) 10 m/s; b) 100 m
+$$v_2 = v_1 + a \cdot t = 0 + 2 \cdot 5 = 10\ \text{m/s}$$
+
+b) $v_1 = 0$, $v_2 = 20\ \text{m/s}$, Zeit nicht gefragt:
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{20^2 - 0^2}{2 \cdot 2} = 100\ \text{m}$$
+
+**Ergebnis:** a) 10 m/s; b) 100 m
 
 </details>
 
@@ -171,9 +191,23 @@ Ergebnis: a) 10 m/s; b) 100 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $t = \frac{v_2}{a}$; b) $s = \frac{v_2^2}{2a}$; c) $a = \frac{-v_1^2}{2s}$, $t = \frac{-v_1}{a}$
+$v = \frac{350}{3{,}6} = 97{,}22\ \text{m/s}$
 
-Ergebnis: a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s
+a) $v_1 = 0$, $v_2 = 97{,}22\ \text{m/s}$, $a = 1{,}2\ \text{m/s²}$:
+
+$$t = \frac{v_2 - v_1}{a} = \frac{97{,}22 - 0}{1{,}2} = 81{,}02\ \text{s}$$
+
+b)
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{97{,}22^2 - 0^2}{2 \cdot 1{,}2} = 3938{,}4\ \text{m}$$
+
+c) Bremsen: $v_1 = 97{,}22\ \text{m/s}$, $v_2 = 0$, $s = 3500\ \text{m}$:
+
+$$a = \frac{v_2^2 - v_1^2}{2 \cdot s} = \frac{0^2 - 97{,}22^2}{2 \cdot 3500} = -1{,}35\ \text{m/s²}$$
+
+$$t = \frac{v_2 - v_1}{a} = \frac{0 - 97{,}22}{-1{,}35} = 72{,}0\ \text{s}$$
+
+**Ergebnis:** a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s
 
 </details>
 
@@ -182,9 +216,21 @@ Ergebnis: a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: Reaktionsweg $v \cdot t_R$ plus Bremsweg $\frac{-v^2}{2a}$
+$v = \frac{80}{3{,}6} = 22{,}22\ \text{m/s}$
 
-Ergebnis: 17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht
+Reaktionsweg (0,8 s gleichförmig):
+
+$$s_I = v \cdot t = 22{,}22 \cdot 0{,}8 = 17{,}78\ \text{m}$$
+
+Bremsweg ($v_1 = 22{,}22\ \text{m/s}$, $v_2 = 0$, $a = -6\ \text{m/s²}$):
+
+$$s_{II} = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{0^2 - 22{,}22^2}{2 \cdot (-6)} = 41{,}15\ \text{m}$$
+
+$$s_{ges} = 17{,}78 + 41{,}15 = 58{,}93\ \text{m} < 65\ \text{m}$$
+
+Das Auto steht rund 6 m vor dem Hindernis.
+
+**Ergebnis:** 17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht
 
 </details>
 
@@ -193,9 +239,17 @@ Ergebnis: 17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: vier Abschnitte, Wege addieren
+$$s_I = v \cdot t = 8 \cdot 5 = 40\ \text{m}$$
 
-Ergebnis: 40 + 19,5 + 60 + 10 = 129,5 m
+$$s_{II} = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = 8 \cdot 3 + \frac{1}{2} \cdot (5 - 8) \cdot 3 = 24 - 4{,}5 = 19{,}5\ \text{m}$$
+
+$$s_{III} = v \cdot t = 5 \cdot 12 = 60\ \text{m}$$
+
+$$s_{IV} = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = 5 \cdot 4 + \frac{1}{2} \cdot (0 - 5) \cdot 4 = 20 - 10 = 10\ \text{m}$$
+
+$$s_{ges} = 40 + 19{,}5 + 60 + 10 = 129{,}5\ \text{m}$$
+
+**Ergebnis:** 40 + 19,5 + 60 + 10 = 129,5 m
 
 </details>
 
@@ -204,9 +258,9 @@ Ergebnis: 40 + 19,5 + 60 + 10 = 129,5 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $v_2 = a \cdot t$
+$$v_2 = v_1 + a \cdot t = 0 + 2{,}5 \cdot 12 = 30\ \text{m/s} = 108\ \text{km/h}$$
 
-Ergebnis: 30 m/s
+**Ergebnis:** 30 m/s
 
 </details>
 
@@ -215,9 +269,11 @@ Ergebnis: 30 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $a = \frac{v_2}{t}$
+$v_2 = \frac{100}{3{,}6} = 27{,}78\ \text{m/s}$
 
-Ergebnis: 2,78 m/s²
+$$a = \frac{v_2 - v_1}{t} = \frac{27{,}78 - 0}{10} = 2{,}78\ \text{m/s²}$$
+
+**Ergebnis:** 2,78 m/s²
 
 </details>
 
@@ -226,9 +282,11 @@ Ergebnis: 2,78 m/s²
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \frac{v_2 - v_1}{a}$ mit $a = -3{,}5$
+$v_1 = \frac{80}{3{,}6} = 22{,}22\ \text{m/s}$, $v_2 = 0$, $a = -3{,}5\ \text{m/s²}$ (Bremsen: negativ)
 
-Ergebnis: 6,35 s
+$$t = \frac{v_2 - v_1}{a} = \frac{0 - 22{,}22}{-3{,}5} = 6{,}35\ \text{s}$$
+
+**Ergebnis:** 6,35 s
 
 </details>
 
@@ -237,9 +295,11 @@ Ergebnis: 6,35 s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \frac{v_2 - v_1}{a}$
+$v_1 = \frac{40}{3{,}6} = 11{,}11\ \text{m/s}$, $v_2 = \frac{100}{3{,}6} = 27{,}78\ \text{m/s}$
 
-Ergebnis: 4,17 s
+$$t = \frac{v_2 - v_1}{a} = \frac{27{,}78 - 11{,}11}{4} = 4{,}17\ \text{s}$$
+
+**Ergebnis:** 4,17 s
 
 </details>
 
@@ -248,9 +308,27 @@ Ergebnis: 4,17 s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: Abschnitte: 200 m, 130 m, 480 m, 160 m; $a = \frac{0 - 8}{40}$
+$\frac{18}{3{,}6} = 5\ \text{m/s}$, $\frac{28{,}8}{3{,}6} = 8\ \text{m/s}$
 
-Ergebnis: a) 130 m; b) −0,2 m/s²; c) 970 m
+$$s_I = 5 \cdot 40 = 200\ \text{m}$$
+
+a) Beschleunigen:
+
+$$s_{II} = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = 5 \cdot 20 + \frac{1}{2} \cdot (8 - 5) \cdot 20 = 130\ \text{m}$$
+
+$$s_{III} = 8 \cdot 60 = 480\ \text{m}$$
+
+b) Bremsen:
+
+$$a = \frac{v_2 - v_1}{t} = \frac{0 - 8}{40} = -0{,}2\ \text{m/s²}$$
+
+$$s_{IV} = 8 \cdot 40 + \frac{1}{2} \cdot (0 - 8) \cdot 40 = 320 - 160 = 160\ \text{m}$$
+
+c)
+
+$$s_{ges} = 200 + 130 + 480 + 160 = 970\ \text{m}$$
+
+**Ergebnis:** a) 130 m; b) −0,2 m/s²; c) 970 m
 
 </details>
 
@@ -259,9 +337,25 @@ Ergebnis: a) 130 m; b) −0,2 m/s²; c) 970 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: wie Beispiel 4.5 im Skriptum
+$\frac{50}{3{,}6} = 13{,}89\ \text{m/s}$, $\frac{100}{3{,}6} = 27{,}78\ \text{m/s}$
 
-Ergebnis: 2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m
+Phase I (5 s):
+
+$$a_I = \frac{13{,}89 - 0}{5} = 2{,}78\ \text{m/s²} \qquad s_I = \frac{1}{2} \cdot (13{,}89 - 0) \cdot 5 = 34{,}72\ \text{m}$$
+
+Phase II (8 s):
+
+$$a_{II} = \frac{27{,}78 - 13{,}89}{8} = 1{,}74\ \text{m/s²}$$
+
+$$s_{II} = 13{,}89 \cdot 8 + \frac{1}{2} \cdot (27{,}78 - 13{,}89) \cdot 8 = 166{,}67\ \text{m}$$
+
+Phase III (7 s gleichförmig):
+
+$$s_{III} = 27{,}78 \cdot 7 = 194{,}44\ \text{m}$$
+
+$$s_{ges} = 34{,}72 + 166{,}67 + 194{,}44 = 395{,}83\ \text{m}$$
+
+**Ergebnis:** 2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m
 
 </details>
 
@@ -270,9 +364,17 @@ Ergebnis: 2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $t = \frac{v_2 - v_1}{a}$; b) $s = \frac{v_2^2 - v_1^2}{2a}$
+$v_1 = \frac{54}{3{,}6} = 15\ \text{m/s}$, $v_2 = \frac{30}{3{,}6} = 8{,}33\ \text{m/s}$, $a = -5\ \text{m/s²}$
 
-Ergebnis: a) 1,33 s; b) 15,56 m
+a)
+
+$$t = \frac{v_2 - v_1}{a} = \frac{8{,}33 - 15}{-5} = 1{,}33\ \text{s}$$
+
+b)
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{8{,}33^2 - 15^2}{2 \cdot (-5)} = 15{,}56\ \text{m}$$
+
+**Ergebnis:** a) 1,33 s; b) 15,56 m
 
 </details>
 
@@ -281,9 +383,13 @@ Ergebnis: a) 1,33 s; b) 15,56 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: für beide $s = \frac{1}{2} a t^2$, dann Differenz
+Beide starten aus dem Stand ($v_1 = 0$), also $s = \frac{1}{2} \cdot a \cdot t^2$:
 
-Ergebnis: 4,90 m − 3,68 m = 1,22 m
+$$s_1 = \frac{1}{2} \cdot 0{,}6 \cdot 3{,}5^2 = 3{,}68\ \text{m} \qquad s_2 = \frac{1}{2} \cdot 0{,}8 \cdot 3{,}5^2 = 4{,}90\ \text{m}$$
+
+$$\Delta s = 4{,}90 - 3{,}68 = 1{,}22\ \text{m}$$
+
+**Ergebnis:** 4,90 m − 3,68 m = 1,22 m
 
 </details>
 
@@ -292,9 +398,13 @@ Ergebnis: 4,90 m − 3,68 m = 1,22 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $a = \frac{v_2^2}{2s}$, dann $t = \frac{v_2}{a}$
+$v_1 = 0$, $v_2 = \frac{180}{3{,}6} = 50\ \text{m/s}$, $s = 900\ \text{m}$
 
-Ergebnis: 1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s)
+$$a = \frac{v_2^2 - v_1^2}{2 \cdot s} = \frac{50^2 - 0^2}{2 \cdot 900} = 1{,}39\ \text{m/s²}$$
+
+$$t = \frac{v_2 - v_1}{a} = \frac{50 - 0}{1{,}39} = 36{,}0\ \text{s}$$
+
+**Ergebnis:** 1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s)
 
 </details>
 
@@ -305,9 +415,13 @@ Ergebnis: 1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s)
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $v = \sqrt{2 g h}$, mal 3,6
+Freier Fall aus $h = 10\ \text{m}$, Zeit nicht gefragt:
 
-Ergebnis: 14,01 m/s = 50,4 km/h
+$$s = \frac{v_2^2}{2 \cdot g} \;\Rightarrow\; v_2 = \sqrt{2 \cdot g \cdot s} = \sqrt{2 \cdot 9{,}81 \cdot 10} = 14{,}01\ \text{m/s}$$
+
+$$14{,}01 \cdot 3{,}6 = 50{,}4\ \text{km/h}$$
+
+**Ergebnis:** 14,01 m/s = 50,4 km/h
 
 </details>
 
@@ -316,9 +430,27 @@ Ergebnis: 14,01 m/s = 50,4 km/h
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $h = \frac{1}{2} g t^2$; b) $v = g t$; c) $t = \sqrt{\frac{2 \cdot h/2}{g}}$; d) $4\ \text{s} - \sqrt{\frac{2 (h - 20)}{g}}$; e) $4\ \text{s} + \frac{h}{320}$
+a)
 
-Ergebnis: a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s
+$$h = \frac{1}{2} \cdot g \cdot t^2 = \frac{1}{2} \cdot 9{,}81 \cdot 4^2 = 78{,}48\ \text{m}$$
+
+b)
+
+$$v = g \cdot t = 9{,}81 \cdot 4 = 39{,}24\ \text{m/s}$$
+
+c) Halbe Höhe: $\frac{78{,}48}{2} = 39{,}24\ \text{m}$
+
+$$t = \sqrt{\frac{2 \cdot s}{g}} = \sqrt{\frac{2 \cdot 39{,}24}{9{,}81}} = 2{,}83\ \text{s}$$
+
+d) Für die ersten $78{,}48 - 20 = 58{,}48\ \text{m}$ braucht er:
+
+$$t = \sqrt{\frac{2 \cdot 58{,}48}{9{,}81}} = 3{,}45\ \text{s} \qquad \Delta t = 4 - 3{,}45 = 0{,}55\ \text{s}$$
+
+e) Fallzeit plus Laufzeit des Schalls nach oben:
+
+$$t = 4 + \frac{78{,}48}{320} = 4 + 0{,}25 = 4{,}25\ \text{s}$$
+
+**Ergebnis:** a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s
 
 </details>
 
@@ -327,9 +459,11 @@ Ergebnis: a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $h = \frac{v^2}{2g}$ mit $v$ in m/s
+$v_2 = \frac{110}{3{,}6} = 30{,}56\ \text{m/s}$
 
-Ergebnis: 47,59 m
+$$h = \frac{v_2^2}{2 \cdot g} = \frac{30{,}56^2}{2 \cdot 9{,}81} = 47{,}59\ \text{m}$$
+
+**Ergebnis:** 47,59 m
 
 </details>
 
@@ -338,9 +472,11 @@ Ergebnis: 47,59 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $\frac{1}{2} g (9^2 - 8^2)$
+Die neunte Sekunde dauert von $t_1 = 8\ \text{s}$ bis $t_2 = 9\ \text{s}$:
 
-Ergebnis: 83,39 m
+$$s = \frac{1}{2} \cdot g \cdot (t_2^2 - t_1^2) = \frac{1}{2} \cdot 9{,}81 \cdot (9^2 - 8^2) = \frac{1}{2} \cdot 9{,}81 \cdot 17 = 83{,}39\ \text{m}$$
+
+**Ergebnis:** 83,39 m
 
 </details>
 
@@ -349,9 +485,9 @@ Ergebnis: 83,39 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $h = \frac{1}{2} g t^2$
+$$h = \frac{1}{2} \cdot g \cdot t^2 = \frac{1}{2} \cdot 9{,}81 \cdot 3{,}4^2 = 56{,}70\ \text{m}$$
 
-Ergebnis: 56,70 m
+**Ergebnis:** 56,70 m
 
 </details>
 
@@ -360,9 +496,13 @@ Ergebnis: 56,70 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: Unterschied der Fallzeiten
+$$t_1 = \sqrt{\frac{2 \cdot 115{,}73}{9{,}81}} = 4{,}86\ \text{s} \qquad t_2 = \sqrt{\frac{2 \cdot 57{,}33}{9{,}81}} = 3{,}42\ \text{s}$$
 
-Ergebnis: 4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher losgelassen werden
+$$\Delta t = 4{,}86 - 3{,}42 = 1{,}44\ \text{s}$$
+
+Der Körper auf der höheren Plattform muss um 1,44 s früher losgelassen werden.
+
+**Ergebnis:** 4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher losgelassen werden
 
 </details>
 
@@ -373,9 +513,21 @@ Ergebnis: 4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $t = \frac{\text{Abdrift}}{v_{Fluss}}$; b) und c) $v_{Boot} = \frac{\text{Flussbreite}}{t}$; d) Pythagoras
+a) Die Strömung treibt das Boot 120 m ab:
 
-Ergebnis: a) 100 s; b) und c) 2 m/s; d) 2,33 m/s
+$$t = \frac{s_{Abdrift}}{v_{Fluss}} = \frac{120}{1{,}2} = 100\ \text{s}$$
+
+b) In derselben Zeit schafft das Boot die 200 m Flussbreite:
+
+$$v_{Boot} = \frac{s_{Breite}}{t} = \frac{200}{100} = 2\ \text{m/s}$$
+
+c) Das ist auch seine Geschwindigkeit in ruhendem Wasser: 2 m/s.
+
+d)
+
+$$v_{Ufer} = \sqrt{v_{Boot}^2 + v_{Fluss}^2} = \sqrt{2^2 + 1{,}2^2} = 2{,}33\ \text{m/s}$$
+
+**Ergebnis:** a) 100 s; b) und c) 2 m/s; d) 2,33 m/s
 
 </details>
 
@@ -384,9 +536,15 @@ Ergebnis: a) 100 s; b) und c) 2 m/s; d) 2,33 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: zwei Gleichungen addieren: $v_F = \frac{s}{2 t_G} + \frac{s}{2 t_R}$, dann $v_W = \frac{s}{t_R} - v_F$
+$$v_F - v_W = \frac{2000}{20} = 100\ \text{m/s} \qquad v_F + v_W = \frac{2000}{15} = 133{,}33\ \text{m/s}$$
 
-Ergebnis: 116,7 m/s und 16,7 m/s
+Beide Gleichungen addieren:
+
+$$2 \cdot v_F = 100 + 133{,}33 = 233{,}33 \;\Rightarrow\; v_F = 116{,}67\ \text{m/s}$$
+
+$$v_W = 133{,}33 - 116{,}67 = 16{,}67\ \text{m/s}$$
+
+**Ergebnis:** 116,7 m/s und 16,7 m/s
 
 </details>
 
@@ -395,9 +553,11 @@ Ergebnis: 116,7 m/s und 16,7 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: Boot hält gegen die Strömung: $v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2}$
+Die Eigengeschwindigkeit ist die Hypotenuse, gesucht ist eine Kathete:
 
-Ergebnis: 4,58 m/s
+$$v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2} = \sqrt{5^2 - 2^2} = \sqrt{21} = 4{,}58\ \text{m/s}$$
+
+**Ergebnis:** 4,58 m/s
 
 </details>
 
@@ -408,9 +568,11 @@ Ergebnis: 4,58 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $\omega = \frac{v}{r}$, $f = \frac{\omega}{2\pi}$, $n = f \cdot 60$
+$$\omega = \frac{v}{r} = \frac{225}{0{,}9} = 250\ \text{rad/s}$$
 
-Ergebnis: 250 rad/s; 39,79 Hz; 2387 U/min
+$$f = \frac{\omega}{2\pi} = \frac{250}{2\pi} = 39{,}79\ \text{Hz} \qquad n = f \cdot 60 = 39{,}79 \cdot 60 = 2387\ \text{U/min}$$
+
+**Ergebnis:** 250 rad/s; 39,79 Hz; 2387 U/min
 
 </details>
 
@@ -419,9 +581,13 @@ Ergebnis: 250 rad/s; 39,79 Hz; 2387 U/min
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $f = \frac{n}{60}$, $\omega = 2\pi f$, $v = \omega r$, mal 3,6
+$$f = \frac{n}{60} = \frac{7200}{60} = 120\ \text{Hz} \qquad \omega = 2\pi \cdot f = 2\pi \cdot 120 = 753{,}98\ \text{rad/s}$$
 
-Ergebnis: 33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h)
+$$v = \omega \cdot r = 753{,}98 \cdot 0{,}045 = 33{,}93\ \text{m/s} = 122{,}1\ \text{km/h}$$
+
+Das Lösungsblatt rechnet mit $\omega = 753{,}6$ und kommt auf 122,08 km/h.
+
+**Ergebnis:** 33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h)
 
 </details>
 
@@ -430,9 +596,13 @@ Ergebnis: 33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h)
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $\omega = 2\pi f$, $\varphi = \omega \cdot t$ mit $t = 0{,}001$ s, $s = \varphi \cdot r$
+$$f = \frac{23940}{60} = 399\ \text{Hz} \qquad \omega = 2\pi \cdot 399 = 2506{,}99\ \text{rad/s}$$
 
-Ergebnis: 2,51 rad; 0,25 m
+$$\varphi = \omega \cdot t = 2506{,}99 \cdot 0{,}001 = 2{,}51\ \text{rad}$$
+
+$$s = \varphi \cdot r = 2{,}51 \cdot 0{,}1 = 0{,}25\ \text{m} = 25\ \text{cm}$$
+
+**Ergebnis:** 2,51 rad; 0,25 m
 
 </details>
 
@@ -441,9 +611,15 @@ Ergebnis: 2,51 rad; 0,25 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $\omega_2 = \omega_1 + \alpha t$; b) $\varphi = \frac{\omega_2^2 - \omega_1^2}{2\alpha}$, $N = \frac{\varphi}{2\pi}$
+a)
 
-Ergebnis: a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen
+$$\omega_2 = \omega_1 + \alpha \cdot t = 4 + 2 \cdot 5 = 14\ \text{rad/s}$$
+
+b)
+
+$$\varphi = \frac{\omega_2^2 - \omega_1^2}{2 \cdot \alpha} = \frac{14^2 - 4^2}{2 \cdot 2} = 45\ \text{rad} \qquad N = \frac{\varphi}{2\pi} = \frac{45}{2\pi} = 7{,}16$$
+
+**Ergebnis:** a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen
 
 </details>
 
@@ -452,9 +628,23 @@ Ergebnis: a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $\omega_1 = 2\pi \cdot 10$; a) $\varphi = \frac{1}{2} \omega_1 t$, $N = \frac{\varphi}{2\pi}$; b) $s = \varphi \cdot r$; c) $v = \omega_1 \cdot r$
+$\omega_1 = 2\pi \cdot f = 2\pi \cdot 10 = 62{,}83\ \text{rad/s}$, $\omega_2 = 0$, $t = 30\ \text{s}$
 
-Ergebnis: a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s
+a)
+
+$$\varphi = \omega_1 \cdot t + \frac{1}{2} \cdot (\omega_2 - \omega_1) \cdot t = 62{,}83 \cdot 30 + \frac{1}{2} \cdot (0 - 62{,}83) \cdot 30 = 942{,}5\ \text{rad}$$
+
+$$N = \frac{\varphi}{2\pi} = \frac{942{,}5}{2\pi} = 150$$
+
+b)
+
+$$s = \varphi \cdot r = 942{,}5 \cdot 0{,}3 = 282{,}7\ \text{m}$$
+
+c)
+
+$$v = \omega_1 \cdot r = 62{,}83 \cdot 0{,}3 = 18{,}85\ \text{m/s}$$
+
+**Ergebnis:** a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s
 
 </details>
 
@@ -463,9 +653,9 @@ Ergebnis: a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $\omega = 2\pi \cdot 2$, $v = \omega r$
+$$\omega = 2\pi \cdot f = 2\pi \cdot 2 = 12{,}57\ \text{rad/s} \qquad v = \omega \cdot r = 12{,}57 \cdot 0{,}8 = 10{,}05\ \text{m/s}$$
 
-Ergebnis: 10,05 m/s
+**Ergebnis:** 10,05 m/s
 
 </details>
 
@@ -474,9 +664,11 @@ Ergebnis: 10,05 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $f = \frac{5}{2}$ Hz, $\omega = 5\pi$, $v = \omega r$
+$$f = \frac{N}{t} = \frac{5}{2} = 2{,}5\ \text{Hz} \qquad \omega = 2\pi \cdot 2{,}5 = 15{,}71\ \text{rad/s}$$
 
-Ergebnis: 11,0 m/s
+$$v = \omega \cdot r = 15{,}71 \cdot 0{,}7 = 11{,}0\ \text{m/s}$$
+
+**Ergebnis:** 11,0 m/s
 
 </details>
 
@@ -485,9 +677,13 @@ Ergebnis: 11,0 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $\omega = \frac{v}{r}$ mit $r = 0{,}3$ m, $f$, $n$
+$v = \frac{20}{3{,}6} = 5{,}56\ \text{m/s}$, $r = \frac{0{,}6}{2} = 0{,}3\ \text{m}$
 
-Ergebnis: 18,52 rad/s; 2,95 Hz; 176,8 U/min
+$$\omega = \frac{v}{r} = \frac{5{,}56}{0{,}3} = 18{,}52\ \text{rad/s}$$
+
+$$f = \frac{\omega}{2\pi} = \frac{18{,}52}{2\pi} = 2{,}95\ \text{Hz} \qquad n = f \cdot 60 = 176{,}8\ \text{U/min}$$
+
+**Ergebnis:** 18,52 rad/s; 2,95 Hz; 176,8 U/min
 
 </details>
 
@@ -496,9 +692,13 @@ Ergebnis: 18,52 rad/s; 2,95 Hz; 176,8 U/min
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $T = 3600$ s, $r = \frac{v \cdot T}{2\pi}$
+Der Minutenzeiger braucht für eine Umdrehung $T = 60 \cdot 60 = 3600\ \text{s}$:
 
-Ergebnis: 0,86 m
+$$\omega = \frac{2\pi}{T} = \frac{2\pi}{3600} = 0{,}001745\ \text{rad/s}$$
+
+$$v = \omega \cdot r \;\Rightarrow\; r = \frac{v}{\omega} = \frac{0{,}0015}{0{,}001745} = 0{,}86\ \text{m}$$
+
+**Ergebnis:** 0,86 m
 
 </details>
 
@@ -507,9 +707,13 @@ Ergebnis: 0,86 m
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: wie Nr. 8 mit $r = 0{,}3555$ m
+$v = \frac{25}{3{,}6} = 6{,}94\ \text{m/s}$, $r = \frac{0{,}711}{2} = 0{,}3555\ \text{m}$
 
-Ergebnis: 19,53 rad/s; 3,11 Hz; 186,5 U/min
+$$\omega = \frac{v}{r} = \frac{6{,}94}{0{,}3555} = 19{,}53\ \text{rad/s}$$
+
+$$f = \frac{\omega}{2\pi} = \frac{19{,}53}{2\pi} = 3{,}11\ \text{Hz} \qquad n = f \cdot 60 = 186{,}5\ \text{U/min}$$
+
+**Ergebnis:** 19,53 rad/s; 3,11 Hz; 186,5 U/min
 
 </details>
 
@@ -520,9 +724,13 @@ Ergebnis: 19,53 rad/s; 3,11 Hz; 186,5 U/min
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t_u = \frac{v_0}{g}$, $h_{max} = \frac{v_0^2}{2g}$, $t_F = 2 t_u$
+$$t_u = \frac{v_0}{g} = \frac{18}{9{,}81} = 1{,}83\ \text{s} \qquad h_{max} = \frac{v_0^2}{2 \cdot g} = \frac{18^2}{2 \cdot 9{,}81} = 16{,}51\ \text{m}$$
 
-Ergebnis: 1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten
+$$t_{Flug} = 2 \cdot t_u = 2 \cdot 1{,}83 = 3{,}67\ \text{s}$$
+
+Der Körper kommt mit derselben Geschwindigkeit zurück, mit der er abgeworfen wurde: 18 m/s, nach unten gerichtet.
+
+**Ergebnis:** 1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten
 
 </details>
 
@@ -531,9 +739,21 @@ Ergebnis: 1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $t = \frac{h}{v_0}$, Höhe $v_0 t - \frac{1}{2} g t^2$; b) Flugzeit $\frac{2 v_0}{g}$ minus Fallzeit $\sqrt{\frac{2h}{g}}$
+a) Der fallende Stein legt $\frac{1}{2} g t^2$ zurück, der geworfene steigt um $v_0 t - \frac{1}{2} g t^2$. Zusammen ergibt das die Höhe 8 m, die Anteile mit $g$ heben sich auf:
 
-Ergebnis: a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 s
+$$h = v_0 \cdot t \;\Rightarrow\; t = \frac{h}{v_0} = \frac{8}{13} = 0{,}62\ \text{s}$$
+
+$$s_{Steig} = v_0 \cdot t - \frac{1}{2} \cdot g \cdot t^2 = 13 \cdot 0{,}615 - \frac{1}{2} \cdot 9{,}81 \cdot 0{,}615^2 = 6{,}14\ \text{m}$$
+
+(Das Lösungsblatt rechnet mit gerundetem $t = 0{,}62$ und kommt auf 6,17 m.)
+
+b)
+
+$$t_{Flug} = 2 \cdot \frac{v_0}{g} = 2 \cdot \frac{13}{9{,}81} = 2{,}65\ \text{s} \qquad t_{Fall} = \sqrt{\frac{2 \cdot 8}{9{,}81}} = 1{,}28\ \text{s}$$
+
+$$\Delta t = 2{,}65 - 1{,}28 = 1{,}37\ \text{s}$$
+
+**Ergebnis:** a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 s
 
 </details>
 
@@ -542,9 +762,15 @@ Ergebnis: a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \sqrt{\frac{2h}{g}}$, $v_x = \frac{s_x}{t}$, $v_y = g t$, Pythagoras
+$$t_{Fall} = \sqrt{\frac{2 \cdot h}{g}} = \sqrt{\frac{2 \cdot 500}{9{,}81}} = 10{,}10\ \text{s}$$
 
-Ergebnis: 10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s
+Der Sack fliegt in dieser Zeit 1000 m weit, so schnell war das Flugzeug:
+
+$$v_x = \frac{s_x}{t_{Fall}} = \frac{1000}{10{,}10} = 99{,}0\ \text{m/s}$$
+
+$$v_y = g \cdot t_{Fall} = 9{,}81 \cdot 10{,}10 = 99{,}0\ \text{m/s} \qquad v_A = \sqrt{v_x^2 + v_y^2} = \sqrt{99{,}0^2 + 99{,}0^2} = 140{,}1\ \text{m/s}$$
+
+**Ergebnis:** 10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s
 
 </details>
 
@@ -553,9 +779,13 @@ Ergebnis: 10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \frac{s_x}{v_x}$, $s_y = \frac{1}{2} g t^2$
+$$t = \frac{s_x}{v_x} = \frac{40}{240} = 0{,}167\ \text{s}$$
 
-Ergebnis: 0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit)
+$$s_y = \frac{1}{2} \cdot g \cdot t^2 = \frac{1}{2} \cdot 9{,}81 \cdot 0{,}167^2 = 0{,}136\ \text{m} = 13{,}6\ \text{cm}$$
+
+Das Lösungsblatt rundet die Zeit auf 0,17 s und kommt auf 14 cm.
+
+**Ergebnis:** 0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit)
 
 </details>
 
@@ -564,9 +794,21 @@ Ergebnis: 0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit)
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) und b) $v_0 = \sqrt{2 g h_{max}}$ mit 4,5 m bzw. 6,5 m; c) Flugzeit minus Fallzeit
+a) Der Ball kommt $6{,}5 - 2 = 4{,}5\ \text{m}$ hoch:
 
-Ergebnis: a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s
+$$h_{max} = \frac{v_0^2}{2 \cdot g} \;\Rightarrow\; v_0 = \sqrt{2 \cdot g \cdot h_{max}} = \sqrt{2 \cdot 9{,}81 \cdot 4{,}5} = 9{,}40\ \text{m/s}$$
+
+b)
+
+$$v_0 = \sqrt{2 \cdot 9{,}81 \cdot 6{,}5} = 11{,}29\ \text{m/s}$$
+
+c)
+
+$$t_{Wurf} = 2 \cdot \frac{v_0}{g} = 2 \cdot \frac{12{,}8}{9{,}81} = 2{,}61\ \text{s} \qquad t_{Fall} = \sqrt{\frac{2 \cdot 6{,}5}{9{,}81}} = 1{,}15\ \text{s}$$
+
+$$\Delta t = 2{,}61 - 1{,}15 = 1{,}46\ \text{s}$$
+
+**Ergebnis:** a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s
 
 </details>
 
@@ -575,9 +817,9 @@ Ergebnis: a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $v_0 = \sqrt{2 g h_{max}}$
+$$h_{max} = \frac{v_0^2}{2 \cdot g} \;\Rightarrow\; v_0 = \sqrt{2 \cdot g \cdot h_{max}} = \sqrt{2 \cdot 9{,}81 \cdot 125} = 49{,}52\ \text{m/s}$$
 
-Ergebnis: 49,52 m/s
+**Ergebnis:** 49,52 m/s
 
 </details>
 
@@ -586,9 +828,15 @@ Ergebnis: 49,52 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \sqrt{\frac{2h}{g}}$, $s_x = v_x \cdot t$ mit $v_x = 50$ m/s
+$v_x = \frac{180}{3{,}6} = 50\ \text{m/s}$
 
-Ergebnis: 3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m)
+$$t_{Fall} = \sqrt{\frac{2 \cdot h}{g}} = \sqrt{\frac{2 \cdot 50}{9{,}81}} = 3{,}19\ \text{s}$$
+
+$$s_x = v_x \cdot t_{Fall} = 50 \cdot 3{,}19 = 159{,}6\ \text{m}$$
+
+Der Sack muss rund 160 m vor dem Ziel abgeworfen werden (Lösungsblatt: 159,5 m).
+
+**Ergebnis:** 3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m)
 
 </details>
 
@@ -597,9 +845,15 @@ Ergebnis: 3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m)
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \frac{s_x}{v_x}$, $h = \frac{1}{2} g t^2$, $v_y = g t$, Pythagoras
+a)
 
-Ergebnis: 2 s; 19,62 m; 28,02 m/s
+$$t = \frac{s_x}{v_x} = \frac{40}{20} = 2\ \text{s} \qquad h = \frac{1}{2} \cdot g \cdot t^2 = \frac{1}{2} \cdot 9{,}81 \cdot 2^2 = 19{,}62\ \text{m}$$
+
+b)
+
+$$v_y = g \cdot t = 9{,}81 \cdot 2 = 19{,}62\ \text{m/s} \qquad v_A = \sqrt{v_x^2 + v_y^2} = \sqrt{20^2 + 19{,}62^2} = 28{,}02\ \text{m/s}$$
+
+**Ergebnis:** 2 s; 19,62 m; 28,02 m/s
 
 </details>
 
@@ -608,9 +862,19 @@ Ergebnis: 2 s; 19,62 m; 28,02 m/s
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: a) $t = \sqrt{\frac{2 \cdot 1{,}7}{g}}$, $s_x = 100 \cdot t$; b) $t = \frac{s_x}{100}$, $s_y = \frac{1}{2} g t^2$
+a)
 
-Ergebnis: a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zielen
+$$t = \sqrt{\frac{2 \cdot h}{g}} = \sqrt{\frac{2 \cdot 1{,}7}{9{,}81}} = 0{,}589\ \text{s} \qquad s_x = v_x \cdot t = 100 \cdot 0{,}589 = 58{,}9\ \text{m}$$
+
+b) Flugzeit bis 70 m und bis 90 m, dann die Fallstrecke:
+
+$$t_{70} = \frac{70}{100} = 0{,}7\ \text{s} \qquad s_y = \frac{1}{2} \cdot 9{,}81 \cdot 0{,}7^2 = 2{,}40\ \text{m}$$
+
+$$t_{90} = \frac{90}{100} = 0{,}9\ \text{s} \qquad s_y = \frac{1}{2} \cdot 9{,}81 \cdot 0{,}9^2 = 3{,}97\ \text{m}$$
+
+Waagrecht abgeschossen läge der Pfeil schon nach 58,9 m am Boden. Man muss also schräg nach oben zielen.
+
+**Ergebnis:** a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zielen
 
 </details>
 
@@ -619,9 +883,15 @@ Ergebnis: a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zi
 <details>
 <summary>Lösung</summary>
 
-Lösungsweg: $t = \frac{5}{120/3{,}6}$, $s_y = \frac{1}{2} g t^2$
+$v_x = \frac{120}{3{,}6} = 33{,}33\ \text{m/s}$
 
-Ergebnis: 0,15 s; 11 cm Fall bei nur 5 cm Höhenunterschied: Er schafft es nicht
+$$t = \frac{s_x}{v_x} = \frac{5}{33{,}33} = 0{,}15\ \text{s}$$
+
+$$s_y = \frac{1}{2} \cdot g \cdot t^2 = \frac{1}{2} \cdot 9{,}81 \cdot 0{,}15^2 = 0{,}11\ \text{m} = 11\ \text{cm}$$
+
+Er fällt während des Sprungs 11 cm, die Landestelle liegt aber nur 5 cm tiefer: Er schafft es nicht.
+
+**Ergebnis:** 0,15 s; 11 cm Fall bei nur 5 cm Höhenunterschied: Er schafft es nicht
 
 </details>
 

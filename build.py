@@ -110,6 +110,17 @@ def einsetzen(m):
 
 body = re.sub(r"@@F(\d+)@@", einsetzen, body)
 
+
+# Diagramme: am Handy die Hochformat-Fassung (Teilbilder untereinander, größere Schrift), falls es eine gibt
+def handybild(m):
+    hoch = m.group(2)[:-4] + "-hoch.svg"
+    if not (ROOT / hoch).exists():
+        return m.group(0)
+    return f'<picture><source media="(max-width: 720px)" srcset="{hoch}">{m.group(0)}</picture>'
+
+
+body = re.sub(r'<img ([^>]*?)src="(diagramme/[^"]+\.svg)"([^>]*)>', handybild, body)
+
 seite = f"""<!DOCTYPE html>
 <html lang="de">
 <head>

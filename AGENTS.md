@@ -14,7 +14,7 @@ Diese Datei gilt für alle, die hier etwas ändern, Menschen wie KI-Assistenten 
 | `offene-punkte.md` | Liste der ungeklärten Stellen, zum Abhaken | ja, erledigte Punkte abhaken, neue ergänzen |
 | `anmerkungen.md` | Abweichungen vom Heft, fehlende Seiten, unsichere Lesungen | ja, ergänzen |
 | `diagramme.py` | erzeugt die SVG-Diagramme in `diagramme/` | ja, für neue oder geänderte Diagramme |
-| `diagramme/*.svg` | erzeugte Diagramme | nie von Hand, nur über `python diagramme.py` |
+| `diagramme/*.svg` | erzeugte Diagramme; `name-hoch.svg` ist die Handy-Fassung (Teilbilder untereinander), die `skriptum.html` auf schmalen Bildschirmen zeigt | nie von Hand, nur über `python diagramme.py` |
 | `skriptum.html` | erzeugte HTML-Fassung | nie von Hand, nur über `python build.py` |
 
 Die Fotos der Heftseiten sind die Quelle der Abschrift, liegen aber nicht im Repository und werden auch nicht
