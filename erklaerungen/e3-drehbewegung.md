@@ -183,7 +183,7 @@ $$T = \frac{1}{f} = \frac{1}{50\ \text{Hz}} = 0{,}02\ \text{s}$$
 
 $$\omega = 2\pi \cdot f = 2\pi \cdot 50 = 314{,}16\ \text{rad/s}$$
 
-Zum Ausprobieren: Drehzahlrechner, Winkelrechner und ein drehendes Rad auf [interaktiv.html](../interaktiv.html)
+Zum Ausprobieren: Drehzahlrechner, Winkelrechner und ein drehendes Rad auf der [interaktiven Seite](https://huberion.github.io/physik-skriptum/interaktiv.html)
 (im Browser öffnen).
 
 ## E3.6 Gleichmäßig beschleunigte Drehbewegung

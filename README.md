@@ -27,9 +27,10 @@ jeder Rechenschritt, typische Fehler, Übungen mit einklappbaren Lösungen. Sie 
 | E4 | [Aufgaben lösen](erklaerungen/e4-aufgaben-loesen.md) – Lösungsschema, Formeln umstellen, typische Fehler | alle |
 | E5 | [Vorbereitung auf den 2. Test](erklaerungen/e5-vorbereitung-2-test.md) – Stoff, Formelzettel, Rezepte je Aufgabentyp, Ergebnisse der Übungsblätter zum Vergleichen, Probetest | Kapitel 4 bis 6 |
 
-Zum Ausprobieren gibt es [interaktiv.html](interaktiv.html) mit vier Rechnern und Animationen (Boot im Fluss, drehendes
-Rad, Winkelrechner, Drehzahlrechner). Die Datei muss heruntergeladen und im Browser geöffnet werden; GitHub zeigt nur
-ihren Quelltext.
+Zum Ausprobieren gibt es die [interaktive Seite](https://huberion.github.io/physik-skriptum/interaktiv.html) mit vier Rechnern und Animationen (Boot im
+Fluss, drehendes Rad, Winkelrechner, Drehzahlrechner).
+
+Das ganze Skriptum als eine Webseite zum Lesen und Drucken: [huberion.github.io/physik-skriptum](https://huberion.github.io/physik-skriptum/)
 
 ## Weitere Dateien
 

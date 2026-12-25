@@ -171,7 +171,7 @@ $$\sqrt{b^2 + s_F^2} = \sqrt{86{,}6^2 + 50^2} = \sqrt{7499{,}56 + 2500} \approx 
 | Abdrift | 50 m |
 | Fahrstrecke | 100 m |
 
-Zum Ausprobieren mit Schieberegler: [interaktiv.html](../interaktiv.html) (im Browser öffnen).
+Zum Ausprobieren mit Schieberegler: [interaktive Seite](https://huberion.github.io/physik-skriptum/interaktiv.html).
 
 ## E2.6 Überquerung ohne Abdrift
 

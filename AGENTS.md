@@ -9,6 +9,7 @@ Diese Datei gilt für alle, die hier etwas ändern, Menschen wie KI-Assistenten 
 | `kapitel/*.md` | der Text des Skriptums, eine Datei pro Kapitel, in der Reihenfolge des Hefts | ja, aber Reihenfolge nicht umstellen |
 | `erklaerungen/*.md` | optionale Erklärkapitel E1, E2, …, die nicht im Heft stehen | ja, hier kommen Erklärungen und Übungen hin |
 | `interaktiv.html` | Rechner und Animationen, eine Datei ohne Zusatzpakete | ja |
+| `index.html`, `.nojekyll` | Startseite für GitHub Pages (leitet auf `skriptum.html` weiter) | nein |
 | `formelsammlung.md` | alle Formeln auf einer Seite | ja, wenn sich im Kapitel eine Formel ändert |
 | `offene-punkte.md` | Liste der ungeklärten Stellen, zum Abhaken | ja, erledigte Punkte abhaken, neue ergänzen |
 | `anmerkungen.md` | Abweichungen vom Heft, fehlende Seiten, unsichere Lesungen | ja, ergänzen |

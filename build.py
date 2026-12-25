@@ -56,7 +56,10 @@ for q in quellen:
     inhalt.append(f"- [{titel}](#{marke(q)})")
     teile.append(f'<a id="{marke(q)}"></a>\n\n{text}')
 
-gesamt = "# Physik-Skriptum\n\n<a id=\"inhalt\"></a>\n\n" + "\n".join(inhalt) + "\n\n" + "\n\n".join(teile)
+SEITE = "https://huberion.github.io/physik-skriptum/"  # GitHub Pages; in der HTML-Fassung relativ verlinkt
+gesamt = "# Physik-Skriptum\n\n<a id=\"inhalt\"></a>\n\n**[Zum Ausprobieren: interaktive Seite](interaktiv.html)**\n\n" + "\n".join(inhalt) + "\n\n" + "\n\n".join(teile)
+
+gesamt = gesamt.replace(SEITE, "")
 
 # Formeln vor dem Markdown-Lauf herausnehmen, damit _ * | \ darin unangetastet bleiben.
 formeln = []
