@@ -186,6 +186,29 @@ $$\omega = 2\pi \cdot f = 2\pi \cdot 50 = 314{,}16\ \text{rad/s}$$
 Zum Ausprobieren: Drehzahlrechner, Winkelrechner und ein drehendes Rad auf [interaktiv.html](../interaktiv.html)
 (im Browser öffnen).
 
+## E3.6 Gleichmäßig beschleunigte Drehbewegung
+
+Wird ein Rad schneller oder langsamer, ändert sich seine Winkelgeschwindigkeit. Wie schnell sie sich ändert, gibt die
+**Winkelbeschleunigung** $\alpha$ (sprich: „Alpha“) an:
+
+$$\boxed{\alpha = \frac{\omega_2 - \omega_1}{t}}$$
+
+- $\alpha$ … Winkelbeschleunigung in rad/s²
+- $\omega_1$, $\omega_2$ … Winkelgeschwindigkeit am Anfang und am Ende in rad/s
+- $t$ … Zeit in s
+
+Alle Formeln der geradlinigen beschleunigten Bewegung gelten weiter, wenn man $s$ durch $\varphi$, $v$ durch $\omega$
+und $a$ durch $\alpha$ ersetzt. Die Tabelle dazu und drei durchgerechnete Beispiele stehen in
+[Kapitel 6.3](../kapitel/06-rotation.md). Aus dem Drehwinkel bekommt man die Zahl der Umdrehungen mit
+$N = \dfrac{\varphi}{2\pi}$.
+
+**Beispiel E3.7:** Ein Rad dreht sich mit 3 rad/s und wird 4 s lang mit 1,5 rad/s² beschleunigt. Wie schnell dreht es
+danach, und wie viele Umdrehungen macht es in dieser Zeit?
+
+$$\omega_2 = \omega_1 + \alpha \cdot t = 3 + 1{,}5 \cdot 4 = 9\ \text{rad/s}$$
+
+$$\varphi = \omega_1 \cdot t + \frac{1}{2} \cdot \alpha \cdot t^2 = 3 \cdot 4 + \frac{1}{2} \cdot 1{,}5 \cdot 4^2 = 24\ \text{rad} \qquad N = \frac{24}{2\pi} \approx 3{,}82\ \text{Umdrehungen}$$
+
 ## Typische Fehler
 
 - Radius und Radiant verwechseln.

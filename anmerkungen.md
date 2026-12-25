@@ -10,8 +10,8 @@ An drei Stellen zeigen die Fotos am Rand eine Nachbarseite, deren Inhalt in kein
 | Stelle | Was fehlt |
 |---|---|
 | zwischen Seite 7 und 8 | zwei Heftseiten: das Ergebnis der Schneelast-Rechnung und mindestens eine Dichte-Umrechnung (am Rand von Seite 8 ist „… g/dm³ … = 3,507 g/cm³“ zu erkennen). Rechnerisch ergibt die begonnene Zeile $m = 200 \cdot 12{,}8 \cdot 7{,}2 \cdot 0{,}25 \cdot 2 = 9216$ kg. |
-| zwischen Seite 29 und 30 | eine Heftseite: Formeln und Beispiele zum freien Fall (am Rand von Seite 30 ist u. a. „$\frac{1}{2} g \cdot …^2 = 24{,}525$“ zu erkennen) |
-| zwischen Seite 33 und 34 | eine Heftseite: ein Beispiel zum horizontalen Wurf mit 100 m Höhe |
+| zwischen Seite 29 und 30 | eine Heftseite, Inhalt inzwischen aus den Unterlagen zum 2. Test ergänzt (Kapitel 5.6): Formeln und Beispiele zum freien Fall (am Rand von Seite 30 ist u. a. „$\frac{1}{2} g \cdot …^2 = 24{,}525$“ zu erkennen) |
+| zwischen Seite 33 und 34 | eine Heftseite, Inhalt inzwischen aus den Unterlagen zum 2. Test ergänzt (Beispiel 5.13): ein Beispiel zum horizontalen Wurf mit 100 m Höhe |
 
 Außerdem sind zwei eingeklebte Arbeitsblätter (neben Seite 1 und neben Seite 16) nur am Rand sichtbar.
 

@@ -19,6 +19,11 @@ Diese Datei gilt für alle, die hier etwas ändern, Menschen wie KI-Assistenten 
 Die Fotos der Heftseiten sind die Quelle der Abschrift, liegen aber nicht im Repository und werden auch nicht
 hochgeladen (weder ganze Seiten noch Ausschnitte).
 
+Dasselbe gilt für die Unterlagen der Lehrkraft (Formelzettel, Beispielsammlung, Übungs- und Lösungsblätter als PDF):
+Sie werden nicht hochgeladen und nicht wörtlich abgeschrieben. Erlaubt ist, Aufgaben daraus in eigenen Worten
+wiederzugeben, selbst zu lösen und Ergebnisse zum Vergleichen anzugeben. Solche Abschnitte beginnen mit dem Hinweis
+`> **Quelle:** ... aus den Unterlagen zum 2. Test`.
+
 ## Schreibweise
 
 - Sprache: Deutsch, Dezimalkomma. In Formeln `3{,}6`, im Fließtext `3,6`.

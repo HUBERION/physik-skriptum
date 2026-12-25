@@ -25,6 +25,7 @@ jeder Rechenschritt, typische Fehler, Übungen mit einklappbaren Lösungen. Sie 
 | E2 | [Überlagerung von Bewegungen](erklaerungen/e2-ueberlagerung-von-bewegungen.md) – Pythagoras, Boot im Fluss | Kapitel 5.5 |
 | E3 | [Drehbewegung](erklaerungen/e3-drehbewegung.md) – Radiant, Winkelgeschwindigkeit, Drehzahl, Frequenz | Kapitel 6 |
 | E4 | [Aufgaben lösen](erklaerungen/e4-aufgaben-loesen.md) – Lösungsschema, Formeln umstellen, typische Fehler | alle |
+| E5 | [Vorbereitung auf den 2. Test](erklaerungen/e5-vorbereitung-2-test.md) – Stoff, Formelzettel, Rezepte je Aufgabentyp, Ergebnisse der Übungsblätter zum Vergleichen, Probetest | Kapitel 4 bis 6 |
 
 Zum Ausprobieren gibt es [interaktiv.html](interaktiv.html) mit vier Rechnern und Animationen (Boot im Fluss, drehendes
 Rad, Winkelrechner, Drehzahlrechner). Die Datei muss heruntergeladen und im Browser geöffnet werden; GitHub zeigt nur
@@ -41,6 +42,10 @@ ihren Quelltext.
 
 Die Fotos der Heftseiten sind nicht Teil dieses Repositorys. Die Marken „Heft Seite n“ in den Kapiteln geben an, von
 welcher Heftseite der folgende Text stammt.
+
+Zweite Quelle neben dem Heft sind die Unterlagen zum 2. Test (Formelzettel, Beispielsammlung, Übungsblätter). Was
+daraus stammt, ist in den Kapiteln als „aus den Unterlagen“ gekennzeichnet; die Unterlagen selbst und die Texte der
+Übungsblätter sind nicht Teil dieses Repositorys.
 
 Alle Rechnungen wurden nachgerechnet. Die Diagramme sind aus den Zahlen des Hefts neu gezeichnet.
 

@@ -6,6 +6,9 @@ korrigiert und hier abgehakt.
 
 Die Seitenzahlen sind die „Heft Seite n“-Marken aus den Kapiteln (Reihenfolge der Fotos, nicht aufgedruckte Nummern).
 
+Stand: 11 von 40 Punkten sind durch die Unterlagen zum 2. Test geklärt (abgehakt). Offen sind vor allem die zwei
+Seiten zur Dichte (A1, A2), die eingeklebten Blätter (A5, A6) und die unsicheren Lesungen in den Kapiteln 1 bis 3.
+
 ## A Fehlende Heftseiten
 
 Diese Seiten gibt es im Heft, sie waren aber auf keinem Foto. Bitte fotografieren oder abschreiben.
@@ -15,13 +18,15 @@ Diese Seiten gibt es im Heft, sie waren aber auf keinem Foto. Bitte fotografiere
   Jetzt im Skriptum: Rechnung bricht ab, [Kapitel 1.7](kapitel/01-groessen-und-messen.md), Beispiel 1.3.
 - [ ] **A2 – vor Heft Seite 8, linke Seite.** Gesucht: eine Dichte-Aufgabe mit Umrechnung; am Fotorand ist
   „… g/dm³ : 1000 = 3,507 g/cm³“ und ein Textrest „…erung, …“ zu erkennen. Jetzt im Skriptum: fehlt ganz.
-- [ ] **A3 – zwischen Heft Seite 29 und 30, linke Seite.** Gesucht: Formeln und Beispiele zum freien Fall. Am
+- [x] **A3 – zwischen Heft Seite 29 und 30, linke Seite.** Gesucht: Formeln und Beispiele zum freien Fall. Am
   Fotorand erkennbar: „s(2)“, „½ g …² = 24,525“ und „√(2·70 / 9,81)“. Jetzt im Skriptum: nur der Einleitungstext und
   die letzte Zeile eines Beispiels, [Kapitel 5.1](kapitel/05-fall-wurf-ueberlagerung.md). Die Fall-Formeln in der
   Formelsammlung sind abgeleitet, nicht abgeschrieben.
-- [ ] **A4 – zwischen Heft Seite 33 und 34, rechte Seite.** Gesucht: ein Beispiel zum horizontalen Wurf mit 100 m
+  **Geklärt durch die Unterlagen zum 2. Test:** Die Seite selbst fehlt weiter, aber ihr Inhalt ist bekannt: Formeln und fünf Beispiele zum freien Fall stehen jetzt in Kapitel 5.6 (Beispiele 5.8 bis 5.12). „24,525“ ist die Fallstrecke in der dritten Sekunde.
+- [x] **A4 – zwischen Heft Seite 33 und 34, rechte Seite.** Gesucht: ein Beispiel zum horizontalen Wurf mit 100 m
   Höhe (am Fotorand: $h$, $v_x$, $s_x$, $s_{y,A}$, $t_{Fall}$, $v_A$ und eine Skizze mit „100 m“). Jetzt im Skriptum:
   fehlt ganz, [Kapitel 5.3](kapitel/05-fall-wurf-ueberlagerung.md).
+  **Geklärt durch die Unterlagen zum 2. Test:** Die Seite selbst fehlt weiter, aber das Beispiel ist bekannt: 100 m Höhe, 100 km/h, Ergebnis 125,42 m und 52,28 m/s. Steht jetzt als Beispiel 5.13 in Kapitel 5.6.
 - [ ] **A5 – eingeklebtes Blatt neben Heft Seite 1.** Gesucht: Inhalt des gedruckten Blatts (am Fotorand nur ein
   Kasten und die Wortanfänge „Ve…“, „Th…“). Jetzt im Skriptum: fehlt ganz.
 - [ ] **A6 – eingeklebtes Blatt neben Heft Seite 16.** Gesucht: die vollständige Liste „Translation / Rotation /
@@ -60,19 +65,25 @@ Bitte nachsehen, ob das im Heft wirklich leer ist oder nur schlecht zu sehen war
 Hier steht im Heft nur die Rechnung. Den Aufgabentext habe ich aus der Rechnung erschlossen; bitte mit der
 Original-Angabe (Aufgabenblatt, Tafelbild) vergleichen.
 
-- [ ] **D1 – Heft Seite 35, Boot quert den Fluss (Beispiel 5.7).** Im Heft steht nur $t = \frac{s}{v} = \frac{50}{5}$.
+- [x] **D1 – Heft Seite 35, Boot quert den Fluss (Beispiel 5.7).** Im Heft steht nur $t = \frac{s}{v} = \frac{50}{5}$.
   Gedeutet als: Das Boot wird 50 m abgetrieben, Strömung 5 m/s. Stimmt das, oder sind die 50 m etwas anderes?
   Ebenso: Ist 10 m/s wirklich die resultierende Geschwindigkeit ($v_R$) und 8,66 m/s die des Boots?
   Betrifft auch [E2.5](erklaerungen/e2-ueberlagerung-von-bewegungen.md).
-- [ ] **D2 – Heft Seite 28, Beispiel 4.4 (Bremsvorgang).** Kein Aufgabentext, nur das v-t-Diagramm: 75 km/h, 1 s
+  **Geklärt durch die Unterlagen zum 2. Test:** Die Deutung stimmt. Angabe: Boot wird 50 m abgetrieben, Flussgeschwindigkeit 5 m/s, resultierende Geschwindigkeit 10 m/s; gesucht Eigengeschwindigkeit, Fahrzeit, Flussbreite.
+- [x] **D2 – Heft Seite 28, Beispiel 4.4 (Bremsvorgang).** Kein Aufgabentext, nur das v-t-Diagramm: 75 km/h, 1 s
   gleichförmig, dann Verzögerung mit 2,5 m/s². Gedeutet als Reaktionszeit plus Bremsweg.
-- [ ] **D3 – Heft Seite 28/29, Beispiel 4.5 (drei Abschnitte).** Kein Aufgabentext, nur das Diagramm
+  **Geklärt durch die Unterlagen zum 2. Test:** Angabe: Gefahr bei 75 km/h, nach einer Schrecksekunde Vollbremsung mit −2,5 m/s²; gesucht Anhalteweg und Bremszeit. Im Kapitel ergänzt.
+- [x] **D3 – Heft Seite 28/29, Beispiel 4.5 (drei Abschnitte).** Kein Aufgabentext, nur das Diagramm
   (0 → 50 km/h in 5 s, 50 → 100 km/h bis 13 s, dann 100 km/h bis 20 s).
-- [ ] **D4 – Heft Seite 33, oben.** $t_x = t_u - 1\ \text{s} = 3{,}515$ s und $h(t_x) = 95{,}08$ m. Gedeutet als
+  **Geklärt durch die Unterlagen zum 2. Test:** Angabe im Kapitel ergänzt (aus dem Stillstand in 5 s auf 50 km/h, in weiteren 8 s auf 100 km/h, dann 7 s konstant).
+- [x] **D4 – Heft Seite 33, oben.** $t_x = t_u - 1\ \text{s} = 3{,}515$ s und $h(t_x) = 95{,}08$ m. Gedeutet als
   „Höhe eine Sekunde vor dem Umkehrpunkt“. Wie lautet die Frage wirklich?
-- [ ] **D5 – Heft Seite 32, Beispiel 5.2.** „$t_v$ = 3 s“ gedeutet als Flugzeit $t_F$ = 3 s (daraus $t_u$ = 1,5 s).
-- [ ] **D6 – Heft Seite 30, oben.** $\sqrt{\frac{2 \cdot 100}{9{,}81}} - \sqrt{\frac{2 \cdot 70}{9{,}81}} = 0{,}737$ s.
+  **Geklärt durch die Unterlagen zum 2. Test:** Die Deutung stimmt: gefragt ist die Höhe 1 s vor dem Erreichen des Scheitelpunkts.
+- [x] **D5 – Heft Seite 32, Beispiel 5.2.** „$t_v$ = 3 s“ gedeutet als Flugzeit $t_F$ = 3 s (daraus $t_u$ = 1,5 s).
+  **Geklärt durch die Unterlagen zum 2. Test:** Die Deutung stimmt: Der Ball kommt nach 3 s zurück, also Flugzeit 3 s.
+- [x] **D6 – Heft Seite 30, oben.** $\sqrt{\frac{2 \cdot 100}{9{,}81}} - \sqrt{\frac{2 \cdot 70}{9{,}81}} = 0{,}737$ s.
   Gedeutet als Zeitunterschied zwischen den Fallhöhen 70 m und 100 m. Die Angabe steht auf der fehlenden Seite (A3).
+  **Geklärt durch die Unterlagen zum 2. Test:** Angabe: Ein Stein fällt aus 100 m; wie lange braucht er für die letzten 30 m?
 - [ ] **D7 – Heft Seite 7, Schneelast.** Faktor „· 2“ gedeutet als zwei Dachflächen. Skizze im Heft: Dach mit
   12,8 m und 7,2 m.
 - [ ] **D8 – Heft Seite 6/7, Stöckelschuh.** „vorne 4 × 4 Zentimeter, hinten 1 cm² = 17 cm²“: 16 + 1 = 17 cm² je
@@ -95,14 +106,17 @@ Original-Angabe (Aufgabenblatt, Tafelbild) vergleichen.
 - [ ] **E9 – Heft Seite 15.** $a = \frac{v_2 - v_1}{t}$ = „(3 m/s − 5 m/s) / t“ oder „(5 m/s − 5 m/s) / t“?
 - [ ] **E10 – Heft Seite 17.** Lichtjahr: „9,468 · 10¹² km“ (richtig 9,4608) und der Exponent bei Metern („10¹³“
   oder „10¹⁵“; richtig 10¹⁵).
-- [ ] **E11 – Heft Seite 28.** Beispiel 4.5, Abschnitt I: „30 / 3,6“ oder „50 / 3,6“? Das Ergebnis 34,72 m passt
+- [x] **E11 – Heft Seite 28.** Beispiel 4.5, Abschnitt I: „30 / 3,6“ oder „50 / 3,6“? Das Ergebnis 34,72 m passt
   zu 50.
-- [ ] **E12 – Heft Seite 29.** $s_{ges}$ = „395,46 m“ richtig gelesen?
+  **Geklärt durch die Unterlagen zum 2. Test:** Es sind 50 / 3,6 (das Auto erreicht nach 5 s 50 km/h).
+- [x] **E12 – Heft Seite 29.** $s_{ges}$ = „395,46 m“ richtig gelesen?
+  **Geklärt durch die Unterlagen zum 2. Test:** Die Unterlagen rechnen ungerundet und kommen auf 395,83 m; der Heftwert entsteht durch Rundung. Beides steht im Kapitel.
 - [ ] **E13 – Heft Seite 33, ganz oben.** Ein einzelnes Wort über der ersten Zeile, nicht lesbar.
 - [ ] **E14 – Heft Seite 33.** Einleitungssatz zum horizontalen Wurf: letztes Wort „geschildert“, „beschrieben“
   oder etwas anderes?
-- [ ] **E15 – Heft Seite 35.** Formel für $v_B$: steht unter der Wurzel ein Plus oder ein Minus? Zum Ergebnis
+- [x] **E15 – Heft Seite 35.** Formel für $v_B$: steht unter der Wurzel ein Plus oder ein Minus? Zum Ergebnis
   8,66 m/s passt nur das Minus.
+  **Geklärt durch die Unterlagen zum 2. Test:** Unter der Wurzel steht ein Minus: Eigengeschwindigkeit = Wurzel aus (resultierende² − Fluss²).
 - [ ] **E16 – Heft Seite 36.** Zwischen $v_1$ und $v_2$ steht ein Zeichen wie „><“, gelesen als „ungleich“. Und:
   Im letzten Satz ist eine Stelle überklebt („Sie überstreichen jedoch ▯ in gleichen Zeiten …“). Fehlt dort ein Wort?
 

@@ -154,7 +154,8 @@ $$\bar v = \frac{\Delta s}{\Delta t} = \frac{s_2 - s_1}{t_2 - t_1} = \frac{13{,}
 
 <sub>Heft Seite 27</sub>
 
-**Beispiel 4.3:** $v_1 = 40\ \text{km/h}$, $a = 1{,}5\ \text{m/s}^2$, $t = 10\ \text{s}$. Gesucht: $v_2$ und $s$.
+**Beispiel 4.3:** Ein Autofahrer fährt 40 km/h und beschleunigt 10 s lang mit 1,5 m/s². Gesucht: Endgeschwindigkeit
+$v_2$ und der dabei zurückgelegte Weg $s$. Gegeben also $v_1 = 40\ \text{km/h}$, $a = 1{,}5\ \text{m/s}^2$, $t = 10\ \text{s}$.
 
 Formeln:
 
@@ -186,7 +187,8 @@ Werte), die im Heft nicht weitergeführt ist.
 Bisher haben wir die gleichförmige und die gleichmäßig beschleunigte Bewegung nur getrennt voneinander betrachtet. Im
 Alltag treten jedoch sehr oft Kombinationen dieser Bewegungsformen (zeitlich hintereinander oder zugleich) auf.
 
-**Beispiel 4.4 (Bremsvorgang):**
+**Beispiel 4.4 (Bremsvorgang):** Ein Autofahrer sieht bei 75 km/h eine Gefahr und leitet nach einer Schrecksekunde
+(1 s) eine Vollbremsung mit $-2{,}5\ \text{m/s}^2$ bis zum Stillstand ein. Gesucht: Anhalteweg und Zeit bis zum Stillstand.
 
 ![v-t-Diagramm des Bremsvorgangs](../diagramme/bremsvorgang.svg)
 
@@ -207,7 +209,9 @@ Gesamt:
 
 $$t_B = t_I + t_{II} = 9{,}\dot{3}\ \text{s} \qquad s_B = s_I + s_{II} = 107{,}6\ \text{m}$$
 
-**Beispiel 4.5:**
+**Beispiel 4.5:** Ein Auto fährt aus dem Stillstand gleichmäßig an und erreicht nach 5 s 50 km/h. Nach weiteren 8 s
+hat es 100 km/h, danach bleibt die Geschwindigkeit 7 s lang gleich. Gesucht: die Beschleunigung in beiden
+Beschleunigungsphasen und der gesamte Weg.
 
 ![v-t-Diagramm mit drei Abschnitten](../diagramme/drei-abschnitte.svg)
 
@@ -237,7 +241,64 @@ Gesamt:
 
 $$s_{ges} = s_I + s_{II} + s_{III} = 395{,}46\ \text{m} \qquad t_{ges} = t_I + t_{II} + t_{III} = 20\ \text{s}$$
 
-(Mit ungerundetem $a = 1{,}736\ \text{m/s}^2$ ergibt sich $s_{II} = 166{,}67$ m und $s_{ges} = 395{,}83$ m.)
+Mit ungerundetem $a = 1{,}736\ \text{m/s}^2$ ergibt sich $s_{II} = 166{,}67$ m und $s_{ges} = 395{,}83$ m. Diese Werte stehen
+auch in den Unterlagen zum 2. Test; die Heftwerte 166,29 m und 395,46 m entstehen durch das gerundete $a = 1{,}74$.
+
+## 4.3 Weitere Beispiele aus den Unterlagen
+
+> **Quelle:** Dieser Abschnitt steht nicht im Heft, sondern stammt aus den Unterlagen zum 2. Test. Die Angaben sind in
+> eigenen Worten wiedergegeben, die Rechnungen nachgerechnet.
+
+Bei jeder Aufgabe zuerst die fünf Größen $v_1$, $v_2$, $a$, $t$, $s$ aufschreiben: Drei sind bekannt, gesucht ist der
+Rest. Geschwindigkeiten vor dem Rechnen in m/s umrechnen (durch 3,6).
+
+**Beispiel 4.6:** Ein Fahrzeug beschleunigt aus dem Stillstand auf 80 m Strecke auf 60 km/h. Gesucht: Beschleunigung
+und Beschleunigungszeit.
+
+Gegeben: $v_1 = 0$, $v_2 = \dfrac{60}{3{,}6}\ \text{m/s}$, $s = 80\ \text{m}$. Gesucht: $a$, $t$.
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{v_2^2}{2 \cdot a} \;\Rightarrow\; a = \frac{v_2^2}{2 \cdot s} = \frac{\left(\frac{60}{3{,}6}\right)^2}{2 \cdot 80} \approx 1{,}736\ \text{m/s}^2$$
+
+$$a = \frac{v_2 - v_1}{t} = \frac{v_2}{t} \;\Rightarrow\; t = \frac{v_2}{a} = \frac{\frac{60}{3{,}6}}{1{,}736} \approx 9{,}6\ \text{s}$$
+
+**Beispiel 4.7:** Ein Auto beschleunigt in 11 s von 0 auf 100 km/h. Gesucht: Beschleunigung und Beschleunigungsweg.
+
+Gegeben: $v_1 = 0$, $v_2 = \dfrac{100}{3{,}6}\ \text{m/s}$, $t = 11\ \text{s}$. Gesucht: $a$, $s$.
+
+$$a = \frac{v_2 - v_1}{t} = \frac{\frac{100}{3{,}6}}{11} \approx 2{,}525\ \text{m/s}^2$$
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{\left(\frac{100}{3{,}6}\right)^2}{2 \cdot 2{,}525} \approx 152{,}78\ \text{m}$$
+
+**Beispiel 4.8:** Ein Formel-1-Auto macht bei 300 km/h eine Vollbremsung mit $-50\ \text{m/s}^2$. Gesucht: Bremszeit
+und Bremsweg.
+
+Gegeben: $v_1 = \dfrac{300}{3{,}6}\ \text{m/s}$, $v_2 = 0$, $a = -50\ \text{m/s}^2$. Gesucht: $t$, $s$.
+
+$$a = \frac{v_2 - v_1}{t} = \frac{-v_1}{t} \;\Rightarrow\; t = \frac{-v_1}{a} = \frac{-\frac{300}{3{,}6}}{-50} \approx 1{,}67\ \text{s}$$
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{-\left(\frac{300}{3{,}6}\right)^2}{2 \cdot (-50)} \approx 69{,}44\ \text{m}$$
+
+Kontrolle mit der zweiten Weg-Formel: $s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 = \frac{300}{3{,}6} \cdot 1{,}667 - \frac{1}{2} \cdot 50 \cdot 1{,}667^2 \approx 69{,}44\ \text{m}$
+
+**Beispiel 4.9:** Eine Straßenbahn fährt mit 40 km/h und braucht bis zum Stillstand 30 m. Gesucht: Bremsbeschleunigung
+und Bremszeit.
+
+Gegeben: $v_1 = \dfrac{40}{3{,}6}\ \text{m/s}$, $v_2 = 0$, $s = 30\ \text{m}$. Gesucht: $a$, $t$.
+
+$$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{-v_1^2}{2 \cdot a} \;\Rightarrow\; a = \frac{-v_1^2}{2 \cdot s} = \frac{-\left(\frac{40}{3{,}6}\right)^2}{2 \cdot 30} \approx -2{,}06\ \text{m/s}^2$$
+
+$$t = \frac{v_2 - v_1}{a} = \frac{-\frac{40}{3{,}6}}{-2{,}06} \approx 5{,}4\ \text{s}$$
+
+**Beispiel 4.10:** Ein Autofahrer verringert seine Geschwindigkeit in 5 s von 100 km/h auf 60 km/h. Gesucht:
+Verzögerung und Bremsweg.
+
+Gegeben: $v_1 = \dfrac{100}{3{,}6}\ \text{m/s}$, $v_2 = \dfrac{60}{3{,}6}\ \text{m/s}$, $t = 5\ \text{s}$. Gesucht: $a$, $s$.
+
+$$a = \frac{v_2 - v_1}{t} = \frac{\frac{60}{3{,}6} - \frac{100}{3{,}6}}{5} \approx -2{,}222\ \text{m/s}^2$$
+
+$$s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t = \frac{100}{3{,}6} \cdot 5 + \frac{1}{2} \cdot \left(\frac{60}{3{,}6} - \frac{100}{3{,}6}\right) \cdot 5 \approx 111{,}11\ \text{m}$$
+
+Dasselbe Ergebnis liefert $s = \dfrac{v_2^2 - v_1^2}{2 \cdot a}$.
 
 ---
 

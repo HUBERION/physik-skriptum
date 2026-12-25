@@ -23,9 +23,9 @@ Bei jeder Textaufgabe hilft dieselbe Reihenfolge:
 |---|---|
 | Gegeben | $s = 12\ \text{km}$, $t = 40\ \text{min}$ |
 | Gesucht | $v$ in m/s |
-| Einheiten | $s = 12\,000\ \text{m}$, $t = 40 \cdot 60 = 2400\ \text{s}$ |
+| Einheiten | $s = 12000\ \text{m}$, $t = 40 \cdot 60 = 2400\ \text{s}$ |
 | Formel | $v = \dfrac{s}{t}$ (schon nach $v$ aufgelöst) |
-| Einsetzen | $v = \dfrac{12\,000\ \text{m}}{2400\ \text{s}} = 5\ \text{m/s}$ |
+| Einsetzen | $v = \dfrac{12000\ \text{m}}{2400\ \text{s}} = 5\ \text{m/s}$ |
 | Plausibilität | 5 m/s sind 18 km/h, das passt zu einem Radfahrer. |
 
 ## E4.2 Formeln umstellen
@@ -69,4 +69,4 @@ $$t = \frac{s}{v}$$
 
 ---
 
-[← E3 Drehbewegung](e3-drehbewegung.md) · [Inhalt](../README.md)
+[← E3 Drehbewegung](e3-drehbewegung.md) · [Inhalt](../README.md) · [E5 Vorbereitung auf den 2. Test →](e5-vorbereitung-2-test.md)

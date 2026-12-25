@@ -15,7 +15,7 @@ import markdown
 ROOT = Path(__file__).parent
 kapitel = sorted((ROOT / "kapitel").glob("*.md"))
 erklaerungen = sorted((ROOT / "erklaerungen").glob("*.md"))
-quellen = kapitel + erklaerungen + [ROOT / "formelsammlung.md", ROOT / "anmerkungen.md"]
+quellen = kapitel + erklaerungen + [ROOT / "formelsammlung.md", ROOT / "anmerkungen.md", ROOT / "offene-punkte.md"]
 ZIEL = re.compile(r"\]\(([^)#\s]+)(#[^)]*)?\)")
 
 # ---- Prüfen: jedes verlinkte Bild und jede verlinkte Datei muss es geben ----
@@ -71,7 +71,10 @@ def merken(m):
 gesamt = re.sub(r"\$\$(.+?)\$\$|\$([^$\n]+?)\$", merken, gesamt, flags=re.S)
 # Einklappbare Lösungen: Inhalt von <details> soll als Markdown verarbeitet werden.
 gesamt = gesamt.replace("<details>", '<details markdown="block">').replace("<summary>", '<summary markdown="span">')
-body = markdown.markdown(gesamt, extensions=["tables", "sane_lists", "md_in_html"])
+from markdown.extensions.toc import slugify_unicode  # Sprungmarken wie auf GitHub (Umlaute bleiben)
+
+body = markdown.markdown(gesamt, extensions=["tables", "sane_lists", "md_in_html", "toc"],
+                         extension_configs={"toc": {"slugify": slugify_unicode}})
 
 
 def einsetzen(m):
