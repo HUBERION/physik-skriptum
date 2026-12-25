@@ -80,10 +80,32 @@ body = markdown.markdown(gesamt, extensions=["tables", "sane_lists", "md_in_html
                          extension_configs={"toc": {"slugify": slugify_unicode}})
 
 
+def teile_an_qquad(f):
+    """Zerlegt eine abgesetzte Formel an \\qquad auf oberster Klammerebene, damit die Teile am Handy umbrechen können."""
+    if "\\begin{" in f:
+        return [f]
+    teile, tiefe, start, i = [], 0, 0, 0
+    while i < len(f):
+        if f[i] == "\\" and f.startswith("\\qquad", i) and tiefe == 0:
+            teile.append(f[start:i]); i += 6; start = i
+            continue
+        if f[i] == "\\":
+            i += 2
+            continue
+        tiefe += (f[i] == "{") - (f[i] == "}")
+        i += 1
+    teile.append(f[start:])
+    return [t.strip() for t in teile if t.strip()]
+
+
 def einsetzen(m):
     block, f = formeln[int(m.group(1))]
-    f = html.escape(f, quote=False)
-    return f"\\[{f}\\]" if block else f"\\({f}\\)"
+    if not block:
+        return "\\(" + html.escape(f, quote=False) + "\\)"
+    teile = teile_an_qquad(f)
+    if len(teile) == 1:
+        return "\\[" + html.escape(f, quote=False) + "\\]"
+    return '<span class="formelzeile">' + "".join("<span>\\[" + html.escape(t, quote=False) + "\\]</span>" for t in teile) + "</span>"
 
 
 body = re.sub(r"@@F(\d+)@@", einsetzen, body)
@@ -111,7 +133,29 @@ seite = f"""<!DOCTYPE html>
   sub a {{ font-size: .8rem; color: #777; text-decoration: none; }}
   sub a::before {{ content: "\\1F4F7\\00A0"; }}
   mjx-container[display="true"] {{ overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }}
+  html {{ scroll-padding-top: .6rem; }}
+  body {{ overflow-wrap: break-word; }}
+  mjx-container {{ max-width: 100%; }}
+  .formelzeile {{ display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 2.2em; }}
+  .formelzeile > span {{ max-width: 100%; }}
+  .formelzeile mjx-container[display="true"] {{ margin: .55em 0 !important; }}
+  .inhalt-knopf {{ position: fixed; right: .8rem; bottom: .8rem; z-index: 5; padding: .6rem 1rem; border-radius: 2rem; background: #1f5fbf;
+                  color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }}
+  /* Handy: schmale Ränder, kleinere Überschriften, breite Tabellen und Formeln lassen sich seitlich wischen */
+  @media (max-width: 720px) {{
+    body {{ font-size: 16px; line-height: 1.55; margin: 1rem auto 4.5rem; padding: 0 .85rem; hyphens: auto; }}
+    h1 {{ font-size: 1.45rem; margin-top: 2.6rem; }} h2 {{ font-size: 1.2rem; margin-top: 2rem; }} h3 {{ font-size: 1.05rem; }}
+    table {{ font-size: .93rem; -webkit-overflow-scrolling: touch; }}
+    th, td {{ padding: .3rem .5rem; }}
+    blockquote {{ padding: .35rem .7rem; }}
+    details {{ padding: .2rem .7rem; }}
+    summary {{ padding: .55rem 0; }}
+    ul, ol {{ padding-left: 1.3rem; }}
+    body > ul:first-of-type a {{ display: block; padding: .3rem 0; }}
+    mjx-container[display="true"] {{ font-size: 95%; margin: .7em 0 !important; }}
+  }}
   @media print {{
+    .inhalt-knopf {{ display: none; }}
     body {{ font-size: 11pt; max-width: none; margin: 0; }}
     h1 {{ break-before: page; }} body > h1:first-child {{ break-before: auto; }}
     h2, h3 {{ break-after: avoid; }} blockquote, table, img {{ break-inside: avoid; }}
@@ -124,6 +168,7 @@ seite = f"""<!DOCTYPE html>
 </head>
 <body>
 {body}
+<a class="inhalt-knopf" href="#inhalt" aria-label="Zum Inhaltsverzeichnis">☰ Inhalt</a>
 </body>
 </html>
 """

@@ -1,9 +1,9 @@
 # E5 Vorbereitung auf den 2. Test
 
 > **Optionales Erklärkapitel.** Es fasst zusammen, was laut den Unterlagen zum 2. Test (Formelzettel, Beispielsammlung,
-> fünf Übungsblätter) verlangt wird. Die Übungsblätter selbst sind nicht Teil dieses Repositorys. In
-> [E5.5](#e55-ergebnisse-der-übungsblätter-zum-vergleichen) stehen zu jeder Aufgabennummer der Lösungsweg in
-> Stichworten und das Ergebnis zum Vergleichen.
+> fünf Übungsblätter) verlangt wird. Die Unterlagen selbst sind nicht Teil dieses Repositorys. In
+> [E5.5](#e55-die-aufgaben-der-übungsblätter-mit-lösungen) stehen alle Aufgaben in eigenen Worten, jeweils mit Lösungsweg
+> und Ergebnis zum Aufklappen.
 
 ## E5.1 Der Stoff
 
@@ -125,92 +125,503 @@ aufstellen ($v_F - v_W = \frac{s}{t_{Gegen}}$ und $v_F + v_W = \frac{s}{t_{Rück
 | Umdrehungen beim Beschleunigen oder Bremsen | $\varphi$ mit der Fünf-Größen-Methode, dann $N = \frac{\varphi}{2\pi}$ |
 | rollendes Rad | Fahrgeschwindigkeit = Bahngeschwindigkeit am Reifenrand |
 
-## E5.5 Ergebnisse der Übungsblätter zum Vergleichen
+## E5.5 Die Aufgaben der Übungsblätter mit Lösungen
 
-Die Aufgabentexte stehen auf den Übungsblättern. Hier stehen nur Lösungsweg und Ergebnis, alle nachgerechnet. Wo das
-Lösungsblatt wegen Rundung leicht abweicht, ist beides angegeben.
+Alle 44 Aufgaben der fünf Übungsblätter. Die Angaben sind in eigenen Worten wiedergegeben (Zahlen und Fragen wie auf
+den Blättern), die Lösungen nachgerechnet. Wo das Lösungsblatt wegen Rundung leicht abweicht, ist beides angegeben.
+Zuerst selbst rechnen, dann die Lösung aufklappen.
+
+### Übungsblatt „Beschleunigte und zusammengesetzte Bewegung“ (15 Aufgaben)
+
+**Aufgabe B1:** Ein Auto beschleunigt gleichmäßig in 12 s aus dem Stand auf 100 km/h. Gesucht: Beschleunigung und zurückgelegter Weg.
 
 <details>
-<summary>Übungsblatt „Gleichmäßig beschleunigte Bewegung und zusammengesetzte Bewegungen“ (15 Aufgaben)</summary>
+<summary>Lösung</summary>
 
-| Nr. | Lösungsweg | Ergebnis |
-|---|---|---|
-| 1 | $a = \frac{v_2 - v_1}{t}$, dann $s = \frac{v_2^2 - v_1^2}{2a}$ | 2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem $a$) |
-| 2 | Beschleunigen: $s = \frac{1}{2} (v_2 - v_1) t$; dann $s = v \cdot t$; addieren | 10 m + 100 m = 110 m |
-| 3 | a) $v_2 = a \cdot t$; b) $s = \frac{v_2^2}{2a}$ | a) 10 m/s; b) 100 m |
-| 4 | a) $t = \frac{v_2}{a}$; b) $s = \frac{v_2^2}{2a}$; c) $a = \frac{-v_1^2}{2s}$, $t = \frac{-v_1}{a}$ | a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s |
-| 5 | Reaktionsweg $v \cdot t_R$ plus Bremsweg $\frac{-v^2}{2a}$ | 17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht |
-| 6 | vier Abschnitte, Wege addieren | 40 + 19,5 + 60 + 10 = 129,5 m |
-| 7 | $v_2 = a \cdot t$ | 30 m/s |
-| 8 | $a = \frac{v_2}{t}$ | 2,78 m/s² |
-| 9 | $t = \frac{v_2 - v_1}{a}$ mit $a = -3{,}5$ | 6,35 s |
-| 10 | $t = \frac{v_2 - v_1}{a}$ | 4,17 s |
-| 11 | Abschnitte: 200 m, 130 m, 480 m, 160 m; $a = \frac{0 - 8}{40}$ | a) 130 m; b) −0,2 m/s²; c) 970 m |
-| 12 | wie Beispiel 4.5 im Skriptum | 2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m |
-| 13 | a) $t = \frac{v_2 - v_1}{a}$; b) $s = \frac{v_2^2 - v_1^2}{2a}$ | a) 1,33 s; b) 15,56 m |
-| 14 | für beide $s = \frac{1}{2} a t^2$, dann Differenz | 4,90 m − 3,68 m = 1,22 m |
-| 15 | $a = \frac{v_2^2}{2s}$, dann $t = \frac{v_2}{a}$ | 1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s) |
+Lösungsweg: $a = \frac{v_2 - v_1}{t}$, dann $s = \frac{v_2^2 - v_1^2}{2a}$
+
+Ergebnis: 2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem $a$)
 
 </details>
 
-<details>
-<summary>Übungsblatt „Freier Fall“ (6 Aufgaben)</summary>
+**Aufgabe B2:** Ein Radfahrer wird in 4 s aus dem Stand 5 m/s schnell und fährt dann 20 s lang mit dieser Geschwindigkeit weiter. Gesucht: der gesamte Weg.
 
-| Nr. | Lösungsweg | Ergebnis |
-|---|---|---|
-| 1 | $v = \sqrt{2 g h}$, mal 3,6 | 14,01 m/s = 50,4 km/h |
-| 2 | a) $h = \frac{1}{2} g t^2$; b) $v = g t$; c) $t = \sqrt{\frac{2 \cdot h/2}{g}}$; d) $4\ \text{s} - \sqrt{\frac{2 (h - 20)}{g}}$; e) $4\ \text{s} + \frac{h}{320}$ | a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s |
-| 3 | $h = \frac{v^2}{2g}$ mit $v$ in m/s | 47,59 m |
-| 4 | $\frac{1}{2} g (9^2 - 8^2)$ | 83,39 m |
-| 5 | $h = \frac{1}{2} g t^2$ | 56,70 m |
-| 6 | Unterschied der Fallzeiten | 4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher losgelassen werden |
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: Beschleunigen: $s = \frac{1}{2} (v_2 - v_1) t$; dann $s = v \cdot t$; addieren
+
+Ergebnis: 10 m + 100 m = 110 m
 
 </details>
 
-<details>
-<summary>Übungsblatt „Überlagerung von Bewegungen“ (3 Aufgaben)</summary>
+**Aufgabe B3:** Ein Rennschlitten beschleunigt vom Start weg gleichmäßig mit 2 m/s². a) Wie schnell ist er nach 5 s? b) Wie weit ist er gefahren, wenn er 20 m/s erreicht hat?
 
-| Nr. | Lösungsweg | Ergebnis |
-|---|---|---|
-| 1 | a) $t = \frac{\text{Abdrift}}{v_{Fluss}}$; b) und c) $v_{Boot} = \frac{\text{Flussbreite}}{t}$; d) Pythagoras | a) 100 s; b) und c) 2 m/s; d) 2,33 m/s |
-| 2 | zwei Gleichungen addieren: $v_F = \frac{s}{2 t_G} + \frac{s}{2 t_R}$, dann $v_W = \frac{s}{t_R} - v_F$ | 116,7 m/s und 16,7 m/s |
-| 3 | Boot hält gegen die Strömung: $v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2}$ | 4,58 m/s |
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $v_2 = a \cdot t$; b) $s = \frac{v_2^2}{2a}$
+
+Ergebnis: a) 10 m/s; b) 100 m
 
 </details>
 
-<details>
-<summary>Übungsblatt „Drehbewegung“ (10 Aufgaben)</summary>
+**Aufgabe B4:** Ein Hochgeschwindigkeitszug kann mit bis zu 1,2 m/s² beschleunigen. a) Nach welcher Zeit hätte er 350 km/h erreicht? b) Welche Strecke braucht er dafür? c) Aus 350 km/h kommt er auf 3500 m zum Stillstand: Wie groß sind Bremsbeschleunigung und Bremszeit?
 
-| Nr. | Lösungsweg | Ergebnis |
-|---|---|---|
-| 1 | $\omega = \frac{v}{r}$, $f = \frac{\omega}{2\pi}$, $n = f \cdot 60$ | 250 rad/s; 39,79 Hz; 2387 U/min |
-| 2 | $f = \frac{n}{60}$, $\omega = 2\pi f$, $v = \omega r$, mal 3,6 | 33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h) |
-| 3 | $\omega = 2\pi f$, $\varphi = \omega \cdot t$ mit $t = 0{,}001$ s, $s = \varphi \cdot r$ | 2,51 rad; 0,25 m |
-| 4 | a) $\omega_2 = \omega_1 + \alpha t$; b) $\varphi = \frac{\omega_2^2 - \omega_1^2}{2\alpha}$, $N = \frac{\varphi}{2\pi}$ | a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen |
-| 5 | $\omega_1 = 2\pi \cdot 10$; a) $\varphi = \frac{1}{2} \omega_1 t$, $N = \frac{\varphi}{2\pi}$; b) $s = \varphi \cdot r$; c) $v = \omega_1 \cdot r$ | a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s |
-| 6 | $\omega = 2\pi \cdot 2$, $v = \omega r$ | 10,05 m/s |
-| 7 | $f = \frac{5}{2}$ Hz, $\omega = 5\pi$, $v = \omega r$ | 11,0 m/s |
-| 8 | $\omega = \frac{v}{r}$ mit $r = 0{,}3$ m, $f$, $n$ | 18,52 rad/s; 2,95 Hz; 176,8 U/min |
-| 9 | $T = 3600$ s, $r = \frac{v \cdot T}{2\pi}$ | 0,86 m |
-| 10 | wie Nr. 8 mit $r = 0{,}3555$ m | 19,53 rad/s; 3,11 Hz; 186,5 U/min |
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $t = \frac{v_2}{a}$; b) $s = \frac{v_2^2}{2a}$; c) $a = \frac{-v_1^2}{2s}$, $t = \frac{-v_1}{a}$
+
+Ergebnis: a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s
 
 </details>
 
-<details>
-<summary>Übungsblatt „Würfe“ (10 Aufgaben)</summary>
+**Aufgabe B5:** Ein PKW fährt 80 km/h. 65 m voraus taucht ein Hindernis auf. Nach 0,8 s Reaktionszeit bremst der Fahrer mit −6 m/s². Kommt er rechtzeitig zum Stehen?
 
-| Nr. | Lösungsweg | Ergebnis |
-|---|---|---|
-| 1 | $t_u = \frac{v_0}{g}$, $h_{max} = \frac{v_0^2}{2g}$, $t_F = 2 t_u$ | 1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten |
-| 2 | a) $t = \frac{h}{v_0}$, Höhe $v_0 t - \frac{1}{2} g t^2$; b) Flugzeit $\frac{2 v_0}{g}$ minus Fallzeit $\sqrt{\frac{2h}{g}}$ | a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 s |
-| 3 | $t = \sqrt{\frac{2h}{g}}$, $v_x = \frac{s_x}{t}$, $v_y = g t$, Pythagoras | 10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s |
-| 4 | $t = \frac{s_x}{v_x}$, $s_y = \frac{1}{2} g t^2$ | 0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit) |
-| 5 | a) und b) $v_0 = \sqrt{2 g h_{max}}$ mit 4,5 m bzw. 6,5 m; c) Flugzeit minus Fallzeit | a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s |
-| 6 | $v_0 = \sqrt{2 g h_{max}}$ | 49,52 m/s |
-| 7 | $t = \sqrt{\frac{2h}{g}}$, $s_x = v_x \cdot t$ mit $v_x = 50$ m/s | 3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m) |
-| 8 | $t = \frac{s_x}{v_x}$, $h = \frac{1}{2} g t^2$, $v_y = g t$, Pythagoras | 2 s; 19,62 m; 28,02 m/s |
-| 9 | a) $t = \sqrt{\frac{2 \cdot 1{,}7}{g}}$, $s_x = 100 \cdot t$; b) $t = \frac{s_x}{100}$, $s_y = \frac{1}{2} g t^2$ | a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zielen |
-| 10 | $t = \frac{5}{120/3{,}6}$, $s_y = \frac{1}{2} g t^2$ | 0,15 s; 11 cm Fall bei nur 5 cm Höhenunterschied: Er schafft es nicht |
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: Reaktionsweg $v \cdot t_R$ plus Bremsweg $\frac{-v^2}{2a}$
+
+Ergebnis: 17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht
+
+</details>
+
+**Aufgabe B6:** Ein Körper bewegt sich 5 s lang mit 8 m/s, wird dann in 3 s auf 5 m/s langsamer, behält das 12 s lang bei und bremst schließlich in 4 s bis zum Stillstand. Gesucht: die gesamte Strecke.
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: vier Abschnitte, Wege addieren
+
+Ergebnis: 40 + 19,5 + 60 + 10 = 129,5 m
+
+</details>
+
+**Aufgabe B7:** Welche Geschwindigkeit erreicht ein Körper, der aus dem Stand 12 s lang mit 2,5 m/s² beschleunigt wird?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $v_2 = a \cdot t$
+
+Ergebnis: 30 m/s
+
+</details>
+
+**Aufgabe B8:** Welche Beschleunigung ist nötig, um aus dem Stand in 10 s auf 100 km/h zu kommen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $a = \frac{v_2}{t}$
+
+Ergebnis: 2,78 m/s²
+
+</details>
+
+**Aufgabe B9:** Ein Auto bremst mit 3,5 m/s² von 80 km/h bis zum Stillstand. Wie lange dauert das?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \frac{v_2 - v_1}{a}$ mit $a = -3{,}5$
+
+Ergebnis: 6,35 s
+
+</details>
+
+**Aufgabe B10:** Ein Motorrad beschleunigt mit 4 m/s². Wie lange braucht es von 40 km/h auf 100 km/h?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \frac{v_2 - v_1}{a}$
+
+Ergebnis: 4,17 s
+
+</details>
+
+**Aufgabe B11:** Ein Radfahrer fährt 40 s lang mit 18 km/h, beschleunigt dann in 20 s auf 28,8 km/h, hält das eine Minute lang und bremst in 40 s bis zum Stillstand. a) Welche Strecke legt er beim Beschleunigen zurück? b) Wie groß ist die Bremsbeschleunigung? c) Wie lang ist die gesamte Strecke?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: Abschnitte: 200 m, 130 m, 480 m, 160 m; $a = \frac{0 - 8}{40}$
+
+Ergebnis: a) 130 m; b) −0,2 m/s²; c) 970 m
+
+</details>
+
+**Aufgabe B12:** Ein Auto fährt aus dem Stand gleichmäßig an und hat nach 5 s 50 km/h. Nach weiteren 8 s hat es 100 km/h, dann bleibt die Geschwindigkeit 7 s lang gleich. a) Beschleunigung in beiden Phasen? b) Gesamter Weg? (Dieselbe Aufgabe wie Beispiel 4.5.)
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: wie Beispiel 4.5 im Skriptum
+
+Ergebnis: 2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m
+
+</details>
+
+**Aufgabe B13:** Ein Auto mit 54 km/h wird mit 5 m/s² abgebremst. a) Nach welcher Zeit hat es noch 30 km/h? b) Welchen Weg legt es dabei zurück?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $t = \frac{v_2 - v_1}{a}$; b) $s = \frac{v_2^2 - v_1^2}{2a}$
+
+Ergebnis: a) 1,33 s; b) 15,56 m
+
+</details>
+
+**Aufgabe B14:** Zwei Radfahrer starten gleichzeitig am selben Ort, der eine mit 0,6 m/s², der andere mit 0,8 m/s². Wie weit sind sie nach 3,5 s auseinander?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: für beide $s = \frac{1}{2} a t^2$, dann Differenz
+
+Ergebnis: 4,90 m − 3,68 m = 1,22 m
+
+</details>
+
+**Aufgabe B15:** Ein Flugzeug hebt bei 180 km/h ab, die Startbahn ist 900 m lang. Gesucht: die mittlere Beschleunigung und die Zeit bis zum Abheben.
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $a = \frac{v_2^2}{2s}$, dann $t = \frac{v_2}{a}$
+
+Ergebnis: 1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s)
+
+</details>
+
+### Übungsblatt „Freier Fall“ (6 Aufgaben)
+
+**Aufgabe F1:** Für eine Crash-Vorführung wird ein Auto 10 m hochgezogen und fallen gelassen. Mit welcher Geschwindigkeit in km/h müsste es gegen eine Wand fahren, damit der Aufprall gleich stark ist?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $v = \sqrt{2 g h}$, mal 3,6
+
+Ergebnis: 14,01 m/s = 50,4 km/h
+
+</details>
+
+**Aufgabe F2:** Ein Stein fällt von einem Turm und schlägt nach 4 s unten auf. a) Wie hoch ist der Turm? b) Wie schnell ist der Stein beim Aufprall? c) Nach welcher Zeit hat er die halbe Höhe durchfallen? d) Wie lange braucht er für die letzten 20 m? e) Nach welcher Zeit hört man oben den Aufschlag (Schallgeschwindigkeit 320 m/s)?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $h = \frac{1}{2} g t^2$; b) $v = g t$; c) $t = \sqrt{\frac{2 \cdot h/2}{g}}$; d) $4\ \text{s} - \sqrt{\frac{2 (h - 20)}{g}}$; e) $4\ \text{s} + \frac{h}{320}$
+
+Ergebnis: a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s
+
+</details>
+
+**Aufgabe F3:** Ein PKW prallt mit 110 km/h auf ein Hindernis. Aus welcher Höhe müsste ein Körper fallen, um dieselbe Geschwindigkeit zu erreichen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $h = \frac{v^2}{2g}$ mit $v$ in m/s
+
+Ergebnis: 47,59 m
+
+</details>
+
+**Aufgabe F4:** Welche Strecke legt ein frei fallender Körper in der neunten Sekunde zurück?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $\frac{1}{2} g (9^2 - 8^2)$
+
+Ergebnis: 83,39 m
+
+</details>
+
+**Aufgabe F5:** Ein Stein fällt in einen Brunnen und trifft nach 3,4 s auf dem Wasser auf. Wie tief ist der Brunnen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $h = \frac{1}{2} g t^2$
+
+Ergebnis: 56,70 m
+
+</details>
+
+**Aufgabe F6:** Von zwei Plattformen eines Turms in 57,33 m und 115,73 m Höhe soll je ein Körper fallen. In welchem zeitlichen Abstand muss man sie loslassen, damit beide gleichzeitig unten ankommen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: Unterschied der Fallzeiten
+
+Ergebnis: 4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher losgelassen werden
+
+</details>
+
+### Übungsblatt „Überlagerung von Bewegungen“ (3 Aufgaben)
+
+**Aufgabe Ü1:** Ein Ruderboot quert einen 200 m breiten Fluss, der mit 1,2 m/s strömt. Es steuert senkrecht zur Strömung und landet 120 m flussabwärts. a) Fahrzeit? b) Geschwindigkeit des Boots gegenüber dem Wasser? c) Geschwindigkeit in ruhendem Wasser? d) Geschwindigkeit gegenüber dem Ufer?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $t = \frac{\text{Abdrift}}{v_{Fluss}}$; b) und c) $v_{Boot} = \frac{\text{Flussbreite}}{t}$; d) Pythagoras
+
+Ergebnis: a) 100 s; b) und c) 2 m/s; d) 2,33 m/s
+
+</details>
+
+**Aufgabe Ü2:** Ein Flugzeug braucht für 2 km bei Gegenwind 20 s und bei Rückenwind 15 s. Gesucht: Eigengeschwindigkeit des Flugzeugs und Windgeschwindigkeit.
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: zwei Gleichungen addieren: $v_F = \frac{s}{2 t_G} + \frac{s}{2 t_R}$, dann $v_W = \frac{s}{t_R} - v_F$
+
+Ergebnis: 116,7 m/s und 16,7 m/s
+
+</details>
+
+**Aufgabe Ü3:** Ein Fluss strömt mit 2 m/s. Ein Boot mit 5 m/s Eigengeschwindigkeit will genau gegenüber anlegen und steuert deshalb gegen die Strömung. Wie groß ist seine resultierende Geschwindigkeit?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: Boot hält gegen die Strömung: $v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2}$
+
+Ergebnis: 4,58 m/s
+
+</details>
+
+### Übungsblatt „Drehbewegung“ (10 Aufgaben)
+
+**Aufgabe D1:** Der Rand eines Turbinenläufers (Radius 0,9 m) darf höchstens 225 m/s schnell sein. Wie groß darf die Drehzahl höchstens sein?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $\omega = \frac{v}{r}$, $f = \frac{\omega}{2\pi}$, $n = f \cdot 60$
+
+Ergebnis: 250 rad/s; 39,79 Hz; 2387 U/min
+
+</details>
+
+**Aufgabe D2:** Eine Festplatte dreht mit 7200 U/min. Wie groß ist die Bahngeschwindigkeit in km/h in 4,5 cm Abstand von der Mitte?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $f = \frac{n}{60}$, $\omega = 2\pi f$, $v = \omega r$, mal 3,6
+
+Ergebnis: 33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h)
+
+</details>
+
+**Aufgabe D3:** Eine Zentrifuge dreht mit 23 940 U/min, der Radius beträgt 10 cm. Welchen Weg legt ein Teilchen am Rand in einer Millisekunde zurück?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $\omega = 2\pi f$, $\varphi = \omega \cdot t$ mit $t = 0{,}001$ s, $s = \varphi \cdot r$
+
+Ergebnis: 2,51 rad; 0,25 m
+
+</details>
+
+**Aufgabe D4:** Ein Rad dreht sich mit 4 rad/s und wird dann 5 s lang mit 2 rad/s² beschleunigt. a) Winkelgeschwindigkeit danach? b) Wie viele Umdrehungen macht es in diesen 5 s?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $\omega_2 = \omega_1 + \alpha t$; b) $\varphi = \frac{\omega_2^2 - \omega_1^2}{2\alpha}$, $N = \frac{\varphi}{2\pi}$
+
+Ergebnis: a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen
+
+</details>
+
+**Aufgabe D5:** Ein Autorad dreht sich mit 10 U/s und wird in 30 s gleichmäßig bis zum Stillstand gebremst. a) Wie viele Umdrehungen macht es noch? b) Wie lang ist der Anhalteweg bei 30 cm Radius? c) Wie schnell war das Auto am Anfang?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $\omega_1 = 2\pi \cdot 10$; a) $\varphi = \frac{1}{2} \omega_1 t$, $N = \frac{\varphi}{2\pi}$; b) $s = \varphi \cdot r$; c) $v = \omega_1 \cdot r$
+
+Ergebnis: a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s
+
+</details>
+
+**Aufgabe D6:** Eine Kugel wird an einer 80 cm langen Schnur im Kreis geschleudert und macht zwei Umdrehungen pro Sekunde. Wie groß ist ihre Bahngeschwindigkeit?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $\omega = 2\pi \cdot 2$, $v = \omega r$
+
+Ergebnis: 10,05 m/s
+
+</details>
+
+**Aufgabe D7:** Eine Kugel an einer 70 cm langen Schnur macht 5 Umläufe in 2 s. Wie groß ist ihre Bahngeschwindigkeit?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $f = \frac{5}{2}$ Hz, $\omega = 5\pi$, $v = \omega r$
+
+Ergebnis: 11,0 m/s
+
+</details>
+
+**Aufgabe D8:** Wie viele Umdrehungen pro Minute macht ein Fahrradreifen mit 60 cm Durchmesser bei 20 km/h?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $\omega = \frac{v}{r}$ mit $r = 0{,}3$ m, $f$, $n$
+
+Ergebnis: 18,52 rad/s; 2,95 Hz; 176,8 U/min
+
+</details>
+
+**Aufgabe D9:** Die Spitze des Minutenzeigers einer Turmuhr bewegt sich mit 1,5 mm/s. Wie lang ist der Zeiger?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $T = 3600$ s, $r = \frac{v \cdot T}{2\pi}$
+
+Ergebnis: 0,86 m
+
+</details>
+
+**Aufgabe D10:** Wie viele Umdrehungen pro Minute macht ein Fahrradrad mit 711 mm Durchmesser (28 Zoll) bei 25 km/h?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: wie Nr. 8 mit $r = 0{,}3555$ m
+
+Ergebnis: 19,53 rad/s; 3,11 Hz; 186,5 U/min
+
+</details>
+
+### Übungsblatt „Würfe“ (10 Aufgaben)
+
+**Aufgabe W1:** Ein Körper wird mit 18 m/s senkrecht nach oben geworfen (ohne Luftwiderstand). Gesucht: Steigzeit, Wurfhöhe, gesamte Wurfzeit und Auftreffgeschwindigkeit.
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t_u = \frac{v_0}{g}$, $h_{max} = \frac{v_0^2}{2g}$, $t_F = 2 t_u$
+
+Ergebnis: 1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten
+
+</details>
+
+**Aufgabe W2:** Ein Stein fällt aus 8 m Höhe. Gleichzeitig wird von unten ein zweiter Stein mit 13 m/s senkrecht hochgeworfen. a) Wann und in welcher Höhe begegnen sie einander? b) In welchem zeitlichen Abstand treffen sie am Boden auf?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $t = \frac{h}{v_0}$, Höhe $v_0 t - \frac{1}{2} g t^2$; b) Flugzeit $\frac{2 v_0}{g}$ minus Fallzeit $\sqrt{\frac{2h}{g}}$
+
+Ergebnis: a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 s
+
+</details>
+
+**Aufgabe W3:** Ein Flugzeug fliegt waagrecht in 500 m Höhe und wirft genau über dem Ziel einen Sack ab. Er schlägt 1,0 km hinter dem Ziel auf. Wie schnell war das Flugzeug, und wie schnell ist der Sack beim Auftreffen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \sqrt{\frac{2h}{g}}$, $v_x = \frac{s_x}{t}$, $v_y = g t$, Pythagoras
+
+Ergebnis: 10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s
+
+</details>
+
+**Aufgabe W4:** Ein Geschoss verlässt einen waagrecht gehaltenen Lauf mit 240 m/s. Die Zielscheibe ist 40 m entfernt. Wie weit über dem Zentrum muss abgefeuert werden, damit es das Zentrum trifft?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \frac{s_x}{v_x}$, $s_y = \frac{1}{2} g t^2$
+
+Ergebnis: 0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit)
+
+</details>
+
+**Aufgabe W5:** Ein Ball hängt 6,5 m hoch in einem Baum. Kinder werfen einen zweiten Ball senkrecht hoch. a) Wie groß war die Abwurfgeschwindigkeit, wenn der Ball 2 m unter dem ersten umkehrt? b) Welche Abwurfgeschwindigkeit braucht es, um den ersten zu treffen? c) Der Ball im Baum fällt von selbst herunter; im selben Moment wird der andere mit 12,8 m/s hochgeworfen. In welchem zeitlichen Abstand treffen die beiden am Boden auf?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) und b) $v_0 = \sqrt{2 g h_{max}}$ mit 4,5 m bzw. 6,5 m; c) Flugzeit minus Fallzeit
+
+Ergebnis: a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s
+
+</details>
+
+**Aufgabe W6:** Eine Wasserfontäne soll 125 m hoch steigen. Mit welcher Geschwindigkeit muss das Wasser aus der Düse kommen (ohne Reibung)?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $v_0 = \sqrt{2 g h_{max}}$
+
+Ergebnis: 49,52 m/s
+
+</details>
+
+**Aufgabe W7:** Ein Flugzeug fliegt in 50 m Höhe mit 180 km/h und soll einen Sack punktgenau abwerfen. Wie weit vor dem Ziel muss es ihn fallen lassen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \sqrt{\frac{2h}{g}}$, $s_x = v_x \cdot t$ mit $v_x = 50$ m/s
+
+Ergebnis: 3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m)
+
+</details>
+
+**Aufgabe W8:** Ein Stein wird aus der Höhe h mit 20 m/s waagrecht abgeworfen und fliegt 40 m weit. a) Wie groß sind Abwurfhöhe und Flugzeit? b) Mit welcher Geschwindigkeit trifft er auf?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \frac{s_x}{v_x}$, $h = \frac{1}{2} g t^2$, $v_y = g t$, Pythagoras
+
+Ergebnis: 2 s; 19,62 m; 28,02 m/s
+
+</details>
+
+**Aufgabe W9:** Ein Pfeil fliegt mit 100 m/s. a) Wie weit kommt er, wenn er aus 1,70 m Höhe waagrecht abgeschossen wird? b) Wie tief würde er auf 70 m und auf 90 m Entfernung unter die Abschusshöhe fallen, und was folgt daraus für das Zielen?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: a) $t = \sqrt{\frac{2 \cdot 1{,}7}{g}}$, $s_x = 100 \cdot t$; b) $t = \frac{s_x}{100}$, $s_y = \frac{1}{2} g t^2$
+
+Ergebnis: a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zielen
+
+</details>
+
+**Aufgabe W10:** Ein Motorradfahrer will mit 120 km/h über eine 5 m breite Lücke in einer Brücke springen. Die Landestelle liegt 5 cm tiefer als der waagrechte Absprung. Schafft er es?
+
+<details>
+<summary>Lösung</summary>
+
+Lösungsweg: $t = \frac{5}{120/3{,}6}$, $s_y = \frac{1}{2} g t^2$
+
+Ergebnis: 0,15 s; 11 cm Fall bei nur 5 cm Höhenunterschied: Er schafft es nicht
 
 </details>
 

@@ -21,7 +21,29 @@
   sub a { font-size: .8rem; color: #777; text-decoration: none; }
   sub a::before { content: "\1F4F7\00A0"; }
   mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+  html { scroll-padding-top: .6rem; }
+  body { overflow-wrap: break-word; }
+  mjx-container { max-width: 100%; }
+  .formelzeile { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 0 2.2em; }
+  .formelzeile > span { max-width: 100%; }
+  .formelzeile mjx-container[display="true"] { margin: .55em 0 !important; }
+  .inhalt-knopf { position: fixed; right: .8rem; bottom: .8rem; z-index: 5; padding: .6rem 1rem; border-radius: 2rem; background: #1f5fbf;
+                  color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 2px 8px rgba(0, 0, 0, .3); }
+  /* Handy: schmale Ränder, kleinere Überschriften, breite Tabellen und Formeln lassen sich seitlich wischen */
+  @media (max-width: 720px) {
+    body { font-size: 16px; line-height: 1.55; margin: 1rem auto 4.5rem; padding: 0 .85rem; hyphens: auto; }
+    h1 { font-size: 1.45rem; margin-top: 2.6rem; } h2 { font-size: 1.2rem; margin-top: 2rem; } h3 { font-size: 1.05rem; }
+    table { font-size: .93rem; -webkit-overflow-scrolling: touch; }
+    th, td { padding: .3rem .5rem; }
+    blockquote { padding: .35rem .7rem; }
+    details { padding: .2rem .7rem; }
+    summary { padding: .55rem 0; }
+    ul, ol { padding-left: 1.3rem; }
+    body > ul:first-of-type a { display: block; padding: .3rem 0; }
+    mjx-container[display="true"] { font-size: 95%; margin: .7em 0 !important; }
+  }
   @media print {
+    .inhalt-knopf { display: none; }
     body { font-size: 11pt; max-width: none; margin: 0; }
     h1 { break-before: page; } body > h1:first-child { break-before: auto; }
     h2, h3 { break-after: avoid; } blockquote, table, img { break-inside: avoid; }
@@ -164,7 +186,7 @@ vollständig beschrieben, z. B. \(\vec v\), \(\vec p\) (Impuls). Vektorielle Gr�
 </ul>
 <p>Der absolute Fehler ist die Differenz zwischen Ist- und Sollwert einer Messung. Sehr oft ist nur der Betrag von
 Interesse:</p>
-<p>\[\boxed{\Delta x = |x - x_0|} \qquad \Delta x\ \text{… absoluter Fehler}\]</p>
+<p><span class="formelzeile"><span>\[\boxed{\Delta x = |x - x_0|}\]</span><span>\[\Delta x\ \text{… absoluter Fehler}\]</span></span></p>
 <ul>
 <li>relativer Fehler: \(\dfrac{\Delta x}{x_0}\)</li>
 <li>prozentueller Fehler: \(\dfrac{\Delta x}{x_0} \cdot 100\)</li>
@@ -186,12 +208,12 @@ positiven bzw. negativen Vorzeichen und setzt vor die Einheit Vorsätze (Abkürz
 <p>\[0{,}000\,04\ \text{A} = 4 \cdot 10^{-5}\ \text{A} = 4 \cdot 10^{1} \cdot 10^{-1} \cdot 10^{-5}\ \text{A} = 40 \cdot 10^{-6}\ \text{A} = 40\ \text{µA}\]</p>
 <p><strong>Umrechnung km/h ↔ m/s</strong></p>
 <p>\[1\ \frac{\text{km}}{\text{h}} = \frac{10^{3}\ \text{m}}{3600\ \text{s}} = \frac{10^{3}\ \text{m}}{3{,}6 \cdot 10^{3}\ \text{s}} = \frac{1}{3{,}6}\ \frac{\text{m}}{\text{s}}\]</p>
-<p>\[x\ \frac{\text{km}}{\text{h}} = \frac{x}{3{,}6}\ \frac{\text{m}}{\text{s}} \qquad\qquad x\ \frac{\text{m}}{\text{s}} = x \cdot 3{,}6\ \frac{\text{km}}{\text{h}}\]</p>
+<p><span class="formelzeile"><span>\[x\ \frac{\text{km}}{\text{h}} = \frac{x}{3{,}6}\ \frac{\text{m}}{\text{s}}\]</span><span>\[x\ \frac{\text{m}}{\text{s}} = x \cdot 3{,}6\ \frac{\text{km}}{\text{h}}\]</span></span></p>
 <blockquote>
 <p><strong>Merkregel:</strong> \(v\thinspace [\text{km/h}] \xrightarrow{\ :3{,}6\ } v\thinspace [\text{m/s}]\) und \(v\thinspace [\text{m/s}] \xrightarrow{\ \cdot 3{,}6\ } v\thinspace [\text{km/h}]\)</p>
 </blockquote>
 <p><sub>Heft Seite 5</sub></p>
-<p>\[36\ \text{km/h} \xrightarrow{\ :3{,}6\ } 10\ \text{m/s} \qquad\qquad 15\ \text{m/s} \xrightarrow{\ \cdot 3{,}6\ } 54\ \text{km/h}\]</p>
+<p><span class="formelzeile"><span>\[36\ \text{km/h} \xrightarrow{\ :3{,}6\ } 10\ \text{m/s}\]</span><span>\[15\ \text{m/s} \xrightarrow{\ \cdot 3{,}6\ } 54\ \text{km/h}\]</span></span></p>
 <h2 id="16-abgeleitete-größen-beispiele">1.6 Abgeleitete Größen – Beispiele</h2>
 <p><strong>Definition der mittleren Geschwindigkeit</strong></p>
 <p>\[\text{mittlere Geschwindigkeit} = \frac{\text{zurückgelegter Weg}}{\text{benötigte Zeit}}\]</p>
@@ -202,11 +224,11 @@ positiven bzw. negativen Vorzeichen und setzt vor die Einheit Vorsätze (Abkürz
 <li>\(\Delta\) (Delta) steht mathematisch für eine Differenz</li>
 </ul>
 <p>Kommentar: Mit \(s_1 = 0\) und \(t_1 = 0\) (also \(t_2 = t\), \(s_2 = s\)):</p>
-<p>\[\bar v = \frac{s_2 - 0}{t_2 - 0} = \frac{s_2}{t_2} = \frac{s}{t} \qquad\Rightarrow\qquad \bar v \mathrel{\widehat{=}} \frac{s}{t}\]</p>
+<p><span class="formelzeile"><span>\[\bar v = \frac{s_2 - 0}{t_2 - 0} = \frac{s_2}{t_2} = \frac{s}{t}\]</span><span>\[\Rightarrow\]</span><span>\[\bar v \mathrel{\widehat{=}} \frac{s}{t}\]</span></span></p>
 <p>\[[\bar v] = \frac{[\Delta s]}{[\Delta t]} = \frac{\text{m}}{\text{s}}\]</p>
 <p><strong>Definition der mittleren Beschleunigung</strong></p>
 <p>\[\text{mittlere Beschleunigung} = \frac{\text{Geschwindigkeitsveränderung}}{\text{benötigte Zeit}}\]</p>
-<p>\[\bar a = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1} \qquad\qquad \bar a \mathrel{\widehat{=}} \frac{\Delta v}{t}\]</p>
+<p><span class="formelzeile"><span>\[\bar a = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1}\]</span><span>\[\bar a \mathrel{\widehat{=}} \frac{\Delta v}{t}\]</span></span></p>
 <ul>
 <li>\(\Delta v\) … Geschwindigkeitsänderung</li>
 <li>\(\Delta t\) … Zeitdauer</li>
@@ -219,31 +241,31 @@ positiven bzw. negativen Vorzeichen und setzt vor die Einheit Vorsätze (Abkürz
 <p><sub>Heft Seite 6</sub></p>
 <h2 id="17-beispiele-für-weitere-abgeleitete-größen">1.7 Beispiele für weitere abgeleitete Größen</h2>
 <p><strong>Kraft \(F\)</strong></p>
-<p>\[F = m \cdot a \qquad [F] = [m \cdot a] = [m] \cdot [a] = \text{kg} \cdot \frac{\text{m}}{\text{s}^2} = \text{Newton (N)}\]</p>
+<p><span class="formelzeile"><span>\[F = m \cdot a\]</span><span>\[[F] = [m \cdot a] = [m] \cdot [a] = \text{kg} \cdot \frac{\text{m}}{\text{s}^2} = \text{Newton (N)}\]</span></span></p>
 <p>Für Größen, die häufig verwendet werden, hat man eigene Einheitennamen festgelegt.</p>
 <p><strong>Impuls \(p\)</strong></p>
-<p>\[p = m \cdot v \qquad [p] = [m \cdot v] = [m] \cdot [v] = \text{kg} \cdot \frac{\text{m}}{\text{s}} = \text{kg} \cdot \frac{\text{m}}{\text{s}^2} \cdot \text{s} = \text{N}\,\text{s}\]</p>
+<p><span class="formelzeile"><span>\[p = m \cdot v\]</span><span>\[[p] = [m \cdot v] = [m] \cdot [v] = \text{kg} \cdot \frac{\text{m}}{\text{s}} = \text{kg} \cdot \frac{\text{m}}{\text{s}^2} \cdot \text{s} = \text{N}\,\text{s}\]</span></span></p>
 <p><strong>Arbeit \(W\)</strong></p>
-<p>\[W = F \cdot s \qquad [W] = [F] \cdot [s] = \text{N}\,\text{m} = \text{Joule (J)}\]</p>
+<p><span class="formelzeile"><span>\[W = F \cdot s\]</span><span>\[[W] = [F] \cdot [s] = \text{N}\,\text{m} = \text{Joule (J)}\]</span></span></p>
 <p><strong>Kinetische Energie \(E_{kin}\)</strong></p>
-<p>\[E_{kin} = \frac{m \cdot v^2}{2} \qquad [E_{kin}] = \frac{[m] \cdot [v^2]}{[2]} = \frac{\text{kg} \cdot (\text{m/s})^2}{1} = \frac{\text{kg} \cdot \text{m}}{\text{s}^2} \cdot \text{m} = \text{N}\,\text{m} = \text{Joule (J)}\]</p>
+<p><span class="formelzeile"><span>\[E_{kin} = \frac{m \cdot v^2}{2}\]</span><span>\[[E_{kin}] = \frac{[m] \cdot [v^2]}{[2]} = \frac{\text{kg} \cdot (\text{m/s})^2}{1} = \frac{\text{kg} \cdot \text{m}}{\text{s}^2} \cdot \text{m} = \text{N}\,\text{m} = \text{Joule (J)}\]</span></span></p>
 <blockquote>
 <p><strong>Bemerkung:</strong> Energie und Arbeit besitzen dieselbe Einheit.</p>
 </blockquote>
 <p><strong>Druck \(p\)</strong></p>
-<p>\[p = \frac{F}{A} \qquad [p] = \frac{[F]}{[A]} = \frac{\text{N}}{\text{m}^2} = \text{Pascal (Pa)} \qquad\qquad 10^{5}\ \text{Pa} = 1\ \text{bar}\]</p>
+<p><span class="formelzeile"><span>\[p = \frac{F}{A}\]</span><span>\[[p] = \frac{[F]}{[A]} = \frac{\text{N}}{\text{m}^2} = \text{Pascal (Pa)}\]</span><span>\[10^{5}\ \text{Pa} = 1\ \text{bar}\]</span></span></p>
 <p><strong>Beispiel 1.2:</strong> Ein Elefant wiegt 2000 kg, ein Fuß hat ca. eine Standfläche von 20 × 20 Zentimeter. Eine Frau wiegt 50 kg.
 Ein Stöckelschuh hat eine Standfläche von (vorne 4 × 4 Zentimeter, hinten 1 cm²)</p>
 <p><sub>Heft Seite 7</sub></p>
 <p>\(= 17\ \text{cm}^2\).</p>
-<p>\[p = \frac{F}{A} \mathrel{\widehat{=}} \frac{F_g}{A} \qquad F_g = m \cdot g \qquad g \approx 10\ \text{m/s}^2\]</p>
+<p><span class="formelzeile"><span>\[p = \frac{F}{A} \mathrel{\widehat{=}} \frac{F_g}{A}\]</span><span>\[F_g = m \cdot g\]</span><span>\[g \approx 10\ \text{m/s}^2\]</span></span></p>
 <p>\(F_g\) … Gewichtskraft</p>
 <p>① Elefant (\(20 \cdot 20 = 400\ \text{cm}^2 = 400 \cdot 10^{-4}\ \text{m}^2\) je Fuß, 4 Füße):</p>
 <p>\[p = \frac{m \cdot g}{A} = \frac{2000 \cdot 10}{400 \cdot 10^{-4} \cdot 4} = 125\,000\ \text{Pa} = 1{,}25\ \text{bar}\]</p>
 <p>② Frau:</p>
 <p>\[p = \frac{m \cdot g}{A} = \frac{50 \cdot 10}{17 \cdot 10^{-4} \cdot 2} = 147\,058{,}8235\ \text{Pa} \approx 1{,}47\ \text{bar}\]</p>
 <p><strong>Dichte \(\rho\)</strong></p>
-<p>\[\rho = \frac{m}{V} \qquad [\rho] = \frac{[m]}{[V]} = \frac{\text{kg}}{\text{m}^3}\]</p>
+<p><span class="formelzeile"><span>\[\rho = \frac{m}{V}\]</span><span>\[[\rho] = \frac{[m]}{[V]} = \frac{\text{kg}}{\text{m}^3}\]</span></span></p>
 <p>Um den Zusammenhang zwischen der Masse und dem Raum, den ein Körper einnimmt, zu erhalten, wird die Größe der Dichte
 definiert.</p>
 <p><strong>Beispiel 1.3 (Schnee auf einem Dach):</strong></p>
@@ -256,7 +278,7 @@ definiert.</p>
 <li>\(\rho = 0{,}2\ \dfrac{\text{kg}}{\text{dm}^3} = 200\ \dfrac{\text{kg}}{\text{m}^3}\)</li>
 <li>\(m_s\) … Schneemasse, \(m_s = ?\)</li>
 </ul>
-<p>\[\rho = \frac{m}{V} \qquad V = \frac{m}{\rho} \qquad m = \rho \cdot V \quad \text{mit } V = l \cdot b \cdot h \cdot 2\]</p>
+<p><span class="formelzeile"><span>\[\rho = \frac{m}{V}\]</span><span>\[V = \frac{m}{\rho}\]</span><span>\[m = \rho \cdot V \quad \text{mit } V = l \cdot b \cdot h \cdot 2\]</span></span></p>
 <p>\[m = \rho \cdot l \cdot b \cdot h \cdot 2 = 200 \cdot 12{,}8 \cdot 7{,}2 \cdot 0{,}25 \cdot 2 \;\nearrow\]</p>
 <blockquote>
 <p><strong>Lücke:</strong> Die Rechnung wird im Heft auf einer Seite fortgesetzt, die nicht fotografiert ist (siehe
@@ -353,7 +375,7 @@ als gewichteter Mittelwert zu:</p>
 <p>Herleitung aus dem Massenmittelpunkt mit \(m = \rho \cdot V\) und \(V = A \cdot d\) (\(A\) … Fläche, \(d\) … Dicke); \(\rho\) und
 \(d\) kürzen sich:</p>
 <p>\[x_{Mm} = \frac{m_1 \cdot x_1 + m_2 \cdot x_2}{m_1 + m_2} = \frac{\rho \cdot V_1 \cdot x_1 + \rho \cdot V_2 \cdot x_2}{\rho \cdot V_1 + \rho \cdot V_2} = \frac{\rho \cdot A_1 \cdot d \cdot x_1 + \rho \cdot A_2 \cdot d \cdot x_2}{\rho \cdot A_1 \cdot d + \rho \cdot A_2 \cdot d}\]</p>
-<p>\[x_{Mm} = \frac{A_1 \cdot x_1 + A_2 \cdot x_2}{A_1 + A_2} \qquad y_{Mm} = \frac{A_1 \cdot y_{1s} + A_2 \cdot y_{2s}}{A_1 + A_2} \qquad z_{Mm} = \frac{d}{2}\]</p>
+<p><span class="formelzeile"><span>\[x_{Mm} = \frac{A_1 \cdot x_1 + A_2 \cdot x_2}{A_1 + A_2}\]</span><span>\[y_{Mm} = \frac{A_1 \cdot y_{1s} + A_2 \cdot y_{2s}}{A_1 + A_2}\]</span><span>\[z_{Mm} = \frac{d}{2}\]</span></span></p>
 <p><sub>Heft Seite 12</sub></p>
 <p><strong>Beispiel 2.4:</strong> Zusammengesetzte Fläche aus drei Rechtecken (Maße in mm)</p>
 <p><img alt="Zusammengesetzte Fläche mit Schwerpunkt" src="diagramme/flaechenschwerpunkt-1.svg" /></p>
@@ -407,7 +429,7 @@ als gewichteter Mittelwert zu:</p>
 <p><strong>Skizze:</strong> Rechteck \(A_1\) von (0 | 0) bis (100 | 20); daraus ist ein Quadrat \(A_2\) mit 15 mm Seitenlänge von
 (12,5 | 2,5) bis (27,5 | 17,5) herausgeschnitten (in der Skizze mit „A3“ beschriftet).</p>
 </blockquote>
-<p>\[x_{Mm} = \frac{A_1 \cdot x_{1s} - A_2 \cdot x_{2s}}{A_1 - A_2} \qquad y_{Mm} = \frac{A_1 \cdot y_{1s} - A_2 \cdot y_{2s}}{A_1 - A_2}\]</p>
+<p><span class="formelzeile"><span>\[x_{Mm} = \frac{A_1 \cdot x_{1s} - A_2 \cdot x_{2s}}{A_1 - A_2}\]</span><span>\[y_{Mm} = \frac{A_1 \cdot y_{1s} - A_2 \cdot y_{2s}}{A_1 - A_2}\]</span></span></p>
 <blockquote>
 <p><strong>Merke:</strong> Werden Flächen / Teile aus einem Objekt herausgeschnitten, so wird dies in der Schwerpunktformel
 entsprechend berücksichtigt!</p>
@@ -505,7 +527,7 @@ zurückgelegte Weg: \(\Delta s \mathrel{\widehat{=}} A\), \(\Delta s = v \cdot \
 <p>Der zurückgelegte Weg entspricht immer der Fläche unter der Kurve im v-t-Diagramm. Achte dabei auf den Maßstab.</p>
 <p><sub>Heft Seite 16</sub></p>
 <p><strong>s-t-Diagramm</strong></p>
-<p>\[v = \frac{s}{t} \;\rightarrow\; s = v \cdot t \qquad s = 5 \cdot t\]</p>
+<p><span class="formelzeile"><span>\[v = \frac{s}{t} \;\rightarrow\; s = v \cdot t\]</span><span>\[s = 5 \cdot t\]</span></span></p>
 <table>
 <thead>
 <tr>
@@ -537,10 +559,10 @@ zurückgelegte Weg: \(\Delta s \mathrel{\widehat{=}} A\), \(\Delta s = v \cdot \
 <p><strong>s-t-Diagramm:</strong> Gerade \(s(t)\) durch den Ursprung bis (3 s | 15 m), mit Steigungsdreieck zwischen \(t_1 = 1\) s und
 \(t_2 = 2{,}5\) s.</p>
 </blockquote>
-<p>\[\Delta s = s_2 - s_1 = 12{,}5 - 5 = 7{,}5\ \text{m} \qquad \Delta t = t_2 - t_1 = 2{,}5 - 1 = 1{,}5\ \text{s}\]</p>
+<p><span class="formelzeile"><span>\[\Delta s = s_2 - s_1 = 12{,}5 - 5 = 7{,}5\ \text{m}\]</span><span>\[\Delta t = t_2 - t_1 = 2{,}5 - 1 = 1{,}5\ \text{s}\]</span></span></p>
 <p>\[v = \frac{7{,}5\ \text{m}}{1{,}5\ \text{s}} = 5\ \text{m/s}\]</p>
 <p>\(k\) … Steigung:</p>
-<p>\[k = \frac{\Delta y}{\Delta x} \mathrel{\widehat{=}} \frac{\Delta s}{\Delta t} \mathrel{\widehat{=}} v \qquad \text{(Definition von } v\text{)}\]</p>
+<p><span class="formelzeile"><span>\[k = \frac{\Delta y}{\Delta x} \mathrel{\widehat{=}} \frac{\Delta s}{\Delta t} \mathrel{\widehat{=}} v\]</span><span>\[\text{(Definition von } v\text{)}\]</span></span></p>
 <blockquote>
 <p>⇒ <strong>Die Steigung</strong> der Kurve im <strong>s-t-Diagramm</strong> bei der <strong>gleichförmigen</strong> Bewegung <strong>entspricht der
 Geschwindigkeit.</strong></p>
@@ -556,8 +578,8 @@ Geschwindigkeit.</strong></p>
 <p><strong>Beispiel 3.2 – Fußgänger:</strong> Strecke 2 km in 25 min zurückgelegt.</p>
 <p>\[v = \frac{s}{t} = \frac{2 \cdot 1000\ \text{m}}{25 \cdot 60\ \text{s}} = 1{,}\dot{3}\ \text{m/s} \xrightarrow{\ \cdot 3{,}6\ } 4{,}8\ \text{km/h}\]</p>
 <p><strong>Beispiel 3.3 – Lichtjahr:</strong> Ein Lichtjahr ist jene Entfernung, die <strong>Licht</strong> in <strong>einem Jahr</strong> zurücklegt.</p>
-<p>\[c = 300\,000\ \text{km/s} \qquad v = \frac{s}{t} \;\rightarrow\; s = v \cdot t\]</p>
-<p>\[v = 300\,000\ \text{km/s} \qquad t = 1 \cdot 365 \cdot 24 \cdot 60 \cdot 60\ \text{s} \quad \text{(1 Jahr in Sekunden)}\]</p>
+<p><span class="formelzeile"><span>\[c = 300\,000\ \text{km/s}\]</span><span>\[v = \frac{s}{t} \;\rightarrow\; s = v \cdot t\]</span></span></p>
+<p><span class="formelzeile"><span>\[v = 300\,000\ \text{km/s}\]</span><span>\[t = 1 \cdot 365 \cdot 24 \cdot 60 \cdot 60\ \text{s} \quad \text{(1 Jahr in Sekunden)}\]</span></span></p>
 <p>\[s = 3 \cdot 10^{5} \cdot 365 \cdot 24 \cdot 60 \cdot 60 = 9{,}4608 \cdot 10^{12}\ \text{km} = 9{,}4608 \cdot 10^{15}\ \text{m}\]</p>
 <p>Einheitenkontrolle: \(s = v \cdot t = \dfrac{\text{km}}{\text{s}} \cdot \text{s} = \text{km}\)</p>
 <h2 id="32-durchschnittsgeschwindigkeit">3.2 Durchschnittsgeschwindigkeit</h2>
@@ -566,11 +588,11 @@ Geschwindigkeit.</strong></p>
 Durchschnittsgeschwindigkeit der gesamten Fahrt?</p>
 <p><sub>Heft Seite 18</sub></p>
 <p>a) Fahrzeit, mit \(v = \dfrac{s}{t}\):</p>
-<p>\[v_1 = \frac{s_1}{t_1} \qquad v_2 = \frac{s_2}{t_2}\]</p>
+<p><span class="formelzeile"><span>\[v_1 = \frac{s_1}{t_1}\]</span><span>\[v_2 = \frac{s_2}{t_2}\]</span></span></p>
 <p>\[t_{ges} = t_1 + t_2 = \frac{s_1}{v_1} + \frac{s_2}{v_2} = \frac{60}{30} + \frac{40}{80} = 2\ \text{h} + \frac{1}{2}\ \text{h} = 2\tfrac{1}{2}\ \text{h} = 150\ \text{min}\]</p>
 <p>b) Durchschnittsgeschwindigkeit:</p>
 <p>\[\boxed{\bar v = \frac{s_{ges}}{t_{ges}}}\]</p>
-<p>\[s_{ges} = s_1 + s_2 = 60 + 40 = 100\ \text{km} \qquad \bar v = \frac{100\ \text{km}}{2{,}5\ \text{h}} = 40\ \text{km/h}\]</p>
+<p><span class="formelzeile"><span>\[s_{ges} = s_1 + s_2 = 60 + 40 = 100\ \text{km}\]</span><span>\[\bar v = \frac{100\ \text{km}}{2{,}5\ \text{h}} = 40\ \text{km/h}\]</span></span></p>
 <p><img alt="v-t- und s-t-Diagramm der LKW-Fahrt" src="diagramme/lkw-durchschnitt.svg" /></p>
 <blockquote>
 <p><strong>v-t-Diagramm:</strong> Stufen – 30 km/h von 0 bis 2 h (Fläche \(s_1\)), dann 80 km/h von 2 bis 2,5 h (Fläche \(s_2\)).</p>
@@ -580,12 +602,12 @@ Steigung \(\bar v = \frac{100}{2{,}5} = 40\) km/h.</p>
 </blockquote>
 <p><strong>Beispiel 3.5:</strong> Ein Autofahrer fährt 10 min mit 80 km/h und dann 15 min mit 65 km/h. Wie groß ist der insgesamt
 zurückgelegte Weg, und wie groß ist die Durchschnittsgeschwindigkeit?</p>
-<p>\[t_1 = 10\ \text{min} = \frac{10}{60}\ \text{h} = \frac{1}{6}\ \text{h} \qquad v_1 = 80\ \text{km/h}\]</p>
-<p>\[t_2 = 15\ \text{min} = \frac{15}{60}\ \text{h} = \frac{1}{4}\ \text{h} \qquad v_2 = 65\ \text{km/h}\]</p>
+<p><span class="formelzeile"><span>\[t_1 = 10\ \text{min} = \frac{10}{60}\ \text{h} = \frac{1}{6}\ \text{h}\]</span><span>\[v_1 = 80\ \text{km/h}\]</span></span></p>
+<p><span class="formelzeile"><span>\[t_2 = 15\ \text{min} = \frac{15}{60}\ \text{h} = \frac{1}{4}\ \text{h}\]</span><span>\[v_2 = 65\ \text{km/h}\]</span></span></p>
 <p>\[t_{ges} = t_1 + t_2 = \frac{1}{6}\ \text{h} + \frac{1}{4}\ \text{h} = \frac{2}{12} + \frac{3}{12} = \frac{5}{12}\ \text{h}\]</p>
 <p>\[v_1 = \frac{s_1}{t_1} \;\rightarrow\; s_1 = v_1 \cdot t_1 = 80 \cdot \frac{2}{12} = \frac{160}{12}\ \text{km} \approx 13{,}33\ \text{km}\]</p>
 <p><em>(Im Heft endet die Rechnung hier. Ergänzt:)</em></p>
-<p>\[s_2 = v_2 \cdot t_2 = 65 \cdot \frac{1}{4} = 16{,}25\ \text{km} \qquad s_{ges} = s_1 + s_2 \approx 29{,}58\ \text{km}\]</p>
+<p><span class="formelzeile"><span>\[s_2 = v_2 \cdot t_2 = 65 \cdot \frac{1}{4} = 16{,}25\ \text{km}\]</span><span>\[s_{ges} = s_1 + s_2 \approx 29{,}58\ \text{km}\]</span></span></p>
 <p>\[\bar v = \frac{s_{ges}}{t_{ges}} = \frac{29{,}58\ \text{km}}{\frac{5}{12}\ \text{h}} = 71\ \text{km/h}\]</p>
 <p><sub>Heft Seite 19</sub></p>
 <h2 id="33-verfolgungsaufgabe">3.3 Verfolgungsaufgabe</h2>
@@ -627,7 +649,7 @@ holt das Auto den Radfahrer ein.</p>
 -35x &amp;= -25 &amp;&amp; |\ :(-35) \\
 x &amp;= \frac{25}{35} = \frac{5}{7} = 0{,}71428\ \text{h}
 \end{aligned}\]</p>
-<p>\[0{,}71428 \cdot 60 = 42{,}86\ \text{min} \qquad t_R = 42{,}86\ \text{min} \qquad t_A = 12{,}86\ \text{min}\]</p>
+<p><span class="formelzeile"><span>\[0{,}71428 \cdot 60 = 42{,}86\ \text{min}\]</span><span>\[t_R = 42{,}86\ \text{min}\]</span><span>\[t_A = 12{,}86\ \text{min}\]</span></span></p>
 <p>\[s_R = v_R \cdot t_R = 15 \cdot 0{,}71428 \approx 10{,}71\ \text{km}\]</p>
 <p>\[s_A = v_A \cdot t_A = 50 \cdot (0{,}71428 - 0{,}5) \approx 10{,}71\ \text{km}\]</p>
 <p>Das Auto erreicht den Radfahrer also rund 10,71 km vom Start, um ca. 8:43 Uhr. <em>(Uhrzeit ergänzt.)</em></p>
@@ -671,7 +693,7 @@ Schnittpunkt treffen sie einander.</p>
 240 &amp;= 120x \\
 x &amp;= 2\ \text{h}
 \end{aligned}\]</p>
-<p>\[s_K = 50 \cdot 2 = 100\ \text{km} \qquad s_E = 70 \cdot 2 = 140\ \text{km} \qquad s_K + s_E = 240\ \text{km}\]</p>
+<p><span class="formelzeile"><span>\[s_K = 50 \cdot 2 = 100\ \text{km}\]</span><span>\[s_E = 70 \cdot 2 = 140\ \text{km}\]</span><span>\[s_K + s_E = 240\ \text{km}\]</span></span></p>
 <p>Die Fahrzeuge treffen einander also um 16:00 Uhr, 100 km von a entfernt. <em>(Antwortsatz ergänzt.)</em></p>
 <p>Am Seitenende stehen drei angefangene Achsenkreuze (v-t mit Markierung 5 m/s, a-t, v-t mit 5 m/s bis 3 s) ohne
 weiteren Inhalt.</p>
@@ -680,7 +702,7 @@ weiteren Inhalt.</p>
 <p><sub>Heft Seite 21</sub></p>
 <h2 id="41-gleichmäßig-beschleunigte-und-gleichmäßig-verzögerte-bewegung-geradlinig">4.1 Gleichmäßig beschleunigte und gleichmäßig verzögerte Bewegung (geradlinig)</h2>
 <p><strong>Gleichmäßig beschleunigte Bewegung</strong></p>
-<p>\[a &gt; 0 \qquad \Delta v &gt; 0 \qquad \Delta v = v_2 - v_1 \qquad v_2 &gt; v_1\]</p>
+<p><span class="formelzeile"><span>\[a &gt; 0\]</span><span>\[\Delta v &gt; 0\]</span><span>\[\Delta v = v_2 - v_1\]</span><span>\[v_2 &gt; v_1\]</span></span></p>
 <p><img alt="Diagramme der gleichmäßig beschleunigten Bewegung" src="diagramme/beschleunigt-allgemein.svg" /></p>
 <blockquote>
 <p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a &gt; 0\).</p>
@@ -689,7 +711,7 @@ Gerade durch den Ursprung, die Fläche \(\Delta s\) ist ein Dreieck.</p>
 <p><strong>s-t-Diagramm:</strong> nach oben gekrümmte Kurve \(s(t)\) (Parabel), wird immer steiler.</p>
 </blockquote>
 <p><strong>Gleichmäßig verzögerte Bewegung</strong></p>
-<p>\[a &lt; 0 \qquad \Delta v &lt; 0 \qquad \Delta v = v_2 - v_1 \qquad v_2 &lt; v_1\]</p>
+<p><span class="formelzeile"><span>\[a &lt; 0\]</span><span>\[\Delta v &lt; 0\]</span><span>\[\Delta v = v_2 - v_1\]</span><span>\[v_2 &lt; v_1\]</span></span></p>
 <p><img alt="Diagramme der gleichmäßig verzögerten Bewegung" src="diagramme/verzoegert-allgemein.svg" /></p>
 <blockquote>
 <p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a &lt; 0\) (im Heft ist nur das Achsenkreuz gezeichnet).</p>
@@ -705,9 +727,9 @@ Gerade durch den Ursprung, die Fläche \(\Delta s\) ist ein Dreieck.</p>
 <p>Da \(\Delta v\) bei der Verzögerung negativ ist, gilt in beiden Fällen:</p>
 <p>\[\Delta s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t\]</p>
 <p><strong>Weitere Formeln</strong></p>
-<p>\[a = \frac{\Delta v}{t} = \frac{v_2 - v_1}{t} \qquad |\ \cdot t\]</p>
-<p>\[a \cdot t = v_2 - v_1 \qquad |\ + v_1\]</p>
-<p>\[v_2 = a \cdot t + v_1 \qquad\qquad v_1 = v_2 - a \cdot t \qquad\qquad t = \frac{v_2 - v_1}{a}\]</p>
+<p><span class="formelzeile"><span>\[a = \frac{\Delta v}{t} = \frac{v_2 - v_1}{t}\]</span><span>\[|\ \cdot t\]</span></span></p>
+<p><span class="formelzeile"><span>\[a \cdot t = v_2 - v_1\]</span><span>\[|\ + v_1\]</span></span></p>
+<p><span class="formelzeile"><span>\[v_2 = a \cdot t + v_1\]</span><span>\[v_1 = v_2 - a \cdot t\]</span><span>\[t = \frac{v_2 - v_1}{a}\]</span></span></p>
 <blockquote>
 <p><strong>Wichtig:</strong></p>
 <p>\[\Delta s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t\]</p>
@@ -716,12 +738,12 @@ Gerade durch den Ursprung, die Fläche \(\Delta s\) ist ein Dreieck.</p>
 <p>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2\]</p>
 </blockquote>
 <p><strong>Zeitunabhängige Formel für die Berechnung des Weges</strong></p>
-<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t \qquad \text{mit } a = \frac{\Delta v}{t} \;\rightarrow\; t = \frac{\Delta v}{a}\]</p>
+<p><span class="formelzeile"><span>\[s = v_1 \cdot t + \frac{1}{2} \cdot \Delta v \cdot t\]</span><span>\[\text{mit } a = \frac{\Delta v}{t} \;\rightarrow\; t = \frac{\Delta v}{a}\]</span></span></p>
 <p>\[s = v_1 \cdot \frac{\Delta v}{a} + \frac{1}{2} \cdot \Delta v \cdot \frac{\Delta v}{a}\]</p>
 <p>\[s = \frac{v_1 \cdot (v_2 - v_1)}{a} + \frac{1}{2} \cdot \frac{(v_2 - v_1) \cdot (v_2 - v_1)}{a}\]</p>
-<p>\[s = \frac{v_1 \cdot v_2 - v_1^2}{a} + \frac{1}{2} \cdot \frac{v_2^2 - 2 v_1 v_2 + v_1^2}{a} \qquad \text{(binomische Formel!)}\]</p>
+<p><span class="formelzeile"><span>\[s = \frac{v_1 \cdot v_2 - v_1^2}{a} + \frac{1}{2} \cdot \frac{v_2^2 - 2 v_1 v_2 + v_1^2}{a}\]</span><span>\[\text{(binomische Formel!)}\]</span></span></p>
 <p>Ersten Bruch mit 2 erweitern und auf einen Bruchstrich schreiben:</p>
-<p>\[s = \frac{2 v_1 v_2 - 2 v_1^2 + v_2^2 - 2 v_1 v_2 + v_1^2}{2a} \qquad \text{(kürzen!)}\]</p>
+<p><span class="formelzeile"><span>\[s = \frac{2 v_1 v_2 - 2 v_1^2 + v_2^2 - 2 v_1 v_2 + v_1^2}{2a}\]</span><span>\[\text{(kürzen!)}\]</span></span></p>
 <p><sub>Heft Seite 23</sub></p>
 <p>\[\boxed{s = \frac{v_2^2 - v_1^2}{2 \cdot a}}\]</p>
 <p><strong>Zusammenfassung</strong></p>
@@ -735,7 +757,7 @@ sich dabei die Geschwindigkeit um den gleichen Betrag ⇒ Die Geschwindigkeitsä
 <blockquote>
 <p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a = 3\) m/s².</p>
 </blockquote>
-<p>\[a = \frac{v_2 - v_1}{t} \;\rightarrow\; v_2 = a \cdot t \qquad v = 3 \cdot t\]</p>
+<p><span class="formelzeile"><span>\[a = \frac{v_2 - v_1}{t} \;\rightarrow\; v_2 = a \cdot t\]</span><span>\[v = 3 \cdot t\]</span></span></p>
 <table>
 <thead>
 <tr>
@@ -765,7 +787,7 @@ sich dabei die Geschwindigkeit um den gleichen Betrag ⇒ Die Geschwindigkeitsä
 <blockquote>
 <p><strong>v-t-Diagramm:</strong> Gerade durch den Ursprung mit der Steigung 3 m/s², \(v = 3 \cdot t\).</p>
 </blockquote>
-<p>\[s = \underbrace{v_1 \cdot t}_{v_1 = 0\ \Rightarrow\ 0} + \frac{1}{2} \cdot a \cdot t^2 \;\Rightarrow\; s = \frac{1}{2} \cdot a \cdot t^2 \qquad s = \frac{1}{2} \cdot 3 \cdot t^2\]</p>
+<p><span class="formelzeile"><span>\[s = \underbrace{v_1 \cdot t}_{v_1 = 0\ \Rightarrow\ 0} + \frac{1}{2} \cdot a \cdot t^2 \;\Rightarrow\; s = \frac{1}{2} \cdot a \cdot t^2\]</span><span>\[s = \frac{1}{2} \cdot 3 \cdot t^2\]</span></span></p>
 <table>
 <thead>
 <tr>
@@ -807,14 +829,14 @@ sich dabei die Geschwindigkeit um den gleichen Betrag ⇒ Die Geschwindigkeitsä
 <blockquote>
 <p><strong>a-t-Diagramm:</strong> waagrechte Gerade bei \(a = -3\) m/s² von 0 bis 3 s.</p>
 </blockquote>
-<p>\[a = \frac{v_2 - v_1}{t} \;\Rightarrow\; v_2 = v_1 + a \cdot t \qquad v_2 = 9 - 3 \cdot t\]</p>
+<p><span class="formelzeile"><span>\[a = \frac{v_2 - v_1}{t} \;\Rightarrow\; v_2 = v_1 + a \cdot t\]</span><span>\[v_2 = 9 - 3 \cdot t\]</span></span></p>
 <p>Für \(t\) die Werte 0 / 0,5 / 1 / 1,5 / 2 / 2,5 / 3 einsetzen.</p>
 <p><sub>Heft Seite 26</sub></p>
 <blockquote>
 <p><strong>v-t-Diagramm:</strong> fallende Gerade von (0 | 9) bis (3 | 0); die Dreiecksfläche darunter ist \(\Delta s\). Die Steigung
 der Geraden ist die Beschleunigung: \(a = \frac{\Delta v}{\Delta t} = k\).</p>
 </blockquote>
-<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 \qquad \boxed{s = 9 \cdot t - \frac{3}{2} \cdot t^2}\]</p>
+<p><span class="formelzeile"><span>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2\]</span><span>\[\boxed{s = 9 \cdot t - \frac{3}{2} \cdot t^2}\]</span></span></p>
 <table>
 <thead>
 <tr>
@@ -862,7 +884,7 @@ und eine Sekante.</p>
 \(v_2\) und der dabei zurückgelegte Weg \(s\). Gegeben also \(v_1 = 40\ \text{km/h}\), \(a = 1{,}5\ \text{m/s}^2\), \(t = 10\ \text{s}\).</p>
 <p>Formeln:</p>
 <p>\[a = \frac{v_2 - v_1}{t} \;\Rightarrow\; v_2 = v_1 + a \cdot t\]</p>
-<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t \qquad s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 \qquad s = \frac{v_2^2 - v_1^2}{2 \cdot a}\]</p>
+<p><span class="formelzeile"><span>\[s = v_1 \cdot t + \frac{1}{2} \cdot (v_2 - v_1) \cdot t\]</span><span>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2\]</span><span>\[s = \frac{v_2^2 - v_1^2}{2 \cdot a}\]</span></span></p>
 <p>Endgeschwindigkeit:</p>
 <p>\[v_2 = v_1 + a \cdot t = \frac{40}{3{,}6} + 1{,}5 \cdot 10 = 26{,}\dot{1}\ \text{m/s}\]</p>
 <p>Weg, auf drei Arten gerechnet:</p>
@@ -889,7 +911,7 @@ Stillstand.</p>
 <p>\[a = \frac{v_2 - v_1}{t} \;\rightarrow\; t_{II} = \frac{v_2 - v_1}{a} = \frac{0 - \frac{75}{3{,}6}}{-2{,}5} = 8{,}\dot{3}\ \text{s}\]</p>
 <p>\[s_{II} = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{0^2 - \left(\frac{75}{3{,}6}\right)^2}{2 \cdot (-2{,}5)} = 86{,}81\ \text{m}\]</p>
 <p>Gesamt:</p>
-<p>\[t_B = t_I + t_{II} = 9{,}\dot{3}\ \text{s} \qquad s_B = s_I + s_{II} = 107{,}6\ \text{m}\]</p>
+<p><span class="formelzeile"><span>\[t_B = t_I + t_{II} = 9{,}\dot{3}\ \text{s}\]</span><span>\[s_B = s_I + s_{II} = 107{,}6\ \text{m}\]</span></span></p>
 <p><strong>Beispiel 4.5:</strong> Ein Auto fährt aus dem Stillstand gleichmäßig an und erreicht nach 5 s 50 km/h. Nach weiteren 8 s
 hat es 100 km/h, danach bleibt die Geschwindigkeit 7 s lang gleich. Gesucht: die Beschleunigung in beiden
 Beschleunigungsphasen und der gesamte Weg.</p>
@@ -909,7 +931,7 @@ Beschleunigungsphasen und der gesamte Weg.</p>
 gleichförmig:</p>
 <p>\[v = \frac{s}{t} \;\rightarrow\; s_{III} = v \cdot t = \frac{100}{3{,}6} \cdot 7 = 194{,}4\ \text{m}\]</p>
 <p>Gesamt:</p>
-<p>\[s_{ges} = s_I + s_{II} + s_{III} = 395{,}46\ \text{m} \qquad t_{ges} = t_I + t_{II} + t_{III} = 20\ \text{s}\]</p>
+<p><span class="formelzeile"><span>\[s_{ges} = s_I + s_{II} + s_{III} = 395{,}46\ \text{m}\]</span><span>\[t_{ges} = t_I + t_{II} + t_{III} = 20\ \text{s}\]</span></span></p>
 <p>Mit ungerundetem \(a = 1{,}736\ \text{m/s}^2\) ergibt sich \(s_{II} = 166{,}67\) m und \(s_{ges} = 395{,}83\) m. Diese Werte stehen
 auch in den Unterlagen zum 2. Test; die Heftwerte 166,29 m und 395,46 m entstehen durch das gerundete \(a = 1{,}74\).</p>
 <h2 id="43-weitere-beispiele-aus-den-unterlagen">4.3 Weitere Beispiele aus den Unterlagen</h2>
@@ -933,7 +955,8 @@ und Bremsweg.</p>
 <p>Gegeben: \(v_1 = \dfrac{300}{3{,}6}\ \text{m/s}\), \(v_2 = 0\), \(a = -50\ \text{m/s}^2\). Gesucht: \(t\), \(s\).</p>
 <p>\[a = \frac{v_2 - v_1}{t} = \frac{-v_1}{t} \;\Rightarrow\; t = \frac{-v_1}{a} = \frac{-\frac{300}{3{,}6}}{-50} \approx 1{,}67\ \text{s}\]</p>
 <p>\[s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{-\left(\frac{300}{3{,}6}\right)^2}{2 \cdot (-50)} \approx 69{,}44\ \text{m}\]</p>
-<p>Kontrolle mit der zweiten Weg-Formel: \(s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 = \frac{300}{3{,}6} \cdot 1{,}667 - \frac{1}{2} \cdot 50 \cdot 1{,}667^2 \approx 69{,}44\ \text{m}\)</p>
+<p>Kontrolle mit der zweiten Weg-Formel:</p>
+<p>\[s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 = \frac{300}{3{,}6} \cdot 1{,}667 - \frac{1}{2} \cdot 50 \cdot 1{,}667^2 \approx 69{,}44\ \text{m}\]</p>
 <p><strong>Beispiel 4.9:</strong> Eine Straßenbahn fährt mit 40 km/h und braucht bis zum Stillstand 30 m. Gesucht: Bremsbeschleunigung
 und Bremszeit.</p>
 <p>Gegeben: \(v_1 = \dfrac{40}{3{,}6}\ \text{m/s}\), \(v_2 = 0\), \(s = 30\ \text{m}\). Gesucht: \(a\), \(t\).</p>
@@ -964,7 +987,7 @@ Fallzeit für \(s_2 = 100\) m minus die Fallzeit für die ersten \(s_1 = 70\) m:
 <p>Ein Körper wird mit einer Anfangsgeschwindigkeit \(v_0\) nach oben geworfen. Ohne Erdbeschleunigung würde er eine
 geradlinige gleichförmige Bewegung nach oben durchführen. Durch die Erdbeschleunigung wird er aber auch gleichzeitig
 nach unten beschleunigt. Die Überlagerung dieser beiden Bewegungen beschreibt die wirkliche Bewegung des Körpers.</p>
-<p>\[a(t) = -g \qquad \text{(Minus, weil nach unten; } s \text{ zeigt nach oben)}\]</p>
+<p><span class="formelzeile"><span>\[a(t) = -g\]</span><span>\[\text{(Minus, weil nach unten; } s \text{ zeigt nach oben)}\]</span></span></p>
 <p>\[v(t) = v_0 - g \cdot t\]</p>
 <p>\[h(t) = v_0 \cdot t - \frac{1}{2} \cdot g \cdot t^2\]</p>
 <p><strong>Beispiel 5.1:</strong> Ein Ball wird mit \(v_0 = 20\ \text{m/s}\) nach oben geworfen (gerechnet mit \(g \approx 10\ \text{m/s}^2\)).
@@ -1046,7 +1069,7 @@ v_0 &amp;= g \cdot t &amp;&amp; |\ : g \\
 <p><sub>Heft Seite 32</sub></p>
 <p>Maximale Höhe – \(t_u\) in \(h(t)\) einsetzen:</p>
 <p>\[h(t_u) = v_0 \cdot t_u - \frac{1}{2} \cdot g \cdot t_u^2\]</p>
-<p>\[h_{max} = \frac{v_0 \cdot v_0}{g} - \frac{1}{2} \cdot g \cdot \frac{v_0^2}{g^2} \qquad \text{(kürzen!)}\]</p>
+<p><span class="formelzeile"><span>\[h_{max} = \frac{v_0 \cdot v_0}{g} - \frac{1}{2} \cdot g \cdot \frac{v_0^2}{g^2}\]</span><span>\[\text{(kürzen!)}\]</span></span></p>
 <p>\[h_{max} = \frac{v_0^2}{g} - \frac{v_0^2}{2g} = \frac{2 v_0^2 - v_0^2}{2g}\]</p>
 <p>\[\boxed{h_{max} = \frac{v_0^2}{2 \cdot g}}\]</p>
 <p><strong>Beispiel 5.2:</strong> Ein Ball wird senkrecht hochgeworfen und kommt nach 3 s zurück. Gesucht: Abwurfgeschwindigkeit und
@@ -1071,9 +1094,9 @@ sind die Geschwindigkeitskomponenten \(v_{x,A}\) (waagrecht) und \(v_{y,A}\) (se
 Geschwindigkeit \(v_A\) eingezeichnet.</p>
 </blockquote>
 <p>Waagrecht (gleichförmig):</p>
-<p>\[s_x = v_x \cdot t \qquad s_x(t_{Fall}) = v_x \cdot t_{Fall}\]</p>
+<p><span class="formelzeile"><span>\[s_x = v_x \cdot t\]</span><span>\[s_x(t_{Fall}) = v_x \cdot t_{Fall}\]</span></span></p>
 <p>Senkrecht (gleichmäßig beschleunigt):</p>
-<p>\[s_g = \frac{1}{2} \cdot g \cdot t^2 \qquad v_g = g \cdot t \qquad s_y(t_{Fall}) = \frac{1}{2} \cdot g \cdot t_{Fall}^2\]</p>
+<p><span class="formelzeile"><span>\[s_g = \frac{1}{2} \cdot g \cdot t^2\]</span><span>\[v_g = g \cdot t\]</span><span>\[s_y(t_{Fall}) = \frac{1}{2} \cdot g \cdot t_{Fall}^2\]</span></span></p>
 <p>Auftreffgeschwindigkeit:</p>
 <p>\[v_A = \sqrt{v_{x,A}^2 + v_{y,A}^2}\]</p>
 <p><strong>Beispiel 5.4:</strong> \(v_0 = 10\ \text{m/s}\), \(g \approx 10\ \text{m/s}^2\)</p>
@@ -1116,7 +1139,7 @@ steht aus den Unterlagen zum 2. Test als Beispiel 5.13 in <a href="#56-ergänzun
 </blockquote>
 <p><sub>Heft Seite 34</sub></p>
 <p><strong>Beispiel 5.5:</strong> Wurfweite \(s_{x,A} = 10\ \text{m}\), Fallhöhe \(s_{y,A} = 2\ \text{m}\). Gesucht: \(v_x\)</p>
-<p>\[s_{x,A} = v_x \cdot t_{Fall} \qquad s_{y,A} = \frac{1}{2} \cdot g \cdot t_{Fall}^2 \qquad v_{y,A} = g \cdot t_{Fall} \qquad v_A = \sqrt{v_{x,A}^2 + v_{y,A}^2}\]</p>
+<p><span class="formelzeile"><span>\[s_{x,A} = v_x \cdot t_{Fall}\]</span><span>\[s_{y,A} = \frac{1}{2} \cdot g \cdot t_{Fall}^2\]</span><span>\[v_{y,A} = g \cdot t_{Fall}\]</span><span>\[v_A = \sqrt{v_{x,A}^2 + v_{y,A}^2}\]</span></span></p>
 <p>Fallzeit aus der Fallhöhe:</p>
 <p>\[t = \sqrt{\frac{2 \cdot s_{y,A}}{g}} = \sqrt{\frac{2 \cdot 2}{9{,}81}} = 0{,}639\ \text{s}\]</p>
 <p>Geschwindigkeit aus der Wurfweite:</p>
@@ -1164,7 +1187,7 @@ braucht es für 20 km mit der Strömung und wieder zurück?</p>
 </tr>
 </tbody>
 </table>
-<p>\[s_{Hin} = 20\ \text{km} \qquad s_{Rück} = -20\ \text{km}\]</p>
+<p><span class="formelzeile"><span>\[s_{Hin} = 20\ \text{km}\]</span><span>\[s_{Rück} = -20\ \text{km}\]</span></span></p>
 <p>\[t_{ges} = t_{Hin} + t_{Rück} = \frac{s_{Hin}}{v_{Hin}} + \frac{s_{Rück}}{v_{Rück}} = \frac{20}{15} + \frac{-20}{-5} = 5{,}\dot{3}\ \text{h}\]</p>
 <p><strong>Beispiel 5.7 – Boot quert den Fluss:</strong> Ein Boot überquert einen Fluss und wird 50 m abgetrieben. Die
 Flussgeschwindigkeit beträgt 5 m/s, die resultierende Geschwindigkeit 10 m/s. Gesucht: Eigengeschwindigkeit des
@@ -1179,7 +1202,7 @@ Geschwindigkeit \(v_R\) ist die Diagonale.</p>
 <li>F … Fluss</li>
 <li>R … resultierende Geschwindigkeit</li>
 </ul>
-<p>\[v_F = 5\ \text{m/s} \qquad v_R = 10\ \text{m/s}\]</p>
+<p><span class="formelzeile"><span>\[v_F = 5\ \text{m/s}\]</span><span>\[v_R = 10\ \text{m/s}\]</span></span></p>
 <p>\[v_R = \sqrt{v_B^2 + v_F^2} \;\rightarrow\; v_B = \sqrt{v_R^2 - v_F^2} = \sqrt{10^2 - 5^2} = 8{,}66\ \text{m/s}\]</p>
 <p>Fahrzeit (Abdrift 50 m mit \(v_F\)) und Flussbreite:</p>
 <p>\[v = \frac{s}{t} \;\rightarrow\; t = \frac{s}{v} = \frac{50}{5} = 10\ \text{s}\]</p>
@@ -1192,7 +1215,7 @@ eigenen Worten wiedergegeben, die Rechnungen nachgerechnet.</p>
 <h3 id="freier-fall-formeln-und-beispiele">Freier Fall: Formeln und Beispiele</h3>
 <p>Der freie Fall ist eine gleichmäßig beschleunigte Bewegung aus der Ruhe (\(v_1 = 0\)) mit \(a = g\). Aus den Formeln von
 <a href="#04-beschleunigte-bewegung">Kapitel 4</a> wird damit:</p>
-<p>\[s = h = \frac{1}{2} \cdot g \cdot t_{Fall}^2 \qquad t_{Fall} = \sqrt{\frac{2 \cdot h}{g}} \qquad v_{Fall} = g \cdot t_{Fall}\]</p>
+<p><span class="formelzeile"><span>\[s = h = \frac{1}{2} \cdot g \cdot t_{Fall}^2\]</span><span>\[t_{Fall} = \sqrt{\frac{2 \cdot h}{g}}\]</span><span>\[v_{Fall} = g \cdot t_{Fall}\]</span></span></p>
 <p>Weg zwischen zwei Zeitpunkten \(t_1\) und \(t_2\):</p>
 <p>\[s_{[t_2,t_1]} = \frac{1}{2} \cdot g \cdot (t_2^2 - t_1^2)\]</p>
 <p><strong>Beispiel 5.8:</strong> Ein Körper fällt 5 s lang. Gesucht: Geschwindigkeit beim Aufprall und Fallhöhe.</p>
@@ -1237,8 +1260,8 @@ Heft (oben in <a href="#51-freier-fall">Abschnitt 5.1</a>): Fallzeit für 100 m 
 \(4{,}515\ \text{s} - 3{,}778\ \text{s} \approx 0{,}737\ \text{s}\).</p>
 <h3 id="horizontaler-wurf-formeln-und-beispiel">Horizontaler Wurf: Formeln und Beispiel</h3>
 <p>Mit dem Auftreffpunkt A und der Auftreffzeit \(t_A\):</p>
-<p>\[s_{x,A} = v_x \cdot t_A \qquad t_A = \frac{s_{x,A}}{v_x} \qquad s_{y,A} = \frac{1}{2} \cdot g \cdot t_A^2 \qquad t_{Fall} = \sqrt{\frac{2 \cdot s_{y,A}}{g}}\]</p>
-<p>\[v_{y,A} = g \cdot t_A \qquad v_A = \sqrt{v_x^2 + v_{y,A}^2}\]</p>
+<p><span class="formelzeile"><span>\[s_{x,A} = v_x \cdot t_A\]</span><span>\[t_A = \frac{s_{x,A}}{v_x}\]</span><span>\[s_{y,A} = \frac{1}{2} \cdot g \cdot t_A^2\]</span><span>\[t_{Fall} = \sqrt{\frac{2 \cdot s_{y,A}}{g}}\]</span></span></p>
+<p><span class="formelzeile"><span>\[v_{y,A} = g \cdot t_A\]</span><span>\[v_A = \sqrt{v_x^2 + v_{y,A}^2}\]</span></span></p>
 <p><strong>Beispiel 5.13:</strong> Ein Gegenstand wird aus 100 m Höhe bei einer Geschwindigkeit von 100 km/h fallen gelassen. Wie weit
 vom Abwurfpunkt entfernt trifft er auf, und wie groß ist der Betrag der Geschwindigkeit beim Auftreffen?</p>
 <p>\[t_{Fall} = \sqrt{\frac{2 \cdot s_y}{g}} = \sqrt{\frac{2 \cdot 100}{9{,}81}} \approx 4{,}515\ \text{s}\]</p>
@@ -1252,13 +1275,13 @@ Teil fehlt im Heft:</p>
 <p><strong>Beispiel 5.14 (Gegenwind und Rückenwind):</strong> Für eine 200 km lange Strecke braucht ein Flugzeug bei Gegenwind
 1 h 30 min, bei Rückenwind 50 min. Gesucht: Eigengeschwindigkeit des Flugzeugs und Windgeschwindigkeit.</p>
 <p>Bei Gegenwind ist das Flugzeug um die Windgeschwindigkeit langsamer, bei Rückenwind um sie schneller:</p>
-<p>\[v_F - v_W = \frac{200\ \text{km}}{1{,}5\ \text{h}} = 133{,}3\ \text{km/h} \qquad\qquad v_F + v_W = \frac{200\ \text{km}}{\frac{5}{6}\ \text{h}} = 240\ \text{km/h}\]</p>
+<p><span class="formelzeile"><span>\[v_F - v_W = \frac{200\ \text{km}}{1{,}5\ \text{h}} = 133{,}3\ \text{km/h}\]</span><span>\[v_F + v_W = \frac{200\ \text{km}}{\frac{5}{6}\ \text{h}} = 240\ \text{km/h}\]</span></span></p>
 <p>Beide Gleichungen addieren (der Wind fällt weg), dann durch 2 dividieren:</p>
-<p>\[2 \cdot v_F = 133{,}3 + 240 \;\Rightarrow\; v_F \approx 186{,}7\ \text{km/h} \qquad v_W = 240 - 186{,}7 \approx 53{,}3\ \text{km/h}\]</p>
+<p><span class="formelzeile"><span>\[2 \cdot v_F = 133{,}3 + 240 \;\Rightarrow\; v_F \approx 186{,}7\ \text{km/h}\]</span><span>\[v_W = 240 - 186{,}7 \approx 53{,}3\ \text{km/h}\]</span></span></p>
 <p><strong>Beispiel 5.15 (Boot landet genau gegenüber):</strong> Ein Boot überquert einen Fluss in 30 s und landet genau gegenüber.
 Strömung 3 m/s, Eigengeschwindigkeit des Boots 5 m/s. Gesucht: resultierende Geschwindigkeit und Flussbreite.</p>
 <p>Das Boot muss schräg gegen die Strömung steuern; seine Eigengeschwindigkeit ist die Hypotenuse:</p>
-<p>\[v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2} = \sqrt{5^2 - 3^2} = 4\ \text{m/s} \qquad s_{Breite} = v_{res} \cdot t = 4 \cdot 30 = 120\ \text{m}\]</p>
+<p><span class="formelzeile"><span>\[v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2} = \sqrt{5^2 - 3^2} = 4\ \text{m/s}\]</span><span>\[s_{Breite} = v_{res} \cdot t = 4 \cdot 30 = 120\ \text{m}\]</span></span></p>
 <p>Ausführlich erklärt in <a href="#e2-ueberlagerung-von-bewegungen">E2.6</a>.</p>
 <p><a id="06-rotation"></a></p>
 <h1 id="6-kinematik-der-rotation">6 Kinematik der Rotation</h1>
@@ -1270,7 +1293,7 @@ Bahngeschwindigkeit, Drehzahl und Frequenz (optionales Erklärkapitel).</p>
 </blockquote>
 <p>Bei der geradlinigen gleichförmigen Bewegung legen die Punkte eines Körpers pro Zeiteinheit gleich große Wegstücke
 zurück. Das heißt:</p>
-<p>\[\frac{s}{t} = v \;\rightarrow\; \text{konstant} \qquad v_1 = v_2 = \text{konst.}\]</p>
+<p><span class="formelzeile"><span>\[\frac{s}{t} = v \;\rightarrow\; \text{konstant}\]</span><span>\[v_1 = v_2 = \text{konst.}\]</span></span></p>
 <p><img alt="Geradlinige Bewegung und Drehbewegung im Vergleich" src="diagramme/drehbewegung.svg" /></p>
 <blockquote>
 <p><strong>Erste Skizze:</strong> Körper mit zwei Punkten 1 und 2, beide mit gleich langen, parallelen Geschwindigkeitspfeilen
@@ -1278,7 +1301,7 @@ zurück. Das heißt:</p>
 <p><strong>Zweite Skizze:</strong> Scheibe mit Drehachse im Mittelpunkt; zwei Punkte 1 und 2 in verschiedenem Abstand von der Achse
 überstreichen denselben Winkel \(\varphi\).</p>
 </blockquote>
-<p>\[v_1 \neq v_2 \qquad \omega = \frac{\varphi}{t} = \text{konst.}\]</p>
+<p><span class="formelzeile"><span>\[v_1 \neq v_2\]</span><span>\[\omega = \frac{\varphi}{t} = \text{konst.}\]</span></span></p>
 <p>Bei der gleichförmigen Drehbewegung legen die Punkte eines Körpers mit unterschiedlichem Abstand von der Drehachse pro
 Zeiteinheit verschieden große Wegstücke zurück. Sie überstreichen jedoch in gleichen Zeiten den gleichen Drehwinkel.</p>
 <h2 id="62-beispiele-zur-gleichförmigen-drehbewegung">6.2 Beispiele zur gleichförmigen Drehbewegung</h2>
@@ -1287,7 +1310,7 @@ Zeiteinheit verschieden große Wegstücke zurück. Sie überstreichen jedoch in 
 eigenen Worten wiedergegeben, die Rechnungen nachgerechnet.</p>
 </blockquote>
 <p>Formeln (erklärt in <a href="#e3-drehbewegung">E3</a>):</p>
-<p>\[\omega = \frac{\varphi}{t} \qquad \omega = \frac{2 \cdot \pi}{T} = 2 \cdot \pi \cdot f \qquad f = \frac{1}{T} = \frac{N}{t} \qquad n = f \cdot 60 \qquad v_{Bahn} = \omega \cdot r\]</p>
+<p><span class="formelzeile"><span>\[\omega = \frac{\varphi}{t}\]</span><span>\[\omega = \frac{2 \cdot \pi}{T} = 2 \cdot \pi \cdot f\]</span><span>\[f = \frac{1}{T} = \frac{N}{t}\]</span><span>\[n = f \cdot 60\]</span><span>\[v_{Bahn} = \omega \cdot r\]</span></span></p>
 <p>\(n\) ist die Drehzahl in U/min, \(f\) die Frequenz in Hz (Umdrehungen pro Sekunde), \(T\) die Zeit für eine Umdrehung.</p>
 <p><strong>Beispiel 6.1 (Uhrzeiger):</strong> Gesucht sind Frequenz, Winkelgeschwindigkeit und Bahngeschwindigkeit der Zeigerspitze
 für den Minutenzeiger (10 cm lang) und den Sekundenzeiger (20 cm lang) einer Uhr.</p>
@@ -1322,9 +1345,9 @@ für den Minutenzeiger (10 cm lang) und den Sekundenzeiger (20 cm lang) einer Uh
 Frequenz und Drehzahl des Rads.</p>
 <p>Das Rad rollt, ohne durchzudrehen: Die Bahngeschwindigkeit am Reifenrand ist die Fahrgeschwindigkeit.</p>
 <p>\[v = \omega \cdot r \;\Rightarrow\; \omega = \frac{v}{r} = \frac{\frac{50}{3{,}6}}{0{,}35} \approx 39{,}68\ \text{rad/s}\]</p>
-<p>\[\omega = 2\pi \cdot f \;\Rightarrow\; f = \frac{\omega}{2\pi} = \frac{39{,}68}{2\pi} \approx 6{,}316\ \text{Hz} \qquad n = f \cdot 60 \approx 378{,}9\ \text{U/min}\]</p>
+<p><span class="formelzeile"><span>\[\omega = 2\pi \cdot f \;\Rightarrow\; f = \frac{\omega}{2\pi} = \frac{39{,}68}{2\pi} \approx 6{,}316\ \text{Hz}\]</span><span>\[n = f \cdot 60 \approx 378{,}9\ \text{U/min}\]</span></span></p>
 <p><strong>Beispiel 6.3:</strong> Welche Geschwindigkeit hat ein Auto, wenn sich die Räder (Durchmesser 700 mm) mit 600 U/min drehen?</p>
-<p>\[f = \frac{n}{60} = \frac{600}{60} = 10\ \text{Hz} \qquad \omega = 2\pi \cdot f = 2\pi \cdot 10 \approx 62{,}83\ \text{rad/s}\]</p>
+<p><span class="formelzeile"><span>\[f = \frac{n}{60} = \frac{600}{60} = 10\ \text{Hz}\]</span><span>\[\omega = 2\pi \cdot f = 2\pi \cdot 10 \approx 62{,}83\ \text{rad/s}\]</span></span></p>
 <p>\[v = \omega \cdot r = 62{,}83 \cdot 0{,}35 \approx 21{,}99\ \text{m/s} = 79{,}17\ \text{km/h}\]</p>
 <h2 id="63-gleichmäßig-beschleunigte-drehbewegung">6.3 Gleichmäßig beschleunigte Drehbewegung</h2>
 <blockquote>
@@ -1360,26 +1383,26 @@ sind dieselben wie bei der geradlinigen beschleunigten Bewegung, nur mit den Gr�
 </tbody>
 </table>
 <p>Zusammenhang zwischen geradliniger Bewegung und Drehbewegung (\(r\) … Radius):</p>
-<p>\[s_{Bahn} = \varphi \cdot r \qquad v_{Bahn} = \omega \cdot r \qquad a_{Bahn} = \alpha \cdot r\]</p>
+<p><span class="formelzeile"><span>\[s_{Bahn} = \varphi \cdot r\]</span><span>\[v_{Bahn} = \omega \cdot r\]</span><span>\[a_{Bahn} = \alpha \cdot r\]</span></span></p>
 <p>Anzahl der Umdrehungen aus dem Drehwinkel (eine Umdrehung sind \(2\pi\) rad):</p>
 <p>\[N = \frac{\varphi}{2 \cdot \pi}\]</p>
 <p><strong>Beispiel 6.4 (Sportwagen):</strong> Ein Sportwagen beschleunigt in 4,2 s von 0 auf 100 km/h. Die Räder (Durchmesser 55 cm)
 drehen nicht durch. Gesucht: a) die Winkelbeschleunigung eines Rads, b) die Zahl der Umdrehungen bis 100 km/h,
 c) die Zahl der Umdrehungen, wenn er gleich stark bis 280 km/h weiterbeschleunigt.</p>
 <p>a) Zuerst die Beschleunigung des Autos, dann über den Radius \(r = \frac{0{,}55}{2} = 0{,}275\ \text{m}\) die des Rads:</p>
-<p>\[a = \frac{v}{t} = \frac{\frac{100}{3{,}6}}{4{,}2} \approx 6{,}614\ \text{m/s}^2 \qquad \alpha = \frac{a}{r} = \frac{6{,}614}{0{,}275} \approx 24{,}05\ \text{rad/s}^2\]</p>
+<p><span class="formelzeile"><span>\[a = \frac{v}{t} = \frac{\frac{100}{3{,}6}}{4{,}2} \approx 6{,}614\ \text{m/s}^2\]</span><span>\[\alpha = \frac{a}{r} = \frac{6{,}614}{0{,}275} \approx 24{,}05\ \text{rad/s}^2\]</span></span></p>
 <p>b) Winkelgeschwindigkeit bei 100 km/h, dann der Drehwinkel (mit \(\omega_1 = 0\)):</p>
 <p>\[\omega_2 = \frac{v}{r} = \frac{\frac{100}{3{,}6}}{0{,}275} \approx 101{,}01\ \text{rad/s}\]</p>
-<p>\[\varphi = \frac{1}{2} \cdot \omega_2 \cdot t = \frac{101{,}01 \cdot 4{,}2}{2} \approx 212{,}12\ \text{rad} \qquad N = \frac{\varphi}{2\pi} \approx 33{,}76\ \text{Umdrehungen}\]</p>
+<p><span class="formelzeile"><span>\[\varphi = \frac{1}{2} \cdot \omega_2 \cdot t = \frac{101{,}01 \cdot 4{,}2}{2} \approx 212{,}12\ \text{rad}\]</span><span>\[N = \frac{\varphi}{2\pi} \approx 33{,}76\ \text{Umdrehungen}\]</span></span></p>
 <p>c) Bei 280 km/h:</p>
-<p>\[\omega_2 = \frac{\frac{280}{3{,}6}}{0{,}275} \approx 282{,}83\ \text{rad/s} \qquad \varphi = \frac{\omega_2^2 - \omega_1^2}{2 \cdot \alpha} = \frac{282{,}83^2 - 0^2}{2 \cdot 24{,}05} \approx 1663\ \text{rad}\]</p>
+<p><span class="formelzeile"><span>\[\omega_2 = \frac{\frac{280}{3{,}6}}{0{,}275} \approx 282{,}83\ \text{rad/s}\]</span><span>\[\varphi = \frac{\omega_2^2 - \omega_1^2}{2 \cdot \alpha} = \frac{282{,}83^2 - 0^2}{2 \cdot 24{,}05} \approx 1663\ \text{rad}\]</span></span></p>
 <p>\[N = \frac{\varphi}{2\pi} \approx 264{,}7\ \text{Umdrehungen}\]</p>
 <p><strong>Beispiel 6.5 (Turbine):</strong> Eine Turbine wird in 30 s aus dem Stillstand auf 3600 U/min beschleunigt, läuft 10 s mit
 konstanter Drehzahl und wird dann in 20 s bis zum Stillstand abgebremst. Gesucht: a) Winkelgeschwindigkeit und die
 beiden Winkelbeschleunigungen, b) die Zahl der Umdrehungen insgesamt.</p>
 <p>a)</p>
-<p>\[f = \frac{n}{60} = \frac{3600}{60} = 60\ \text{Hz} \qquad \omega = 2\pi \cdot f = 120\pi\ \text{rad/s} \approx 377\ \text{rad/s}\]</p>
-<p>\[\alpha_1 = \frac{\omega_2 - \omega_1}{t} = \frac{120\pi - 0}{30} = 4\pi\ \text{rad/s}^2 \qquad \alpha_3 = \frac{0 - 120\pi}{20} = -6\pi\ \text{rad/s}^2\]</p>
+<p><span class="formelzeile"><span>\[f = \frac{n}{60} = \frac{3600}{60} = 60\ \text{Hz}\]</span><span>\[\omega = 2\pi \cdot f = 120\pi\ \text{rad/s} \approx 377\ \text{rad/s}\]</span></span></p>
+<p><span class="formelzeile"><span>\[\alpha_1 = \frac{\omega_2 - \omega_1}{t} = \frac{120\pi - 0}{30} = 4\pi\ \text{rad/s}^2\]</span><span>\[\alpha_3 = \frac{0 - 120\pi}{20} = -6\pi\ \text{rad/s}^2\]</span></span></p>
 <p>b) Für jeden Abschnitt den Drehwinkel ausrechnen und durch \(2\pi\) dividieren:</p>
 <table>
 <thead>
@@ -1410,7 +1433,7 @@ beiden Winkelbeschleunigungen, b) die Zahl der Umdrehungen insgesamt.</p>
 <p>\[N_{ges} = 900 + 600 + 600 = 2100\ \text{Umdrehungen}\]</p>
 <p><strong>Beispiel 6.6 (Motor):</strong> Ein Motor wird mit \(\alpha = 2\ \text{rad/s}^2\) aus dem Stillstand beschleunigt. Wann erreicht
 er 6000 U/min?</p>
-<p>\[f = \frac{6000}{60} = 100\ \text{Hz} \qquad \omega_2 = 2\pi \cdot 100 = 200\pi\ \text{rad/s}\]</p>
+<p><span class="formelzeile"><span>\[f = \frac{6000}{60} = 100\ \text{Hz}\]</span><span>\[\omega_2 = 2\pi \cdot 100 = 200\pi\ \text{rad/s}\]</span></span></p>
 <p>\[\alpha = \frac{\omega_2 - \omega_1}{t} \;\Rightarrow\; t = \frac{\omega_2}{\alpha} = \frac{200\pi}{2} = 100\pi\ \text{s} \approx 314{,}16\ \text{s}\]</p>
 <p><a id="e1-vektoren-und-skalare"></a></p>
 <h1 id="e1-vektoren-und-skalare">E1 Vektoren und Skalare</h1>
@@ -1554,7 +1577,7 @@ Pfeile bilden ein rechtwinkliges Dreieck.</p>
 <p><img alt="Rechtwinkliges Dreieck aus zwei Geschwindigkeiten und der resultierenden Geschwindigkeit" src="diagramme/pythagoras-geschwindigkeit.svg" /></p>
 <p>Dafür gilt der Satz des Pythagoras. Die beiden kurzen Seiten am rechten Winkel heißen Katheten, die lange Seite
 gegenüber heißt Hypotenuse:</p>
-<p>\[a^2 + b^2 = c^2 \qquad\Rightarrow\qquad v_1^2 + v_2^2 = v_R^2\]</p>
+<p><span class="formelzeile"><span>\[a^2 + b^2 = c^2\]</span><span>\[\Rightarrow\]</span><span>\[v_1^2 + v_2^2 = v_R^2\]</span></span></p>
 <ul>
 <li>\(v_1\), \(v_2\) … die beiden Geschwindigkeiten im rechten Winkel (Katheten), in m/s</li>
 <li>\(v_R\) … resultierende Geschwindigkeit (Hypotenuse), in m/s</li>
@@ -1572,9 +1595,9 @@ Quadratwurzel zieht:</p>
 man die positive Lösung.</p>
 <h3 id="die-formel-umstellen">Die Formel umstellen</h3>
 <p><strong>Resultierende gesucht</strong> (Hypotenuse): Wurzel aus der Summe der Quadrate.</p>
-<p>\[v_R^2 = v_1^2 + v_2^2 \qquad\Rightarrow\qquad \boxed{v_R = \sqrt{v_1^2 + v_2^2}}\]</p>
+<p><span class="formelzeile"><span>\[v_R^2 = v_1^2 + v_2^2\]</span><span>\[\Rightarrow\]</span><span>\[\boxed{v_R = \sqrt{v_1^2 + v_2^2}}\]</span></span></p>
 <p><strong>Eine Teilgeschwindigkeit gesucht</strong> (Kathete): zuerst \(v_2^2\) auf die andere Seite bringen, dann die Wurzel ziehen.</p>
-<p>\[v_R^2 = v_1^2 + v_2^2 \qquad |\ - v_2^2\]</p>
+<p><span class="formelzeile"><span>\[v_R^2 = v_1^2 + v_2^2\]</span><span>\[|\ - v_2^2\]</span></span></p>
 <p>\[v_R^2 - v_2^2 = v_1^2\]</p>
 <p>\[\boxed{v_1 = \sqrt{v_R^2 - v_2^2}}\]</p>
 <blockquote>
@@ -1613,18 +1636,18 @@ Quadratwurzel ziehen.</p>
 </table>
 <p>Die drei Strecken bilden ein rechtwinkliges Dreieck, die drei Geschwindigkeiten ebenfalls. Jede Strecke gehört zu
 „ihrer“ Geschwindigkeit, und für alle drei gilt dieselbe Zeit \(t\):</p>
-<p>\[b = v_B \cdot t \qquad s_F = v_F \cdot t \qquad s_R = v_R \cdot t\]</p>
+<p><span class="formelzeile"><span>\[b = v_B \cdot t\]</span><span>\[s_F = v_F \cdot t\]</span><span>\[s_R = v_R \cdot t\]</span></span></p>
 <h2 id="e25-das-beispiel-aus-dem-heft-ausführlich">E2.5 Das Beispiel aus dem Heft, ausführlich</h2>
 <p><strong>Beispiel E2.2 (aus dem Heft, Beispiel 5.7):</strong> Ein Boot steuert senkrecht zur Strömung über einen Fluss und wird dabei
 50 m abgetrieben. Die Strömung hat 5 m/s, die resultierende Geschwindigkeit beträgt 10 m/s.</p>
 <p>Gegeben: \(s_F = 50\ \text{m}\), \(v_F = 5\ \text{m/s}\), \(v_R = 10\ \text{m/s}\).
 Gesucht: Eigengeschwindigkeit \(v_B\), Fahrzeit \(t\), Flussbreite \(b\), Fahrstrecke \(s_R\).</p>
 <p><strong>Schritt 1 – Eigengeschwindigkeit des Boots.</strong> \(v_R\) ist die Hypotenuse, gesucht ist eine Kathete:</p>
-<p>\[v_R^2 = v_B^2 + v_F^2 \qquad |\ - v_F^2\]</p>
+<p><span class="formelzeile"><span>\[v_R^2 = v_B^2 + v_F^2\]</span><span>\[|\ - v_F^2\]</span></span></p>
 <p>\[v_B^2 = v_R^2 - v_F^2\]</p>
 <p>\[v_B = \sqrt{v_R^2 - v_F^2} = \sqrt{10^2 - 5^2} = \sqrt{100 - 25} = \sqrt{75} = 8{,}66\ \text{m/s}\]</p>
 <p><strong>Schritt 2 – Fahrzeit.</strong> Die Strömung verschiebt das Boot jede Sekunde um 5 m zur Seite. Insgesamt sind es 50 m:</p>
-<p>\[v = \frac{s}{t} \qquad\Rightarrow\qquad t = \frac{s_F}{v_F} = \frac{50\ \text{m}}{5\ \text{m/s}} = 10\ \text{s}\]</p>
+<p><span class="formelzeile"><span>\[v = \frac{s}{t}\]</span><span>\[\Rightarrow\]</span><span>\[t = \frac{s_F}{v_F} = \frac{50\ \text{m}}{5\ \text{m/s}} = 10\ \text{s}\]</span></span></p>
 <p><strong>Schritt 3 – Flussbreite.</strong> In jeder Sekunde bewegt sich das Boot 8,66 m quer zum Fluss <strong>und gleichzeitig</strong> 5 m zur
 Seite:</p>
 <table>
@@ -1827,9 +1850,9 @@ dass ein Winkel gemeint ist.</p>
 <p>Bei einer vollen Umdrehung ist der Bogen der ganze Kreisumfang \(U = 2 \cdot \pi \cdot r\):</p>
 <p>\[\varphi = \frac{U}{r} = \frac{2 \cdot \pi \cdot r}{r} = 2\pi\ \text{rad}\]</p>
 <p>Daraus folgt:</p>
-<p>\[360^\circ = 2\pi\ \text{rad} \qquad 180^\circ = \pi\ \text{rad} \qquad 90^\circ = \frac{\pi}{2}\ \text{rad}\]</p>
+<p><span class="formelzeile"><span>\[360^\circ = 2\pi\ \text{rad}\]</span><span>\[180^\circ = \pi\ \text{rad}\]</span><span>\[90^\circ = \frac{\pi}{2}\ \text{rad}\]</span></span></p>
 <h3 id="umrechnung-zwischen-grad-und-radiant">Umrechnung zwischen Grad und Radiant</h3>
-<p>\[\varphi_{rad} = \varphi_{Grad} \cdot \frac{\pi}{180} \qquad\qquad \varphi_{Grad} = \varphi_{rad} \cdot \frac{180}{\pi}\]</p>
+<p><span class="formelzeile"><span>\[\varphi_{rad} = \varphi_{Grad} \cdot \frac{\pi}{180}\]</span><span>\[\varphi_{Grad} = \varphi_{rad} \cdot \frac{180}{\pi}\]</span></span></p>
 <table>
 <thead>
 <tr>
@@ -1886,7 +1909,7 @@ dass ein Winkel gemeint ist.</p>
 <h3 id="zusammenhang-mit-der-bahngeschwindigkeit">Zusammenhang mit der Bahngeschwindigkeit</h3>
 <p>Wie schnell ein Punkt auf seiner Kreisbahn unterwegs ist, hängt vom Radius ab. Aus \(b = \varphi \cdot r\) wird, wenn man
 beide Seiten durch die Zeit dividiert:</p>
-<p>\[\frac{b}{t} = \frac{\varphi}{t} \cdot r \qquad\Rightarrow\qquad \boxed{v = \omega \cdot r}\]</p>
+<p><span class="formelzeile"><span>\[\frac{b}{t} = \frac{\varphi}{t} \cdot r\]</span><span>\[\Rightarrow\]</span><span>\[\boxed{v = \omega \cdot r}\]</span></span></p>
 <ul>
 <li>\(v\) … Bahngeschwindigkeit in m/s</li>
 <li>\(\omega\) … Winkelgeschwindigkeit in rad/s</li>
@@ -1957,14 +1980,14 @@ Dreht man sie linksherum, kommt sie heraus.</p>
 </ul>
 <p>Umrechnung: von U/min auf U/s durch 60 dividieren, von U/s auf U/min mit 60 multiplizieren.</p>
 <p>Die <strong>Frequenz</strong> \(f\) gibt an, wie oft sich ein Vorgang pro Sekunde wiederholt:</p>
-<p>\[f = \frac{N}{t} \qquad \text{Einheit: Hertz (Hz)}, \quad 1\ \text{Hz} = \frac{1}{\text{s}}\]</p>
+<p><span class="formelzeile"><span>\[f = \frac{N}{t}\]</span><span>\[\text{Einheit: Hertz (Hz)}, \quad 1\ \text{Hz} = \frac{1}{\text{s}}\]</span></span></p>
 <p>Beispiele: Ein Pendel mit zwei vollen Schwingungen pro Sekunde hat 2 Hz. Der Wechselstrom im Haushalt hat 50 Hz. Ein
 Motor mit 50 Umdrehungen pro Sekunde hat die Drehfrequenz 50 Hz.</p>
 <p>Die <strong>Periodendauer</strong> \(T\) ist die Zeit für eine volle Umdrehung oder Wiederholung:</p>
 <p>\[T = \frac{1}{f}\]</p>
 <p><strong>Zusammenhang mit der Winkelgeschwindigkeit:</strong> Pro Umdrehung wird der Winkel \(2\pi\) überstrichen, pro Sekunde gibt es
 \(f\) Umdrehungen:</p>
-<p>\[\boxed{\omega = 2\pi \cdot f} \qquad\qquad \omega = \frac{2\pi \cdot n}{60} \quad (n \text{ in U/min})\]</p>
+<p><span class="formelzeile"><span>\[\boxed{\omega = 2\pi \cdot f}\]</span><span>\[\omega = \frac{2\pi \cdot n}{60} \quad (n \text{ in U/min})\]</span></span></p>
 <p><strong>Beispiel E3.6 (Automotor):</strong> Ein Motor dreht mit 3000 U/min.</p>
 <p>\[f = \frac{3000}{60} = 50\ \text{U/s} = 50\ \text{Hz}\]</p>
 <p>\[T = \frac{1}{f} = \frac{1}{50\ \text{Hz}} = 0{,}02\ \text{s}\]</p>
@@ -1987,7 +2010,7 @@ und \(a\) durch \(\alpha\) ersetzt. Die Tabelle dazu und drei durchgerechnete Be
 <p><strong>Beispiel E3.7:</strong> Ein Rad dreht sich mit 3 rad/s und wird 4 s lang mit 1,5 rad/s² beschleunigt. Wie schnell dreht es
 danach, und wie viele Umdrehungen macht es in dieser Zeit?</p>
 <p>\[\omega_2 = \omega_1 + \alpha \cdot t = 3 + 1{,}5 \cdot 4 = 9\ \text{rad/s}\]</p>
-<p>\[\varphi = \omega_1 \cdot t + \frac{1}{2} \cdot \alpha \cdot t^2 = 3 \cdot 4 + \frac{1}{2} \cdot 1{,}5 \cdot 4^2 = 24\ \text{rad} \qquad N = \frac{24}{2\pi} \approx 3{,}82\ \text{Umdrehungen}\]</p>
+<p><span class="formelzeile"><span>\[\varphi = \omega_1 \cdot t + \frac{1}{2} \cdot \alpha \cdot t^2 = 3 \cdot 4 + \frac{1}{2} \cdot 1{,}5 \cdot 4^2 = 24\ \text{rad}\]</span><span>\[N = \frac{24}{2\pi} \approx 3{,}82\ \text{Umdrehungen}\]</span></span></p>
 <h2 id="typische-fehler_2">Typische Fehler</h2>
 <ul>
 <li>Radius und Radiant verwechseln.</li>
@@ -2015,13 +2038,13 @@ schnell ist ein Kind, das 2 m von der Achse entfernt sitzt, und wie schnell eine
 <details>
 <summary>Lösung</summary>
 <p>\[\omega = \frac{2\pi\ \text{rad}}{8\ \text{s}} = 0{,}785\ \text{rad/s}\]</p>
-<p>\[v_1 = \omega \cdot r_1 = 0{,}785 \cdot 2 = 1{,}57\ \text{m/s} \qquad v_2 = \omega \cdot r_2 = 0{,}785 \cdot 4 = 3{,}14\ \text{m/s}\]</p>
+<p><span class="formelzeile"><span>\[v_1 = \omega \cdot r_1 = 0{,}785 \cdot 2 = 1{,}57\ \text{m/s}\]</span><span>\[v_2 = \omega \cdot r_2 = 0{,}785 \cdot 4 = 3{,}14\ \text{m/s}\]</span></span></p>
 </details>
 <p><strong>Aufgabe E3.4 (schwer):</strong> Eine Trennscheibe dreht mit 1500 U/min. Berechne Frequenz, Periodendauer und
 Winkelgeschwindigkeit. Wie schnell ist ein Punkt 10 cm von der Achse entfernt?</p>
 <details>
 <summary>Lösung</summary>
-<p>\[f = \frac{1500}{60} = 25\ \text{Hz} \qquad T = \frac{1}{25} = 0{,}04\ \text{s}\]</p>
+<p><span class="formelzeile"><span>\[f = \frac{1500}{60} = 25\ \text{Hz}\]</span><span>\[T = \frac{1}{25} = 0{,}04\ \text{s}\]</span></span></p>
 <p>\[\omega = 2\pi \cdot 25 = 157{,}08\ \text{rad/s}\]</p>
 <p>\[v = \omega \cdot r = 157{,}08 \cdot 0{,}1\ \text{m} = 15{,}71\ \text{m/s}\]</p>
 </details>
@@ -2112,8 +2135,8 @@ Winkelgeschwindigkeit. Wie schnell ist ein Punkt 10 cm von der Achse entfernt?</
 </tbody>
 </table>
 <p><strong>Beispiel E4.2:</strong> \(v = \dfrac{s}{t}\) nach \(t\) umstellen.</p>
-<p>\[v = \frac{s}{t} \qquad |\ \cdot t\]</p>
-<p>\[v \cdot t = s \qquad |\ : v\]</p>
+<p><span class="formelzeile"><span>\[v = \frac{s}{t}\]</span><span>\[|\ \cdot t\]</span></span></p>
+<p><span class="formelzeile"><span>\[v \cdot t = s\]</span><span>\[|\ : v\]</span></span></p>
 <p>\[t = \frac{s}{v}\]</p>
 <h2 id="e43-typische-fehler">E4.3 Typische Fehler</h2>
 <table>
@@ -2186,9 +2209,9 @@ Winkelgeschwindigkeit. Wie schnell ist ein Punkt 10 cm von der Achse entfernt?</
 <h1 id="e5-vorbereitung-auf-den-2-test">E5 Vorbereitung auf den 2. Test</h1>
 <blockquote>
 <p><strong>Optionales Erklärkapitel.</strong> Es fasst zusammen, was laut den Unterlagen zum 2. Test (Formelzettel, Beispielsammlung,
-fünf Übungsblätter) verlangt wird. Die Übungsblätter selbst sind nicht Teil dieses Repositorys. In
-<a href="#e55-ergebnisse-der-übungsblätter-zum-vergleichen">E5.5</a> stehen zu jeder Aufgabennummer der Lösungsweg in
-Stichworten und das Ergebnis zum Vergleichen.</p>
+fünf Übungsblätter) verlangt wird. Die Unterlagen selbst sind nicht Teil dieses Repositorys. In
+<a href="#e55-die-aufgaben-der-übungsblätter-mit-lösungen">E5.5</a> stehen alle Aufgaben in eigenen Worten, jeweils mit Lösungsweg
+und Ergebnis zum Aufklappen.</p>
 </blockquote>
 <h2 id="e51-der-stoff">E5.1 Der Stoff</h2>
 <table>
@@ -2333,7 +2356,7 @@ drei bekannt. Schreib alle fünf auf, mit Wert oder Fragezeichen, und bei Größ
 <p><strong>Beispiel E5.1:</strong> Ein Zug bremst von 72 km/h auf 80 m Strecke bis zum Stillstand. Gesucht ist die Bremsbeschleunigung.</p>
 <p>Aufschreiben: \(v_1 = \frac{72}{3{,}6} = 20\ \text{m/s}\), \(v_2 = 0\), \(a = ?\), \(t\) = nicht gefragt, \(s = 80\ \text{m}\).
 Die Zeit ist nicht gefragt, also die Formel ohne \(t\):</p>
-<p>\[s = \frac{v_2^2 - v_1^2}{2 \cdot a} \qquad |\ \cdot a \quad |\ : s\]</p>
+<p><span class="formelzeile"><span>\[s = \frac{v_2^2 - v_1^2}{2 \cdot a}\]</span><span>\[|\ \cdot a \quad |\ : s\]</span></span></p>
 <p>\[a = \frac{v_2^2 - v_1^2}{2 \cdot s} = \frac{0^2 - 20^2}{2 \cdot 80} = -2{,}5\ \text{m/s}^2\]</p>
 <h2 id="e54-rezepte-für-die-aufgabentypen">E5.4 Rezepte für die Aufgabentypen</h2>
 <p><strong>Zusammengesetzte Bewegung</strong> (mehrere Abschnitte hintereinander)</p>
@@ -2451,298 +2474,278 @@ aufstellen (\(v_F - v_W = \frac{s}{t_{Gegen}}\) und \(v_F + v_W = \frac{s}{t_{R�
 </tr>
 </tbody>
 </table>
-<h2 id="e55-ergebnisse-der-übungsblätter-zum-vergleichen">E5.5 Ergebnisse der Übungsblätter zum Vergleichen</h2>
-<p>Die Aufgabentexte stehen auf den Übungsblättern. Hier stehen nur Lösungsweg und Ergebnis, alle nachgerechnet. Wo das
-Lösungsblatt wegen Rundung leicht abweicht, ist beides angegeben.</p>
+<h2 id="e55-die-aufgaben-der-übungsblätter-mit-lösungen">E5.5 Die Aufgaben der Übungsblätter mit Lösungen</h2>
+<p>Alle 44 Aufgaben der fünf Übungsblätter. Die Angaben sind in eigenen Worten wiedergegeben (Zahlen und Fragen wie auf
+den Blättern), die Lösungen nachgerechnet. Wo das Lösungsblatt wegen Rundung leicht abweicht, ist beides angegeben.
+Zuerst selbst rechnen, dann die Lösung aufklappen.</p>
+<h3 id="übungsblatt-beschleunigte-und-zusammengesetzte-bewegung-15-aufgaben">Übungsblatt „Beschleunigte und zusammengesetzte Bewegung“ (15 Aufgaben)</h3>
+<p><strong>Aufgabe B1:</strong> Ein Auto beschleunigt gleichmäßig in 12 s aus dem Stand auf 100 km/h. Gesucht: Beschleunigung und zurückgelegter Weg.</p>
 <details>
-<summary>Übungsblatt „Gleichmäßig beschleunigte Bewegung und zusammengesetzte Bewegungen“ (15 Aufgaben)</summary>
-<table>
-<thead>
-<tr>
-<th>Nr.</th>
-<th>Lösungsweg</th>
-<th>Ergebnis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>\(a = \frac{v_2 - v_1}{t}\), dann \(s = \frac{v_2^2 - v_1^2}{2a}\)</td>
-<td>2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem \(a\))</td>
-</tr>
-<tr>
-<td>2</td>
-<td>Beschleunigen: \(s = \frac{1}{2} (v_2 - v_1) t\); dann \(s = v \cdot t\); addieren</td>
-<td>10 m + 100 m = 110 m</td>
-</tr>
-<tr>
-<td>3</td>
-<td>a) \(v_2 = a \cdot t\); b) \(s = \frac{v_2^2}{2a}\)</td>
-<td>a) 10 m/s; b) 100 m</td>
-</tr>
-<tr>
-<td>4</td>
-<td>a) \(t = \frac{v_2}{a}\); b) \(s = \frac{v_2^2}{2a}\); c) \(a = \frac{-v_1^2}{2s}\), \(t = \frac{-v_1}{a}\)</td>
-<td>a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s</td>
-</tr>
-<tr>
-<td>5</td>
-<td>Reaktionsweg \(v \cdot t_R\) plus Bremsweg \(\frac{-v^2}{2a}\)</td>
-<td>17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht</td>
-</tr>
-<tr>
-<td>6</td>
-<td>vier Abschnitte, Wege addieren</td>
-<td>40 + 19,5 + 60 + 10 = 129,5 m</td>
-</tr>
-<tr>
-<td>7</td>
-<td>\(v_2 = a \cdot t\)</td>
-<td>30 m/s</td>
-</tr>
-<tr>
-<td>8</td>
-<td>\(a = \frac{v_2}{t}\)</td>
-<td>2,78 m/s²</td>
-</tr>
-<tr>
-<td>9</td>
-<td>\(t = \frac{v_2 - v_1}{a}\) mit \(a = -3{,}5\)</td>
-<td>6,35 s</td>
-</tr>
-<tr>
-<td>10</td>
-<td>\(t = \frac{v_2 - v_1}{a}\)</td>
-<td>4,17 s</td>
-</tr>
-<tr>
-<td>11</td>
-<td>Abschnitte: 200 m, 130 m, 480 m, 160 m; \(a = \frac{0 - 8}{40}\)</td>
-<td>a) 130 m; b) −0,2 m/s²; c) 970 m</td>
-</tr>
-<tr>
-<td>12</td>
-<td>wie Beispiel 4.5 im Skriptum</td>
-<td>2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m</td>
-</tr>
-<tr>
-<td>13</td>
-<td>a) \(t = \frac{v_2 - v_1}{a}\); b) \(s = \frac{v_2^2 - v_1^2}{2a}\)</td>
-<td>a) 1,33 s; b) 15,56 m</td>
-</tr>
-<tr>
-<td>14</td>
-<td>für beide \(s = \frac{1}{2} a t^2\), dann Differenz</td>
-<td>4,90 m − 3,68 m = 1,22 m</td>
-</tr>
-<tr>
-<td>15</td>
-<td>\(a = \frac{v_2^2}{2s}\), dann \(t = \frac{v_2}{a}\)</td>
-<td>1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s)</td>
-</tr>
-</tbody>
-</table>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(a = \frac{v_2 - v_1}{t}\), dann \(s = \frac{v_2^2 - v_1^2}{2a}\)</p>
+<p>Ergebnis: 2,31 m/s²; 166,7 m (Lösungsblatt 167,01 m mit gerundetem \(a\))</p>
 </details>
+<p><strong>Aufgabe B2:</strong> Ein Radfahrer wird in 4 s aus dem Stand 5 m/s schnell und fährt dann 20 s lang mit dieser Geschwindigkeit weiter. Gesucht: der gesamte Weg.</p>
 <details>
-<summary>Übungsblatt „Freier Fall“ (6 Aufgaben)</summary>
-<table>
-<thead>
-<tr>
-<th>Nr.</th>
-<th>Lösungsweg</th>
-<th>Ergebnis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>\(v = \sqrt{2 g h}\), mal 3,6</td>
-<td>14,01 m/s = 50,4 km/h</td>
-</tr>
-<tr>
-<td>2</td>
-<td>a) \(h = \frac{1}{2} g t^2\); b) \(v = g t\); c) \(t = \sqrt{\frac{2 \cdot h/2}{g}}\); d) \(4\ \text{s} - \sqrt{\frac{2 (h - 20)}{g}}\); e) \(4\ \text{s} + \frac{h}{320}\)</td>
-<td>a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s</td>
-</tr>
-<tr>
-<td>3</td>
-<td>\(h = \frac{v^2}{2g}\) mit \(v\) in m/s</td>
-<td>47,59 m</td>
-</tr>
-<tr>
-<td>4</td>
-<td>\(\frac{1}{2} g (9^2 - 8^2)\)</td>
-<td>83,39 m</td>
-</tr>
-<tr>
-<td>5</td>
-<td>\(h = \frac{1}{2} g t^2\)</td>
-<td>56,70 m</td>
-</tr>
-<tr>
-<td>6</td>
-<td>Unterschied der Fallzeiten</td>
-<td>4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher losgelassen werden</td>
-</tr>
-</tbody>
-</table>
+<summary>Lösung</summary>
+<p>Lösungsweg: Beschleunigen: \(s = \frac{1}{2} (v_2 - v_1) t\); dann \(s = v \cdot t\); addieren</p>
+<p>Ergebnis: 10 m + 100 m = 110 m</p>
 </details>
+<p><strong>Aufgabe B3:</strong> Ein Rennschlitten beschleunigt vom Start weg gleichmäßig mit 2 m/s². a) Wie schnell ist er nach 5 s? b) Wie weit ist er gefahren, wenn er 20 m/s erreicht hat?</p>
 <details>
-<summary>Übungsblatt „Überlagerung von Bewegungen“ (3 Aufgaben)</summary>
-<table>
-<thead>
-<tr>
-<th>Nr.</th>
-<th>Lösungsweg</th>
-<th>Ergebnis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>a) \(t = \frac{\text{Abdrift}}{v_{Fluss}}\); b) und c) \(v_{Boot} = \frac{\text{Flussbreite}}{t}\); d) Pythagoras</td>
-<td>a) 100 s; b) und c) 2 m/s; d) 2,33 m/s</td>
-</tr>
-<tr>
-<td>2</td>
-<td>zwei Gleichungen addieren: \(v_F = \frac{s}{2 t_G} + \frac{s}{2 t_R}\), dann \(v_W = \frac{s}{t_R} - v_F\)</td>
-<td>116,7 m/s und 16,7 m/s</td>
-</tr>
-<tr>
-<td>3</td>
-<td>Boot hält gegen die Strömung: \(v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2}\)</td>
-<td>4,58 m/s</td>
-</tr>
-</tbody>
-</table>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(v_2 = a \cdot t\); b) \(s = \frac{v_2^2}{2a}\)</p>
+<p>Ergebnis: a) 10 m/s; b) 100 m</p>
 </details>
+<p><strong>Aufgabe B4:</strong> Ein Hochgeschwindigkeitszug kann mit bis zu 1,2 m/s² beschleunigen. a) Nach welcher Zeit hätte er 350 km/h erreicht? b) Welche Strecke braucht er dafür? c) Aus 350 km/h kommt er auf 3500 m zum Stillstand: Wie groß sind Bremsbeschleunigung und Bremszeit?</p>
 <details>
-<summary>Übungsblatt „Drehbewegung“ (10 Aufgaben)</summary>
-<table>
-<thead>
-<tr>
-<th>Nr.</th>
-<th>Lösungsweg</th>
-<th>Ergebnis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>\(\omega = \frac{v}{r}\), \(f = \frac{\omega}{2\pi}\), \(n = f \cdot 60\)</td>
-<td>250 rad/s; 39,79 Hz; 2387 U/min</td>
-</tr>
-<tr>
-<td>2</td>
-<td>\(f = \frac{n}{60}\), \(\omega = 2\pi f\), \(v = \omega r\), mal 3,6</td>
-<td>33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h)</td>
-</tr>
-<tr>
-<td>3</td>
-<td>\(\omega = 2\pi f\), \(\varphi = \omega \cdot t\) mit \(t = 0{,}001\) s, \(s = \varphi \cdot r\)</td>
-<td>2,51 rad; 0,25 m</td>
-</tr>
-<tr>
-<td>4</td>
-<td>a) \(\omega_2 = \omega_1 + \alpha t\); b) \(\varphi = \frac{\omega_2^2 - \omega_1^2}{2\alpha}\), \(N = \frac{\varphi}{2\pi}\)</td>
-<td>a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen</td>
-</tr>
-<tr>
-<td>5</td>
-<td>\(\omega_1 = 2\pi \cdot 10\); a) \(\varphi = \frac{1}{2} \omega_1 t\), \(N = \frac{\varphi}{2\pi}\); b) \(s = \varphi \cdot r\); c) \(v = \omega_1 \cdot r\)</td>
-<td>a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s</td>
-</tr>
-<tr>
-<td>6</td>
-<td>\(\omega = 2\pi \cdot 2\), \(v = \omega r\)</td>
-<td>10,05 m/s</td>
-</tr>
-<tr>
-<td>7</td>
-<td>\(f = \frac{5}{2}\) Hz, \(\omega = 5\pi\), \(v = \omega r\)</td>
-<td>11,0 m/s</td>
-</tr>
-<tr>
-<td>8</td>
-<td>\(\omega = \frac{v}{r}\) mit \(r = 0{,}3\) m, \(f\), \(n\)</td>
-<td>18,52 rad/s; 2,95 Hz; 176,8 U/min</td>
-</tr>
-<tr>
-<td>9</td>
-<td>\(T = 3600\) s, \(r = \frac{v \cdot T}{2\pi}\)</td>
-<td>0,86 m</td>
-</tr>
-<tr>
-<td>10</td>
-<td>wie Nr. 8 mit \(r = 0{,}3555\) m</td>
-<td>19,53 rad/s; 3,11 Hz; 186,5 U/min</td>
-</tr>
-</tbody>
-</table>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(t = \frac{v_2}{a}\); b) \(s = \frac{v_2^2}{2a}\); c) \(a = \frac{-v_1^2}{2s}\), \(t = \frac{-v_1}{a}\)</p>
+<p>Ergebnis: a) 81,02 s; b) 3938,4 m; c) −1,35 m/s², 72,0 s</p>
 </details>
+<p><strong>Aufgabe B5:</strong> Ein PKW fährt 80 km/h. 65 m voraus taucht ein Hindernis auf. Nach 0,8 s Reaktionszeit bremst der Fahrer mit −6 m/s². Kommt er rechtzeitig zum Stehen?</p>
 <details>
-<summary>Übungsblatt „Würfe“ (10 Aufgaben)</summary>
-<table>
-<thead>
-<tr>
-<th>Nr.</th>
-<th>Lösungsweg</th>
-<th>Ergebnis</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>\(t_u = \frac{v_0}{g}\), \(h_{max} = \frac{v_0^2}{2g}\), \(t_F = 2 t_u\)</td>
-<td>1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten</td>
-</tr>
-<tr>
-<td>2</td>
-<td>a) \(t = \frac{h}{v_0}\), Höhe \(v_0 t - \frac{1}{2} g t^2\); b) Flugzeit \(\frac{2 v_0}{g}\) minus Fallzeit \(\sqrt{\frac{2h}{g}}\)</td>
-<td>a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 s</td>
-</tr>
-<tr>
-<td>3</td>
-<td>\(t = \sqrt{\frac{2h}{g}}\), \(v_x = \frac{s_x}{t}\), \(v_y = g t\), Pythagoras</td>
-<td>10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s</td>
-</tr>
-<tr>
-<td>4</td>
-<td>\(t = \frac{s_x}{v_x}\), \(s_y = \frac{1}{2} g t^2\)</td>
-<td>0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit)</td>
-</tr>
-<tr>
-<td>5</td>
-<td>a) und b) \(v_0 = \sqrt{2 g h_{max}}\) mit 4,5 m bzw. 6,5 m; c) Flugzeit minus Fallzeit</td>
-<td>a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s</td>
-</tr>
-<tr>
-<td>6</td>
-<td>\(v_0 = \sqrt{2 g h_{max}}\)</td>
-<td>49,52 m/s</td>
-</tr>
-<tr>
-<td>7</td>
-<td>\(t = \sqrt{\frac{2h}{g}}\), \(s_x = v_x \cdot t\) mit \(v_x = 50\) m/s</td>
-<td>3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m)</td>
-</tr>
-<tr>
-<td>8</td>
-<td>\(t = \frac{s_x}{v_x}\), \(h = \frac{1}{2} g t^2\), \(v_y = g t\), Pythagoras</td>
-<td>2 s; 19,62 m; 28,02 m/s</td>
-</tr>
-<tr>
-<td>9</td>
-<td>a) \(t = \sqrt{\frac{2 \cdot 1{,}7}{g}}\), \(s_x = 100 \cdot t\); b) \(t = \frac{s_x}{100}\), \(s_y = \frac{1}{2} g t^2\)</td>
-<td>a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zielen</td>
-</tr>
-<tr>
-<td>10</td>
-<td>\(t = \frac{5}{120/3{,}6}\), \(s_y = \frac{1}{2} g t^2\)</td>
-<td>0,15 s; 11 cm Fall bei nur 5 cm Höhenunterschied: Er schafft es nicht</td>
-</tr>
-</tbody>
-</table>
+<summary>Lösung</summary>
+<p>Lösungsweg: Reaktionsweg \(v \cdot t_R\) plus Bremsweg \(\frac{-v^2}{2a}\)</p>
+<p>Ergebnis: 17,78 m + 41,15 m = 58,93 m, weniger als 65 m: reicht</p>
+</details>
+<p><strong>Aufgabe B6:</strong> Ein Körper bewegt sich 5 s lang mit 8 m/s, wird dann in 3 s auf 5 m/s langsamer, behält das 12 s lang bei und bremst schließlich in 4 s bis zum Stillstand. Gesucht: die gesamte Strecke.</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: vier Abschnitte, Wege addieren</p>
+<p>Ergebnis: 40 + 19,5 + 60 + 10 = 129,5 m</p>
+</details>
+<p><strong>Aufgabe B7:</strong> Welche Geschwindigkeit erreicht ein Körper, der aus dem Stand 12 s lang mit 2,5 m/s² beschleunigt wird?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(v_2 = a \cdot t\)</p>
+<p>Ergebnis: 30 m/s</p>
+</details>
+<p><strong>Aufgabe B8:</strong> Welche Beschleunigung ist nötig, um aus dem Stand in 10 s auf 100 km/h zu kommen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(a = \frac{v_2}{t}\)</p>
+<p>Ergebnis: 2,78 m/s²</p>
+</details>
+<p><strong>Aufgabe B9:</strong> Ein Auto bremst mit 3,5 m/s² von 80 km/h bis zum Stillstand. Wie lange dauert das?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \frac{v_2 - v_1}{a}\) mit \(a = -3{,}5\)</p>
+<p>Ergebnis: 6,35 s</p>
+</details>
+<p><strong>Aufgabe B10:</strong> Ein Motorrad beschleunigt mit 4 m/s². Wie lange braucht es von 40 km/h auf 100 km/h?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \frac{v_2 - v_1}{a}\)</p>
+<p>Ergebnis: 4,17 s</p>
+</details>
+<p><strong>Aufgabe B11:</strong> Ein Radfahrer fährt 40 s lang mit 18 km/h, beschleunigt dann in 20 s auf 28,8 km/h, hält das eine Minute lang und bremst in 40 s bis zum Stillstand. a) Welche Strecke legt er beim Beschleunigen zurück? b) Wie groß ist die Bremsbeschleunigung? c) Wie lang ist die gesamte Strecke?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: Abschnitte: 200 m, 130 m, 480 m, 160 m; \(a = \frac{0 - 8}{40}\)</p>
+<p>Ergebnis: a) 130 m; b) −0,2 m/s²; c) 970 m</p>
+</details>
+<p><strong>Aufgabe B12:</strong> Ein Auto fährt aus dem Stand gleichmäßig an und hat nach 5 s 50 km/h. Nach weiteren 8 s hat es 100 km/h, dann bleibt die Geschwindigkeit 7 s lang gleich. a) Beschleunigung in beiden Phasen? b) Gesamter Weg? (Dieselbe Aufgabe wie Beispiel 4.5.)</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: wie Beispiel 4.5 im Skriptum</p>
+<p>Ergebnis: 2,78 m/s² und 1,74 m/s²; 34,72 + 166,67 + 194,44 = 395,83 m</p>
+</details>
+<p><strong>Aufgabe B13:</strong> Ein Auto mit 54 km/h wird mit 5 m/s² abgebremst. a) Nach welcher Zeit hat es noch 30 km/h? b) Welchen Weg legt es dabei zurück?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(t = \frac{v_2 - v_1}{a}\); b) \(s = \frac{v_2^2 - v_1^2}{2a}\)</p>
+<p>Ergebnis: a) 1,33 s; b) 15,56 m</p>
+</details>
+<p><strong>Aufgabe B14:</strong> Zwei Radfahrer starten gleichzeitig am selben Ort, der eine mit 0,6 m/s², der andere mit 0,8 m/s². Wie weit sind sie nach 3,5 s auseinander?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: für beide \(s = \frac{1}{2} a t^2\), dann Differenz</p>
+<p>Ergebnis: 4,90 m − 3,68 m = 1,22 m</p>
+</details>
+<p><strong>Aufgabe B15:</strong> Ein Flugzeug hebt bei 180 km/h ab, die Startbahn ist 900 m lang. Gesucht: die mittlere Beschleunigung und die Zeit bis zum Abheben.</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(a = \frac{v_2^2}{2s}\), dann \(t = \frac{v_2}{a}\)</p>
+<p>Ergebnis: 1,39 m/s²; 36,0 s (Lösungsblatt 35,97 s)</p>
+</details>
+<h3 id="übungsblatt-freier-fall-6-aufgaben">Übungsblatt „Freier Fall“ (6 Aufgaben)</h3>
+<p><strong>Aufgabe F1:</strong> Für eine Crash-Vorführung wird ein Auto 10 m hochgezogen und fallen gelassen. Mit welcher Geschwindigkeit in km/h müsste es gegen eine Wand fahren, damit der Aufprall gleich stark ist?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(v = \sqrt{2 g h}\), mal 3,6</p>
+<p>Ergebnis: 14,01 m/s = 50,4 km/h</p>
+</details>
+<p><strong>Aufgabe F2:</strong> Ein Stein fällt von einem Turm und schlägt nach 4 s unten auf. a) Wie hoch ist der Turm? b) Wie schnell ist der Stein beim Aufprall? c) Nach welcher Zeit hat er die halbe Höhe durchfallen? d) Wie lange braucht er für die letzten 20 m? e) Nach welcher Zeit hört man oben den Aufschlag (Schallgeschwindigkeit 320 m/s)?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(h = \frac{1}{2} g t^2\); b) \(v = g t\); c) \(t = \sqrt{\frac{2 \cdot h/2}{g}}\); d) \(4\ \text{s} - \sqrt{\frac{2 (h - 20)}{g}}\); e) \(4\ \text{s} + \frac{h}{320}\)</p>
+<p>Ergebnis: a) 78,48 m; b) 39,24 m/s; c) 2,83 s; d) 0,55 s; e) 4,25 s</p>
+</details>
+<p><strong>Aufgabe F3:</strong> Ein PKW prallt mit 110 km/h auf ein Hindernis. Aus welcher Höhe müsste ein Körper fallen, um dieselbe Geschwindigkeit zu erreichen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(h = \frac{v^2}{2g}\) mit \(v\) in m/s</p>
+<p>Ergebnis: 47,59 m</p>
+</details>
+<p><strong>Aufgabe F4:</strong> Welche Strecke legt ein frei fallender Körper in der neunten Sekunde zurück?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(\frac{1}{2} g (9^2 - 8^2)\)</p>
+<p>Ergebnis: 83,39 m</p>
+</details>
+<p><strong>Aufgabe F5:</strong> Ein Stein fällt in einen Brunnen und trifft nach 3,4 s auf dem Wasser auf. Wie tief ist der Brunnen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(h = \frac{1}{2} g t^2\)</p>
+<p>Ergebnis: 56,70 m</p>
+</details>
+<p><strong>Aufgabe F6:</strong> Von zwei Plattformen eines Turms in 57,33 m und 115,73 m Höhe soll je ein Körper fallen. In welchem zeitlichen Abstand muss man sie loslassen, damit beide gleichzeitig unten ankommen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: Unterschied der Fallzeiten</p>
+<p>Ergebnis: 4,86 s − 3,42 s = 1,44 s; der höhere Körper muss um 1,44 s früher losgelassen werden</p>
+</details>
+<h3 id="übungsblatt-überlagerung-von-bewegungen-3-aufgaben">Übungsblatt „Überlagerung von Bewegungen“ (3 Aufgaben)</h3>
+<p><strong>Aufgabe Ü1:</strong> Ein Ruderboot quert einen 200 m breiten Fluss, der mit 1,2 m/s strömt. Es steuert senkrecht zur Strömung und landet 120 m flussabwärts. a) Fahrzeit? b) Geschwindigkeit des Boots gegenüber dem Wasser? c) Geschwindigkeit in ruhendem Wasser? d) Geschwindigkeit gegenüber dem Ufer?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(t = \frac{\text{Abdrift}}{v_{Fluss}}\); b) und c) \(v_{Boot} = \frac{\text{Flussbreite}}{t}\); d) Pythagoras</p>
+<p>Ergebnis: a) 100 s; b) und c) 2 m/s; d) 2,33 m/s</p>
+</details>
+<p><strong>Aufgabe Ü2:</strong> Ein Flugzeug braucht für 2 km bei Gegenwind 20 s und bei Rückenwind 15 s. Gesucht: Eigengeschwindigkeit des Flugzeugs und Windgeschwindigkeit.</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: zwei Gleichungen addieren: \(v_F = \frac{s}{2 t_G} + \frac{s}{2 t_R}\), dann \(v_W = \frac{s}{t_R} - v_F\)</p>
+<p>Ergebnis: 116,7 m/s und 16,7 m/s</p>
+</details>
+<p><strong>Aufgabe Ü3:</strong> Ein Fluss strömt mit 2 m/s. Ein Boot mit 5 m/s Eigengeschwindigkeit will genau gegenüber anlegen und steuert deshalb gegen die Strömung. Wie groß ist seine resultierende Geschwindigkeit?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: Boot hält gegen die Strömung: \(v_{res} = \sqrt{v_{Boot}^2 - v_{Fluss}^2}\)</p>
+<p>Ergebnis: 4,58 m/s</p>
+</details>
+<h3 id="übungsblatt-drehbewegung-10-aufgaben">Übungsblatt „Drehbewegung“ (10 Aufgaben)</h3>
+<p><strong>Aufgabe D1:</strong> Der Rand eines Turbinenläufers (Radius 0,9 m) darf höchstens 225 m/s schnell sein. Wie groß darf die Drehzahl höchstens sein?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(\omega = \frac{v}{r}\), \(f = \frac{\omega}{2\pi}\), \(n = f \cdot 60\)</p>
+<p>Ergebnis: 250 rad/s; 39,79 Hz; 2387 U/min</p>
+</details>
+<p><strong>Aufgabe D2:</strong> Eine Festplatte dreht mit 7200 U/min. Wie groß ist die Bahngeschwindigkeit in km/h in 4,5 cm Abstand von der Mitte?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(f = \frac{n}{60}\), \(\omega = 2\pi f\), \(v = \omega r\), mal 3,6</p>
+<p>Ergebnis: 33,93 m/s = 122,1 km/h (Lösungsblatt 122,08 km/h)</p>
+</details>
+<p><strong>Aufgabe D3:</strong> Eine Zentrifuge dreht mit 23 940 U/min, der Radius beträgt 10 cm. Welchen Weg legt ein Teilchen am Rand in einer Millisekunde zurück?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(\omega = 2\pi f\), \(\varphi = \omega \cdot t\) mit \(t = 0{,}001\) s, \(s = \varphi \cdot r\)</p>
+<p>Ergebnis: 2,51 rad; 0,25 m</p>
+</details>
+<p><strong>Aufgabe D4:</strong> Ein Rad dreht sich mit 4 rad/s und wird dann 5 s lang mit 2 rad/s² beschleunigt. a) Winkelgeschwindigkeit danach? b) Wie viele Umdrehungen macht es in diesen 5 s?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(\omega_2 = \omega_1 + \alpha t\); b) \(\varphi = \frac{\omega_2^2 - \omega_1^2}{2\alpha}\), \(N = \frac{\varphi}{2\pi}\)</p>
+<p>Ergebnis: a) 14 rad/s; b) 45 rad = 7,16 Umdrehungen</p>
+</details>
+<p><strong>Aufgabe D5:</strong> Ein Autorad dreht sich mit 10 U/s und wird in 30 s gleichmäßig bis zum Stillstand gebremst. a) Wie viele Umdrehungen macht es noch? b) Wie lang ist der Anhalteweg bei 30 cm Radius? c) Wie schnell war das Auto am Anfang?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(\omega_1 = 2\pi \cdot 10\); a) \(\varphi = \frac{1}{2} \omega_1 t\), \(N = \frac{\varphi}{2\pi}\); b) \(s = \varphi \cdot r\); c) \(v = \omega_1 \cdot r\)</p>
+<p>Ergebnis: a) 150 Umdrehungen; b) 282,7 m; c) 18,85 m/s</p>
+</details>
+<p><strong>Aufgabe D6:</strong> Eine Kugel wird an einer 80 cm langen Schnur im Kreis geschleudert und macht zwei Umdrehungen pro Sekunde. Wie groß ist ihre Bahngeschwindigkeit?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(\omega = 2\pi \cdot 2\), \(v = \omega r\)</p>
+<p>Ergebnis: 10,05 m/s</p>
+</details>
+<p><strong>Aufgabe D7:</strong> Eine Kugel an einer 70 cm langen Schnur macht 5 Umläufe in 2 s. Wie groß ist ihre Bahngeschwindigkeit?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(f = \frac{5}{2}\) Hz, \(\omega = 5\pi\), \(v = \omega r\)</p>
+<p>Ergebnis: 11,0 m/s</p>
+</details>
+<p><strong>Aufgabe D8:</strong> Wie viele Umdrehungen pro Minute macht ein Fahrradreifen mit 60 cm Durchmesser bei 20 km/h?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(\omega = \frac{v}{r}\) mit \(r = 0{,}3\) m, \(f\), \(n\)</p>
+<p>Ergebnis: 18,52 rad/s; 2,95 Hz; 176,8 U/min</p>
+</details>
+<p><strong>Aufgabe D9:</strong> Die Spitze des Minutenzeigers einer Turmuhr bewegt sich mit 1,5 mm/s. Wie lang ist der Zeiger?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(T = 3600\) s, \(r = \frac{v \cdot T}{2\pi}\)</p>
+<p>Ergebnis: 0,86 m</p>
+</details>
+<p><strong>Aufgabe D10:</strong> Wie viele Umdrehungen pro Minute macht ein Fahrradrad mit 711 mm Durchmesser (28 Zoll) bei 25 km/h?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: wie Nr. 8 mit \(r = 0{,}3555\) m</p>
+<p>Ergebnis: 19,53 rad/s; 3,11 Hz; 186,5 U/min</p>
+</details>
+<h3 id="übungsblatt-würfe-10-aufgaben">Übungsblatt „Würfe“ (10 Aufgaben)</h3>
+<p><strong>Aufgabe W1:</strong> Ein Körper wird mit 18 m/s senkrecht nach oben geworfen (ohne Luftwiderstand). Gesucht: Steigzeit, Wurfhöhe, gesamte Wurfzeit und Auftreffgeschwindigkeit.</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t_u = \frac{v_0}{g}\), \(h_{max} = \frac{v_0^2}{2g}\), \(t_F = 2 t_u\)</p>
+<p>Ergebnis: 1,83 s; 16,51 m; 3,67 s; Auftreffen mit 18 m/s nach unten</p>
+</details>
+<p><strong>Aufgabe W2:</strong> Ein Stein fällt aus 8 m Höhe. Gleichzeitig wird von unten ein zweiter Stein mit 13 m/s senkrecht hochgeworfen. a) Wann und in welcher Höhe begegnen sie einander? b) In welchem zeitlichen Abstand treffen sie am Boden auf?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(t = \frac{h}{v_0}\), Höhe \(v_0 t - \frac{1}{2} g t^2\); b) Flugzeit \(\frac{2 v_0}{g}\) minus Fallzeit \(\sqrt{\frac{2h}{g}}\)</p>
+<p>Ergebnis: a) 0,62 s; 6,14 m (Lösungsblatt 6,17 m); b) 2,65 s − 1,28 s = 1,37 s</p>
+</details>
+<p><strong>Aufgabe W3:</strong> Ein Flugzeug fliegt waagrecht in 500 m Höhe und wirft genau über dem Ziel einen Sack ab. Er schlägt 1,0 km hinter dem Ziel auf. Wie schnell war das Flugzeug, und wie schnell ist der Sack beim Auftreffen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \sqrt{\frac{2h}{g}}\), \(v_x = \frac{s_x}{t}\), \(v_y = g t\), Pythagoras</p>
+<p>Ergebnis: 10,1 s; 99,0 m/s; Auftreffen mit 140,1 m/s</p>
+</details>
+<p><strong>Aufgabe W4:</strong> Ein Geschoss verlässt einen waagrecht gehaltenen Lauf mit 240 m/s. Die Zielscheibe ist 40 m entfernt. Wie weit über dem Zentrum muss abgefeuert werden, damit es das Zentrum trifft?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \frac{s_x}{v_x}\), \(s_y = \frac{1}{2} g t^2\)</p>
+<p>Ergebnis: 0,167 s; 13,6 cm (Lösungsblatt 14 cm mit gerundeter Zeit)</p>
+</details>
+<p><strong>Aufgabe W5:</strong> Ein Ball hängt 6,5 m hoch in einem Baum. Kinder werfen einen zweiten Ball senkrecht hoch. a) Wie groß war die Abwurfgeschwindigkeit, wenn der Ball 2 m unter dem ersten umkehrt? b) Welche Abwurfgeschwindigkeit braucht es, um den ersten zu treffen? c) Der Ball im Baum fällt von selbst herunter; im selben Moment wird der andere mit 12,8 m/s hochgeworfen. In welchem zeitlichen Abstand treffen die beiden am Boden auf?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) und b) \(v_0 = \sqrt{2 g h_{max}}\) mit 4,5 m bzw. 6,5 m; c) Flugzeit minus Fallzeit</p>
+<p>Ergebnis: a) 9,40 m/s; b) 11,29 m/s; c) 2,61 s − 1,15 s = 1,46 s</p>
+</details>
+<p><strong>Aufgabe W6:</strong> Eine Wasserfontäne soll 125 m hoch steigen. Mit welcher Geschwindigkeit muss das Wasser aus der Düse kommen (ohne Reibung)?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(v_0 = \sqrt{2 g h_{max}}\)</p>
+<p>Ergebnis: 49,52 m/s</p>
+</details>
+<p><strong>Aufgabe W7:</strong> Ein Flugzeug fliegt in 50 m Höhe mit 180 km/h und soll einen Sack punktgenau abwerfen. Wie weit vor dem Ziel muss es ihn fallen lassen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \sqrt{\frac{2h}{g}}\), \(s_x = v_x \cdot t\) mit \(v_x = 50\) m/s</p>
+<p>Ergebnis: 3,19 s; 159,6 m vor dem Ziel (Lösungsblatt 159,5 m)</p>
+</details>
+<p><strong>Aufgabe W8:</strong> Ein Stein wird aus der Höhe h mit 20 m/s waagrecht abgeworfen und fliegt 40 m weit. a) Wie groß sind Abwurfhöhe und Flugzeit? b) Mit welcher Geschwindigkeit trifft er auf?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \frac{s_x}{v_x}\), \(h = \frac{1}{2} g t^2\), \(v_y = g t\), Pythagoras</p>
+<p>Ergebnis: 2 s; 19,62 m; 28,02 m/s</p>
+</details>
+<p><strong>Aufgabe W9:</strong> Ein Pfeil fliegt mit 100 m/s. a) Wie weit kommt er, wenn er aus 1,70 m Höhe waagrecht abgeschossen wird? b) Wie tief würde er auf 70 m und auf 90 m Entfernung unter die Abschusshöhe fallen, und was folgt daraus für das Zielen?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: a) \(t = \sqrt{\frac{2 \cdot 1{,}7}{g}}\), \(s_x = 100 \cdot t\); b) \(t = \frac{s_x}{100}\), \(s_y = \frac{1}{2} g t^2\)</p>
+<p>Ergebnis: a) 0,59 s; 58,9 m; b) 2,40 m und 3,97 m: Man muss schräg nach oben zielen</p>
+</details>
+<p><strong>Aufgabe W10:</strong> Ein Motorradfahrer will mit 120 km/h über eine 5 m breite Lücke in einer Brücke springen. Die Landestelle liegt 5 cm tiefer als der waagrechte Absprung. Schafft er es?</p>
+<details>
+<summary>Lösung</summary>
+<p>Lösungsweg: \(t = \frac{5}{120/3{,}6}\), \(s_y = \frac{1}{2} g t^2\)</p>
+<p>Ergebnis: 0,15 s; 11 cm Fall bei nur 5 cm Höhenunterschied: Er schafft es nicht</p>
 </details>
 <h2 id="e56-probetest-zum-üben">E5.6 Probetest zum Üben</h2>
 <p>Sieben eigene Aufgaben im Stil der Übungsblätter, eine zu jedem Thema. Rechne mit \(g = 9{,}81\ \text{m/s}^2\).</p>
@@ -2777,21 +2780,21 @@ er beim Aufschlag? c) Welche Strecke legt er in der dritten Sekunde zurück? d) 
 Höhe und Flugzeit.</p>
 <details>
 <summary>Lösung</summary>
-<p>\[t_u = \frac{v_0}{g} = \frac{25}{9{,}81} = 2{,}55\ \text{s} \qquad h_{max} = \frac{v_0^2}{2 \cdot g} = \frac{25^2}{2 \cdot 9{,}81} = 31{,}86\ \text{m} \qquad t_{Flug} = 2 \cdot t_u = 5{,}10\ \text{s}\]</p>
+<p><span class="formelzeile"><span>\[t_u = \frac{v_0}{g} = \frac{25}{9{,}81} = 2{,}55\ \text{s}\]</span><span>\[h_{max} = \frac{v_0^2}{2 \cdot g} = \frac{25^2}{2 \cdot 9{,}81} = 31{,}86\ \text{m}\]</span><span>\[t_{Flug} = 2 \cdot t_u = 5{,}10\ \text{s}\]</span></span></p>
 </details>
 <p><strong>Aufgabe E5.5 (horizontaler Wurf):</strong> Eine Kugel rollt mit 3 m/s über die Kante eines 1,2 m hohen Tisches. Wie weit von
 der Tischkante entfernt trifft sie auf, und mit welcher Geschwindigkeit?</p>
 <details>
 <summary>Lösung</summary>
-<p>\[t_{Fall} = \sqrt{\frac{2 \cdot 1{,}2}{9{,}81}} = 0{,}495\ \text{s} \qquad s_x = v_x \cdot t_{Fall} = 3 \cdot 0{,}495 = 1{,}48\ \text{m}\]</p>
-<p>\[v_y = g \cdot t_{Fall} = 9{,}81 \cdot 0{,}495 = 4{,}85\ \text{m/s} \qquad v_A = \sqrt{3^2 + 4{,}85^2} = 5{,}70\ \text{m/s}\]</p>
+<p><span class="formelzeile"><span>\[t_{Fall} = \sqrt{\frac{2 \cdot 1{,}2}{9{,}81}} = 0{,}495\ \text{s}\]</span><span>\[s_x = v_x \cdot t_{Fall} = 3 \cdot 0{,}495 = 1{,}48\ \text{m}\]</span></span></p>
+<p><span class="formelzeile"><span>\[v_y = g \cdot t_{Fall} = 9{,}81 \cdot 0{,}495 = 4{,}85\ \text{m/s}\]</span><span>\[v_A = \sqrt{3^2 + 4{,}85^2} = 5{,}70\ \text{m/s}\]</span></span></p>
 </details>
 <p><strong>Aufgabe E5.6 (Überlagerung):</strong> Ein Boot steuert mit 2,5 m/s senkrecht über einen 150 m breiten Fluss, der mit 2 m/s
 strömt. Berechne Fahrzeit, Abdrift, die Geschwindigkeit gegenüber dem Ufer und die tatsächliche Fahrstrecke.</p>
 <details>
 <summary>Lösung</summary>
-<p>\[t = \frac{150\ \text{m}}{2{,}5\ \text{m/s}} = 60\ \text{s} \qquad \text{Abdrift} = 2\ \text{m/s} \cdot 60\ \text{s} = 120\ \text{m}\]</p>
-<p>\[v_{res} = \sqrt{2{,}5^2 + 2^2} = 3{,}20\ \text{m/s} \qquad s_{res} = v_{res} \cdot t = 192{,}1\ \text{m}\]</p>
+<p><span class="formelzeile"><span>\[t = \frac{150\ \text{m}}{2{,}5\ \text{m/s}} = 60\ \text{s}\]</span><span>\[\text{Abdrift} = 2\ \text{m/s} \cdot 60\ \text{s} = 120\ \text{m}\]</span></span></p>
+<p><span class="formelzeile"><span>\[v_{res} = \sqrt{2{,}5^2 + 2^2} = 3{,}20\ \text{m/s}\]</span><span>\[s_{res} = v_{res} \cdot t = 192{,}1\ \text{m}\]</span></span></p>
 <p>Kontrolle: \(\sqrt{150^2 + 120^2} = 192{,}1\ \text{m}\).</p>
 </details>
 <p><strong>Aufgabe E5.7 (Drehbewegung):</strong> Ein Bohrer mit 10 mm Durchmesser dreht mit 1800 U/min. a) Berechne Frequenz,
@@ -2802,7 +2805,7 @@ abgebremst. Wie groß ist die Winkelbeschleunigung, und wie viele Umdrehungen ma
 <p>a) \(f = \dfrac{1800}{60} = 30\ \text{Hz}\), \(\quad \omega = 2\pi \cdot 30 = 188{,}5\ \text{rad/s}\),
 \(\quad v = \omega \cdot r = 188{,}5 \cdot 0{,}005 = 0{,}94\ \text{m/s}\)</p>
 <p>b) \(\alpha = \dfrac{\omega_2 - \omega_1}{t} = \dfrac{0 - 188{,}5}{3} = -62{,}8\ \text{rad/s}^2\)</p>
-<p>\[\varphi = \omega_1 \cdot t + \frac{1}{2} \cdot (\omega_2 - \omega_1) \cdot t = 188{,}5 \cdot 3 - \frac{1}{2} \cdot 188{,}5 \cdot 3 = 282{,}7\ \text{rad} \qquad N = \frac{282{,}7}{2\pi} = 45\ \text{Umdrehungen}\]</p>
+<p><span class="formelzeile"><span>\[\varphi = \omega_1 \cdot t + \frac{1}{2} \cdot (\omega_2 - \omega_1) \cdot t = 188{,}5 \cdot 3 - \frac{1}{2} \cdot 188{,}5 \cdot 3 = 282{,}7\ \text{rad}\]</span><span>\[N = \frac{282{,}7}{2\pi} = 45\ \text{Umdrehungen}\]</span></span></p>
 </details>
 <p><a id="formelsammlung"></a></p>
 <h1 id="formelsammlung">Formelsammlung</h1>
@@ -3427,5 +3430,6 @@ Original-Angabe (Aufgabenblatt, Tafelbild) vergleichen.</p>
    <a href="#anmerkungen">anmerkungen.md</a>.</li>
 <li>Hier das Kästchen abhaken: <code>- [x]</code>.</li>
 </ol>
+<a class="inhalt-knopf" href="#inhalt" aria-label="Zum Inhaltsverzeichnis">☰ Inhalt</a>
 </body>
 </html>

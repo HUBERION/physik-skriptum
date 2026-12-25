@@ -278,7 +278,9 @@ $$a = \frac{v_2 - v_1}{t} = \frac{-v_1}{t} \;\Rightarrow\; t = \frac{-v_1}{a} = 
 
 $$s = \frac{v_2^2 - v_1^2}{2 \cdot a} = \frac{-\left(\frac{300}{3{,}6}\right)^2}{2 \cdot (-50)} \approx 69{,}44\ \text{m}$$
 
-Kontrolle mit der zweiten Weg-Formel: $s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 = \frac{300}{3{,}6} \cdot 1{,}667 - \frac{1}{2} \cdot 50 \cdot 1{,}667^2 \approx 69{,}44\ \text{m}$
+Kontrolle mit der zweiten Weg-Formel:
+
+$$s = v_1 \cdot t + \frac{1}{2} \cdot a \cdot t^2 = \frac{300}{3{,}6} \cdot 1{,}667 - \frac{1}{2} \cdot 50 \cdot 1{,}667^2 \approx 69{,}44\ \text{m}$$
 
 **Beispiel 4.9:** Eine Straßenbahn fährt mit 40 km/h und braucht bis zum Stillstand 30 m. Gesucht: Bremsbeschleunigung
 und Bremszeit.
