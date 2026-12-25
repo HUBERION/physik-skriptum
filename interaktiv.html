@@ -9,27 +9,39 @@
   h1 { margin-bottom: .2rem; }
   h2 { margin-top: 2.6rem; padding-bottom: .3rem; border-bottom: 3px solid #1f5fbf; }
   .karte { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.2rem; align-items: start; }
-  @media (max-width: 720px) { .karte { grid-template-columns: 1fr; } }
   svg { width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px; background: #fff; }
-  label { display: block; margin: .7rem 0 .2rem; font-weight: 600; }
-  input[type=range] { width: 100%; }
-  input[type=number] { font: inherit; padding: .25rem .4rem; width: 8rem; }
-  button { font: inherit; padding: .3rem .9rem; margin-top: .6rem; }
+  label { display: block; margin: .7rem 0 0; font-weight: 600; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0 0; }
+  nav a { padding: .55rem .9rem; border: 1px solid #1f5fbf; border-radius: 2rem; color: #1f5fbf; text-decoration: none; font-weight: 600; }
+  h2 { scroll-margin-top: .5rem; }
+  input[type=range] { width: 100%; height: 2.75rem; margin: 0; accent-color: #1f5fbf; touch-action: pan-y; }
+  input[type=number] { font: inherit; padding: .5rem .6rem; width: 9rem; min-height: 2.75rem; box-sizing: border-box; }
+  button { font: inherit; padding: .5rem 1.2rem; margin-top: .4rem; min-height: 2.75rem; }
   table { border-collapse: collapse; margin-top: .8rem; width: 100%; }
   td { border: 1px solid #c8c8c8; padding: .3rem .6rem; }
   td:last-child { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
   .blau { color: #1f5fbf; } .orange { color: #d9730d; } .gruen { color: #2a8f4a; }
   .hinweis { color: #555; font-size: .92rem; }
-  @media print { button, input[type=range] { display: none; } }
+  /* Handy: eine Spalte, die Grafik bleibt oben stehen, während man die Regler darunter bedient */
+  @media (max-width: 720px) {
+    body { font-size: 16px; margin: 1rem auto; padding: 0 .8rem; }
+    h1 { font-size: 1.6rem; } h2 { font-size: 1.25rem; margin-top: 2.2rem; }
+    .karte { grid-template-columns: 1fr; gap: .4rem; }
+    .karte svg { position: sticky; top: 0; z-index: 1; display: block; margin: 0 auto; max-height: 44vh; max-height: 44svh; width: auto; max-width: 100%; }
+    td { padding: .45rem .5rem; }
+    input[type=number] { width: 100%; }
+  }
+  @media print { button, input[type=range], nav { display: none; } .karte svg { position: static; } }
 </style>
 </head>
 <body>
 <h1>Zum Ausprobieren</h1>
 <p><a href="skriptum.html">← zum Skriptum</a></p>
+<nav aria-label="Abschnitte"><a href="#a1">1 Boot</a><a href="#a2">2 Rad</a><a href="#a3">3 Winkel</a><a href="#a4">4 Drehzahl</a></nav>
 <p class="hinweis">Vier kleine Rechner und Animationen zu den Erklärkapiteln E2 (Überlagerung von Bewegungen) und
 E3 (Drehbewegung) des Physik-Skriptums. Die Seite braucht keine Internetverbindung.</p>
 
-<h2>1 Boot quert den Fluss</h2>
+<h2 id="a1">1 Boot quert den Fluss</h2>
 <p>Das Beispiel aus dem Heft: Strömung 5 m/s, Boot quer zum Fluss 8,66 m/s, resultierend 10 m/s. Verschiebe die Zeit.</p>
 <div class="karte">
   <svg id="fluss" viewBox="0 0 360 330" role="img" aria-label="Boot quert den Fluss"></svg>
@@ -46,7 +58,8 @@ E3 (Drehbewegung) des Physik-Skriptums. Die Seite braucht keine Internetverbindu
   </div>
 </div>
 
-<h2>2 Drehendes Rad: gleiche Winkelgeschwindigkeit, verschiedene Bahngeschwindigkeit</h2>
+<h2 id="a2">2 Drehendes Rad</h2>
+<p>Beide Punkte haben dieselbe Winkelgeschwindigkeit, aber verschiedene Bahngeschwindigkeiten.</p>
 <div class="karte">
   <svg id="rad" viewBox="0 0 360 330" role="img" aria-label="Rad mit zwei Punkten auf verschiedenen Radien"></svg>
   <div>
@@ -65,7 +78,7 @@ E3 (Drehbewegung) des Physik-Skriptums. Die Seite braucht keine Internetverbindu
   </div>
 </div>
 
-<h2>3 Winkelrechner: Grad und Radiant</h2>
+<h2 id="a3">3 Winkelrechner: Grad und Radiant</h2>
 <div class="karte">
   <svg id="winkel" viewBox="0 0 360 330" role="img" aria-label="Kreis mit eingezeichnetem Winkel"></svg>
   <div>
@@ -80,10 +93,11 @@ E3 (Drehbewegung) des Physik-Skriptums. Die Seite braucht keine Internetverbindu
   </div>
 </div>
 
-<h2>4 Drehzahlrechner</h2>
+<h2 id="a4">4 Drehzahlrechner</h2>
 <label for="dn">Drehzahl in U/min</label>
-<input id="dn" type="number" min="0" step="10" value="3000">
-<table style="max-width: 30rem">
+<input id="dn" type="number" inputmode="decimal" min="0" step="10" value="3000">
+<input id="dr" type="range" min="0" max="10000" step="50" value="3000" aria-label="Drehzahl in U/min">
+<table style="max-width: 34rem">
   <tr><td>Umdrehungen pro Sekunde (n / 60)</td><td id="ds"></td></tr>
   <tr><td>Frequenz f</td><td id="df"></td></tr>
   <tr><td>Periodendauer T = 1 / f</td><td id="dt"></td></tr>
@@ -100,7 +114,7 @@ const pfeil = (x1, y1, x2, y2, c, w = 2.6) => {
   const p = s => `${(x2 - 10 * Math.cos(a + s)).toFixed(1)},${(y2 - 10 * Math.sin(a + s)).toFixed(1)}`;
   return `<line x1="${x1}" y1="${y1}" x2="${(x2 - 8 * Math.cos(a)).toFixed(1)}" y2="${(y2 - 8 * Math.sin(a)).toFixed(1)}" stroke="${c}" stroke-width="${w}"/><polygon points="${x2},${y2} ${p(0.4)} ${p(-0.4)}" fill="${c}"/>`;
 };
-const txt = (x, y, s, c = T, a = "start") => `<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" font-size="13" font-family="Segoe UI, system-ui, sans-serif" stroke="#fff" stroke-width="3" paint-order="stroke">${s}</text>`;
+const txt = (x, y, s, c = T, a = "start") => `<text x="${x}" y="${y}" fill="${c}" text-anchor="${a}" font-size="14" font-family="Segoe UI, system-ui, sans-serif" stroke="#fff" stroke-width="3" paint-order="stroke">${s}</text>`;
 
 // 1 Fluss: 1 m = 3 px, Start unten links
 function fluss() {
@@ -165,7 +179,9 @@ function drehzahl() {
   $("ds").textContent = z(f) + " U/s"; $("df").textContent = z(f) + " Hz";
   $("dt").textContent = f > 0 ? z(1 / f, 4) + " s" : "–"; $("dw").textContent = z(2 * Math.PI * f) + " rad/s";
 }
-$("dn").oninput = drehzahl; drehzahl();
+$("dn").oninput = () => { $("dr").value = $("dn").value; drehzahl(); };
+$("dr").oninput = () => { $("dn").value = $("dr").value; drehzahl(); };
+drehzahl();
 </script>
 </body>
 </html>
